@@ -42,10 +42,12 @@ const loadSite = async (
   expect(indexResponse.status(), 'index.json of the ipfs branch').toBe(200)
   const index = JSON.parse(await indexResponse.text()) as IIndex
   const network = String(config.env).split('-')[0]
+  // the gold token has ARC-3 metadata as well (on mainnet), but it is not a coin of the shop
+  const token = `${network}:${config.goldToken}`
   const coins = Object.keys(index).filter(
     (cid) =>
       index[cid].kind === 'metadata' &&
-      index[cid].assets.some((asset) => asset.startsWith(`${network}:`))
+      index[cid].assets.some((asset) => asset.startsWith(`${network}:`) && asset !== token)
   )
   return { origin, bff: String(config.bff).replace(/\/$/, ''), network, index, coins }
 }
@@ -171,8 +173,28 @@ test('coin detail shows all pictures of the coin', async ({ page, request, baseU
 
   const metadataCid = site.coins.find((cid) => site.index[cid].names.some((n) => n.endsWith(slug)))
   expect(metadataCid, `metadata of ${slug} in index.json`).toBeTruthy()
-  await expect(page.locator('img.coin__image').first()).toBeVisible({ timeout: 150_000 })
-  await expectIpfsPicturesRendered(page, 2)
+  const metadata = JSON.parse(await (await request.get(`${MIRROR}/${metadataCid}`)).text())
+  const pictures: { url: string }[] = metadata.properties.pictures
+  expect(pictures.length).toBeGreaterThan(0)
+
+  // the gallery shows one full size picture at a time: step through all of them
+  const stage = page.locator('img.coin__image')
+  for (const [i, picture] of pictures.entries()) {
+    const cid = picture.url.replace('ipfs://', '')
+    await expect(stage, `picture ${i + 1} of ${slug}`).toHaveAttribute(
+      'src',
+      new RegExp(`/ipfs/${cid}$`),
+      { timeout: 150_000 }
+    )
+    await expect
+      .poll(() => stage.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth), {
+        message: `picture ${cid} of ${slug} did not render`,
+        timeout: 60_000
+      })
+      .toBeGreaterThan(0)
+    if (i < pictures.length - 1) await page.getByRole('button', { name: 'Next image' }).click()
+  }
+  await expectIpfsPicturesRendered(page, 1)
   expect(ipfs.problems).toEqual([])
 })
 
