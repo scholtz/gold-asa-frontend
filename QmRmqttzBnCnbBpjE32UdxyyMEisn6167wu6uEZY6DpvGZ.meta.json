@@ -1,0 +1,18 @@
+{
+  "cid": "QmRmqttzBnCnbBpjE32UdxyyMEisn6167wu6uEZY6DpvGZ",
+  "file": "QmRmqttzBnCnbBpjE32UdxyyMEisn6167wu6uEZY6DpvGZ.json",
+  "contentType": "application/json",
+  "size": 3386,
+  "sha256": "KxwwEJEWCZBQQT1wlo6Fn5TofOfibsmsOa+3Rs9zudc=",
+  "kind": "metadata",
+  "networks": [
+    "testnet"
+  ],
+  "names": [
+    "GoldCoin",
+    "testnet/gold-coin-1-10-oz-sn-4"
+  ],
+  "assets": [
+    "testnet:479310957"
+  ]
+}

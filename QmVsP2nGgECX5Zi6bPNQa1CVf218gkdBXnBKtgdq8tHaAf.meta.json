@@ -1,0 +1,18 @@
+{
+  "cid": "QmVsP2nGgECX5Zi6bPNQa1CVf218gkdBXnBKtgdq8tHaAf",
+  "file": "QmVsP2nGgECX5Zi6bPNQa1CVf218gkdBXnBKtgdq8tHaAf.json",
+  "contentType": "application/json",
+  "size": 2148,
+  "sha256": "szq2JoeqlEu5zEC4FJGEFyXIV64cCypW54CejZ0yutc=",
+  "kind": "metadata",
+  "networks": [
+    "testnet"
+  ],
+  "names": [
+    "GoldCoin",
+    "testnet/gold-coin-1-oz-sn-2"
+  ],
+  "assets": [
+    "testnet:479310938"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "QmcPc7xEKtFzFySDkRMkpKB5gZ7Er4XaSWpYZnvhcWaAwv",
+  "file": "QmcPc7xEKtFzFySDkRMkpKB5gZ7Er4XaSWpYZnvhcWaAwv.png",
+  "contentType": "image/png",
+  "size": 113078,
+  "sha256": "m6TaxFd3gbLKrGQmFOn4Ec2S9hmaJa9aOZEv5TEUZvA=",
+  "kind": "image",
+  "networks": [
+    "mainnet",
+    "testnet"
+  ],
+  "names": [
+    "Gold coin 1/10 oz, SN 12"
+  ],
+  "assets": []
+}

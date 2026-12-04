@@ -1,0 +1,25 @@
+{
+  "cid": "QmSDTDwU92rasp2bEb5MWiRqnuCFjKNp9v7epQdyduwN3c",
+  "file": "QmSDTDwU92rasp2bEb5MWiRqnuCFjKNp9v7epQdyduwN3c.png",
+  "contentType": "image/png",
+  "size": 91913,
+  "sha256": "H/0a0xjxQVl6QA3qEeWCZR/OenNyrre3hrYj8JXZ6cw=",
+  "kind": "image",
+  "networks": [
+    "mainnet",
+    "testnet"
+  ],
+  "names": [
+    "Gold coin 1/10 oz, SN 10",
+    "Gold coin 1/10 oz, SN 11",
+    "Gold coin 1/10 oz, SN 12",
+    "Gold coin 1/10 oz, SN 3",
+    "Gold coin 1/10 oz, SN 4",
+    "Gold coin 1/10 oz, SN 5",
+    "Gold coin 1/10 oz, SN 6",
+    "Gold coin 1/10 oz, SN 7",
+    "Gold coin 1/10 oz, SN 8",
+    "Gold coin 1/10 oz, SN 9"
+  ],
+  "assets": []
+}

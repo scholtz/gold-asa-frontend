@@ -1,0 +1,18 @@
+{
+  "cid": "Qmf7geovtAbE7dtfRMCxEeJvLLByUQzdzdXj97mszQz1GF",
+  "file": "Qmf7geovtAbE7dtfRMCxEeJvLLByUQzdzdXj97mszQz1GF.json",
+  "contentType": "application/json",
+  "size": 3386,
+  "sha256": "tQZlQqFMD7X0H3ahAjEWYEPG4ZA4aMKaAgXkH3QW7B8=",
+  "kind": "metadata",
+  "networks": [
+    "mainnet"
+  ],
+  "names": [
+    "GoldCoin",
+    "mainnet/gold-coin-1-10-oz-sn-9"
+  ],
+  "assets": [
+    "mainnet:1241953214"
+  ]
+}

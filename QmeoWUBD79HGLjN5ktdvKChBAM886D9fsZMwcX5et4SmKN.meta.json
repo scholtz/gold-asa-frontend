@@ -1,0 +1,18 @@
+{
+  "cid": "QmeoWUBD79HGLjN5ktdvKChBAM886D9fsZMwcX5et4SmKN",
+  "file": "QmeoWUBD79HGLjN5ktdvKChBAM886D9fsZMwcX5et4SmKN.json",
+  "contentType": "application/json",
+  "size": 2303,
+  "sha256": "4f4rifHvwOLhsfv+DvadboNKM/5Qj9XwAtiPwmSdMuI=",
+  "kind": "metadata",
+  "networks": [
+    "mainnet"
+  ],
+  "names": [
+    "GoldCoin",
+    "mainnet/gold-coin-1-oz-sn-13"
+  ],
+  "assets": [
+    "mainnet:1334981098"
+  ]
+}

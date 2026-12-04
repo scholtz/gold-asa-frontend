@@ -1,0 +1,18 @@
+{
+  "cid": "Qme2bRhr1roGqzFhGUnWT3cW55PgbArmACPfbVNSP7ThS6",
+  "file": "Qme2bRhr1roGqzFhGUnWT3cW55PgbArmACPfbVNSP7ThS6.json",
+  "contentType": "application/json",
+  "size": 637,
+  "sha256": "KSPjvFvlzPFlMtG5ilUqResHq+KpVXDmvF07nYBs0eI=",
+  "kind": "metadata",
+  "networks": [
+    "mainnet"
+  ],
+  "names": [
+    "Gold",
+    "gold"
+  ],
+  "assets": [
+    "mainnet:1241944285"
+  ]
+}

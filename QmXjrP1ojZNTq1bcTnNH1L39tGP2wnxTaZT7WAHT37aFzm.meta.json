@@ -1,0 +1,16 @@
+{
+  "cid": "QmXjrP1ojZNTq1bcTnNH1L39tGP2wnxTaZT7WAHT37aFzm",
+  "file": "QmXjrP1ojZNTq1bcTnNH1L39tGP2wnxTaZT7WAHT37aFzm.png",
+  "contentType": "image/png",
+  "size": 421140,
+  "sha256": "2XD57dA6QmTFCSd29fZsLrjSnXact4lbSSsKEeKqAVw=",
+  "kind": "image",
+  "networks": [
+    "mainnet",
+    "testnet"
+  ],
+  "names": [
+    "Gold coin 1/10 oz, SN 11"
+  ],
+  "assets": []
+}

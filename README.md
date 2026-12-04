@@ -3,20 +3,38 @@
 This branch mirrors every IPFS file of the [ASA.Gold](https://www.asa.gold) project (mainnet and testnet):
 the ARC-3 metadata documents of the tokens and gold coin NFTs and all pictures and thumbnails they reference.
 
-- Every file is stored in the root of the branch under its IPFS hash (CIDv0), without extension,
-  e.g. [`QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM`](QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM).
-- The content of every file was verified to hash to its file name (`ipfs add --only-hash` defaults).
-- [`index.json`](index.json) describes each file: `kind` (`metadata` | `image`), `contentType`, `size`,
-  `sha256` (base64, the ARC-3 integrity value), the `networks` using it, token `names` and on-chain `assets` (`network:assetId`).
+## Layout
 
-The BFF (`scholtz/AsaGoldBff`, `GET /ipfs/{hash}`) reads the files from
-`https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/{hash}` in parallel with the IPFS gateways and
-returns whichever answers first. raw.githubusercontent.com serves everything as `text/plain`, the BFF detects the real content type.
+For every IPFS hash (CIDv0) there are two files in the root of the branch:
+
+| File | Content |
+| --- | --- |
+| `{hash}.meta.json` | descriptor of the file: `file` (name of the data file), `contentType` (mime type), `size`, `sha256` (base64, the ARC-3 integrity value), `kind` (`metadata` \| `image`), the `networks` using it, token `names` and on-chain `assets` (`network:assetId`) |
+| `{hash}.{ext}` | the IPFS content itself, with the standard extension of its mime type (`.json`, `.png`, `.jpg`) |
+
+Example: [`QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM.meta.json`](QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM.meta.json)
+describes [`QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM.json`](QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM.json).
+
+[`index.json`](index.json) holds all descriptors in one document, keyed by hash.
+
+The content of every data file was verified to hash to its name (`ipfs add --only-hash` defaults).
+
+## Loading a file
+
+It is a two step process, because the extension is not known from the hash:
+
+1. `GET https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/{hash}.meta.json`
+2. `GET https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/{file}` and serve it as `contentType`
+   (raw.githubusercontent.com itself serves everything as `text/plain`)
+
+The BFF (`scholtz/AsaGoldBff`, `GET /ipfs/{hash}`) does this in parallel with the IPFS gateways and returns whichever answers first.
 
 ## Adding files
 
-When a new token or coin is created, add its metadata JSON and pictures here under their IPFS hash
-(`npx ipfs-only-hash <file>` must print the file name) and add them to `index.json`.
+When a new token or coin is created, add its metadata JSON and pictures:
+
+1. `npx ipfs-only-hash <file>` prints the hash; store the file as `{hash}.{ext}`
+2. add `{hash}.meta.json` and the entry in `index.json`
 
 `.gitattributes` disables line-ending conversion: a single changed byte changes the hash.
 

@@ -1,0 +1,16 @@
+{
+  "cid": "QmPgxiGsKYuBfDpgMgmJTKi4nou2qgC6hENCJe42C1KXDa",
+  "file": "QmPgxiGsKYuBfDpgMgmJTKi4nou2qgC6hENCJe42C1KXDa.png",
+  "contentType": "image/png",
+  "size": 1456634,
+  "sha256": "ciSK/mqE0/SgsVjHME5vVehuyVArziJwVxy3p06cs2o=",
+  "kind": "image",
+  "networks": [
+    "mainnet",
+    "testnet"
+  ],
+  "names": [
+    "Gold coin 1 oz, SN 1"
+  ],
+  "assets": []
+}

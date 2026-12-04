@@ -1,0 +1,16 @@
+{
+  "cid": "QmNjd3wjctg22JzjnwsiGZALCspXQU327TjkGYpidyZ4xZ",
+  "file": "QmNjd3wjctg22JzjnwsiGZALCspXQU327TjkGYpidyZ4xZ.png",
+  "contentType": "image/png",
+  "size": 86393,
+  "sha256": "39tWp3MHqhN93rH9iqXDxc9gLw007KBgtW3BCBp9lf4=",
+  "kind": "image",
+  "networks": [
+    "mainnet",
+    "testnet"
+  ],
+  "names": [
+    "Gold coin 1/10 oz, SN 9"
+  ],
+  "assets": []
+}

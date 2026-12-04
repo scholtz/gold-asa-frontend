@@ -1,0 +1,18 @@
+{
+  "cid": "QmP2q4Ym7PdMUT7E5AKqiGUBkGQFKiot9S8cd8ap2scZQN",
+  "file": "QmP2q4Ym7PdMUT7E5AKqiGUBkGQFKiot9S8cd8ap2scZQN.json",
+  "contentType": "application/json",
+  "size": 2892,
+  "sha256": "drbmwx99kWBAv1WzYX0re9epU7jRLJk+MeDfswZ3Wsg=",
+  "kind": "metadata",
+  "networks": [
+    "mainnet"
+  ],
+  "names": [
+    "GoldCoin",
+    "mainnet/gold-coin-1-oz-sn-1"
+  ],
+  "assets": [
+    "mainnet:1241952838"
+  ]
+}
