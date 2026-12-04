@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Layout from '@/layouts/AuthLayout.vue'
+import IPFSImage from '@/components/IPFSImage.vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
@@ -43,11 +44,7 @@ const { t } = useI18n()
           </ul>
         </div>
         <figure class="token__media">
-          <img
-            src="https://bff.asa.gold/ipfs/QmR2BAeKaPRxY17MzKyPDSG6WAjsSGWC8j4v2C9TKTJbPD"
-            alt="ASA.Gold token"
-            loading="lazy"
-          />
+          <IPFSImage src="ipfs://QmR2BAeKaPRxY17MzKyPDSG6WAjsSGWC8j4v2C9TKTJbPD" alt="ASA.Gold token" />
         </figure>
       </div>
     </div>

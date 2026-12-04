@@ -2,6 +2,9 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 
 const get = vi.fn()
 vi.mock('axios', () => ({ default: { get: (...args: unknown[]) => get(...args) } }))
+vi.mock('@/stores/app', () => ({
+  useAppStore: () => ({ state: { bff: 'https://testnet-bff.asa.gold' } })
+}))
 
 import loadIPFSFile from '../loadIPFSFile'
 
@@ -81,10 +84,10 @@ describe('loadIPFSFile', () => {
     expect(get).not.toHaveBeenCalled()
   })
 
-  it('fetches from the BFF and caches the result', async () => {
+  it('fetches from the BFF of the current network and caches the result', async () => {
     get.mockResolvedValue({ data: meta })
     expect(await load('h3')).toEqual(meta)
-    expect(urls()).toEqual(['https://bff.asa.gold/ipfs/h3'])
+    expect(urls()).toEqual(['https://testnet-bff.asa.gold/ipfs/h3'])
     expect(JSON.parse(localStorage.getItem('ipfs-h3')!).data).toEqual(meta)
   })
 
@@ -95,33 +98,41 @@ describe('loadIPFSFile', () => {
   ])('retries the BFF once after %s', async (_name, error) => {
     get.mockRejectedValueOnce(error).mockResolvedValueOnce({ data: meta })
     expect(await load('h4')).toEqual(meta)
-    expect(urls()).toEqual(['https://bff.asa.gold/ipfs/h4', 'https://bff.asa.gold/ipfs/h4'])
+    expect(urls()).toEqual([
+      'https://testnet-bff.asa.gold/ipfs/h4',
+      'https://testnet-bff.asa.gold/ipfs/h4'
+    ])
   })
 
   it('retries the BFF once after a non-metadata body', async () => {
     get.mockResolvedValueOnce(html).mockResolvedValueOnce({ data: meta })
     expect(await load('h5')).toEqual(meta)
-    expect(urls()).toEqual(['https://bff.asa.gold/ipfs/h5', 'https://bff.asa.gold/ipfs/h5'])
+    expect(urls()).toEqual([
+      'https://testnet-bff.asa.gold/ipfs/h5',
+      'https://testnet-bff.asa.gold/ipfs/h5'
+    ])
   })
 
   it.each([
     ['a 404', status(404)],
     ['a timeout', { code: 'ECONNABORTED' }],
     ['an ETIMEDOUT timeout', { code: 'ETIMEDOUT' }]
-  ])('does not retry %s, it moves on to the next gateway', async (_name, error) => {
+  ])('does not retry %s, it moves on to the git mirror', async (_name, error) => {
     get.mockRejectedValueOnce(error).mockResolvedValueOnce({ data: meta })
     expect(await load('h6')).toEqual(meta)
-    expect(urls()).toEqual(['https://bff.asa.gold/ipfs/h6', 'https://ipfs.io/ipfs/h6'])
+    expect(urls()).toEqual([
+      'https://testnet-bff.asa.gold/ipfs/h6',
+      'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/h6'
+    ])
   })
 
-  it('does not retry the public gateways', async () => {
+  it('does not retry the git mirror', async () => {
     get.mockRejectedValue(status(503))
     expect(await load('h7')).toBeNull()
     expect(urls()).toEqual([
-      'https://bff.asa.gold/ipfs/h7',
-      'https://bff.asa.gold/ipfs/h7',
-      'https://ipfs.io/ipfs/h7',
-      'https://dweb.link/ipfs/h7'
+      'https://testnet-bff.asa.gold/ipfs/h7',
+      'https://testnet-bff.asa.gold/ipfs/h7',
+      'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/h7'
     ])
   })
 

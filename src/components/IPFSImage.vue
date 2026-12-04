@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import getIPFSUrl from '@/scripts/ipfs/getIPFSUrl'
+
 const props = defineProps<{
   src: string
   alt: string
@@ -7,9 +9,15 @@ const props = defineProps<{
 }>()
 
 function getPicture() {
-  return props.src.replace('ipfs://', 'https://bff.asa.gold/ipfs/')
+  return getIPFSUrl(props.src)
 }
 </script>
 <template>
-  <img :src="getPicture()" :alt="props.alt" :class="props.class" :style="props.style" loading="lazy" />
+  <img
+    :src="getPicture()"
+    :alt="props.alt"
+    :class="props.class"
+    :style="props.style"
+    loading="lazy"
+  />
 </template>
