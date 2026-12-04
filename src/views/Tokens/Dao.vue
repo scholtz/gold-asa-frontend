@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Layout from '@/layouts/AuthLayout.vue'
+import IPFSImage from '@/components/IPFSImage.vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
@@ -39,11 +40,7 @@ const { t } = useI18n()
           </ul>
         </div>
         <figure class="token__media">
-          <img
-            src="https://bff.asa.gold/ipfs/QmUvP2dfc2qhn7Ym3p2h4B6MQHFLx9F3UFmowyoZ89NkXy"
-            alt="DAO Token"
-            loading="lazy"
-          />
+          <IPFSImage src="ipfs://QmUvP2dfc2qhn7Ym3p2h4B6MQHFLx9F3UFmowyoZ89NkXy" alt="DAO Token" />
         </figure>
       </div>
     </div>

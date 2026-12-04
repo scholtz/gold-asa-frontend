@@ -1,6 +1,7 @@
 import axios from 'axios'
 import safeGetItem from '@/scripts/common/safeGetItem'
 import safeSetItem from '@/scripts/common/safeSetItem'
+import getIPFSUrl from './getIPFSUrl'
 interface ICache {
   time: string
   data: any
@@ -8,10 +9,12 @@ interface ICache {
 
 const isMetadata = (data: unknown) => !!data && typeof data === 'object' && !Array.isArray(data)
 
-// The BFF is the primary source. The public gateways are best-effort fallbacks
-// (cloudflare-ipfs.com no longer exists; gateway.ipfs.io is an alias of ipfs.io).
-const primaryGateway = 'bff.asa.gold'
-const ipfsGateways = [primaryGateway, 'ipfs.io', 'dweb.link']
+// The BFF of the current network is the primary source. The fallback is the git mirror of all
+// project files (the ipfs branch of this repository, every file is stored under its hash).
+// The public IPFS gateways are not used: ipfs.io and dweb.link no longer serve plain http clients.
+const mirror = 'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/'
+const primarySource = 0
+const getSources = (hash: string) => [getIPFSUrl(hash), `${mirror}${hash}`]
 const requestTimeoutMs = 8000
 const cacheDays = 30
 const retryDelayMs = 500
@@ -42,27 +45,26 @@ const isTransient = (e: any) => {
   return ['ERR_NETWORK', 'ECONNRESET', 'ERR_BAD_RESPONSE'].includes(e?.code)
 }
 
-const fetchFromGateway = async (gateway: string, hash: string, retry: boolean): Promise<any> => {
+const fetchFromSource = async (url: string, retry: boolean): Promise<any> => {
   try {
-    const response = await axios.get(`https://${gateway}/ipfs/${hash}`, {
-      timeout: requestTimeoutMs
-    })
+    const response = await axios.get(url, { timeout: requestTimeoutMs })
     // an HTML error page or other non-JSON body from a gateway is not metadata
     if (!isMetadata(response?.data)) throw new BadBodyError('Response is not metadata')
     return response.data
   } catch (e: any) {
-    console.log(`Unable to fetch ${hash} from ${gateway}: ${e?.message ?? e}`)
+    console.log(`Unable to fetch ${url}: ${e?.message ?? e}`)
     if (!retry || !isTransient(e)) return null
     await new Promise((resolve) => setTimeout(resolve, retryDelayMs))
-    return fetchFromGateway(gateway, hash, false)
+    return fetchFromSource(url, false)
   }
 }
 
 const fetchAndCache = async (hash: string, cacheKey: string) => {
-  // try every gateway, some are often down; only the primary one is retried, because a
-  // transient failure there (e.g. a mobile network hiccup) would otherwise drop the coin
-  for (let i = 0; i < ipfsGateways.length; i++) {
-    const data = await fetchFromGateway(ipfsGateways[i], hash, ipfsGateways[i] === primaryGateway)
+  // only the primary source is retried, because a transient failure there (e.g. a mobile
+  // network hiccup) would otherwise drop the coin
+  const sources = getSources(hash)
+  for (let i = 0; i < sources.length; i++) {
+    const data = await fetchFromSource(sources[i], i === primarySource)
     if (data) {
       const cacheValue: ICache = { time: new Date().toISOString(), data }
       safeSetItem(cacheKey, JSON.stringify(cacheValue))

@@ -23,6 +23,7 @@ Related repos (not here): BFF backend (`scholtz/AsaGoldBff`), repository API (`A
 - `pnpm run build` - outputs to `dist/`. It runs `type-check` and `vite build` in parallel (`run-p`). A `dist/` directory does not prove types passed; check the exit code and type errors.
 - `pnpm run test:unit` - Vitest in watch mode (blocks); agents and CI should use `pnpm exec vitest run`
 - `pnpm run test:e2e` - Cypress against `vite preview` (does not build; run `pnpm run build` first and confirm type-check passed)
+- `pnpm run test:live` - Playwright against a deployed site (`playwright.live.config.ts`, specs in `playwright-live/`, nothing mocked; `LIVE_URL` selects the site, default `https://testnet.asa.gold`). `playwright-live/ipfs.spec.ts` passes only when the BFF serves every IPFS file of the project and the shop renders every coin picture. Not part of `pnpm exec playwright test`.
 - `pnpm run lint` - ESLint with `--fix` over the whole repo, including `asa-gold-smartcontract/` (can touch unrelated files; review the diff). For check-only: `pnpm exec eslint <files>`
 - `pnpm run format` - `prettier --write src/` (whole `src/`). To format only your changes: `pnpm exec prettier --write <files>`
 
@@ -55,6 +56,10 @@ The app fetches `/config.json` at startup (top of `src/stores/app.ts`) to set en
 Swap router: `router` (`biatec` default | `folks`) and `routerHost` (default `https://router.api.biatec.io`, https only) are optional keys of `/config.json`; the user chooses on the trading page or in Settings, stored in `localStorage` and wins over the config. Biatec Router needs an ARC-14 `Authorization` header (realm `BiatecRouter`); it is signed locally by a random throwaway account generated per page load (`src/scripts/router/biatecAuth.ts`), so no login or wallet prompt is needed for quotes; swaps are still signed by the user's wallet. It serves mainnet only, so other networks always use Folks Router (`effectiveRouterKind`). E2E tests with mocked routers: `playwright/router.spec.ts` (`pnpm run build-only`, then `pnpm exec playwright test`; set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to use an installed Chromium).
 
 State is also persisted to `localStorage` key `state`, and stored values are merged with the defaults and config at startup in a subtle order (some fields are re-pinned from the config by a watcher, others are overridable from storage, and stored state is ignored if its `env` differs). Do not assume which source wins: read `useAppStore` before debugging "wrong network", token ID or fee collector issues. The store's hardcoded defaults are testnet-era fallbacks, not mainnet values.
+
+## IPFS data
+
+Token/coin metadata (ARC-3 JSON) and pictures are loaded from `{bff}/ipfs/{hash}` of the configured BFF (`src/scripts/ipfs/getIPFSUrl.ts`; never hardcode a BFF host). The orphan branch `ipfs` of this repo mirrors every project IPFS file (mainnet and testnet) under its hash, with `index.json` describing them; the BFF reads it in parallel with the IPFS gateways and `loadIPFSFile` falls back to it directly. When a coin or token is minted, add its metadata and pictures to that branch (see its README), otherwise loading depends on the IPFS gateways. Pushing the `ipfs` branch does not deploy (it has no workflow).
 
 ## Things to be careful about
 
