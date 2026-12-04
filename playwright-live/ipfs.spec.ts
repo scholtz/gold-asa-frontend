@@ -3,7 +3,8 @@ import { createHash } from 'node:crypto'
 
 // Verifies on a deployed site that all IPFS data of the project load properly:
 // the ARC-3 metadata of every gold coin and every picture, served by the BFF with CORS headers.
-// The list of files is index.json of the ipfs branch, which mirrors every project file by its hash.
+// The list of files is index.json of the ipfs branch, which mirrors every project file as
+// {hash}.{ext} with a descriptor {hash}.meta.json.
 
 const MIRROR =
   process.env.IPFS_MIRROR || 'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs'
@@ -14,6 +15,8 @@ const EXTRA_BFFS = (process.env.LIVE_EXTRA_BFFS ?? 'https://bff.asa.gold')
   .filter(Boolean)
 
 interface IIndexItem {
+  /** name of the data file in the ipfs branch: {hash}.{ext} */
+  file: string
   kind: 'metadata' | 'image'
   contentType: string
   size: number
@@ -173,7 +176,9 @@ test('coin detail shows all pictures of the coin', async ({ page, request, baseU
 
   const metadataCid = site.coins.find((cid) => site.index[cid].names.some((n) => n.endsWith(slug)))
   expect(metadataCid, `metadata of ${slug} in index.json`).toBeTruthy()
-  const metadata = JSON.parse(await (await request.get(`${MIRROR}/${metadataCid}`)).text())
+  const metadata = JSON.parse(
+    await (await request.get(`${MIRROR}/${site.index[metadataCid!].file}`)).text()
+  )
   const pictures: { url: string }[] = metadata.properties.pictures
   expect(pictures.length).toBeGreaterThan(0)
 

@@ -122,7 +122,7 @@ describe('loadIPFSFile', () => {
     expect(await load('h6')).toEqual(meta)
     expect(urls()).toEqual([
       'https://testnet-bff.asa.gold/ipfs/h6',
-      'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/h6'
+      'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/h6.json'
     ])
   })
 
@@ -132,7 +132,7 @@ describe('loadIPFSFile', () => {
     expect(urls()).toEqual([
       'https://testnet-bff.asa.gold/ipfs/h7',
       'https://testnet-bff.asa.gold/ipfs/h7',
-      'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/h7'
+      'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/h7.json'
     ])
   })
 
