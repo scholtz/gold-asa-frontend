@@ -1,0 +1,1566 @@
+{
+  "QmNRbBqj3ARimwf67HJbGu1JtRURCyK9HpTU1dqCaPeYHf": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 88743,
+    "sha256": "3vRGlumlSi1uWcqxRQ+XT4oF+xtSxeBfy/W6eFr4QOA=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 6"
+    ],
+    "assets": []
+  },
+  "QmNjd3wjctg22JzjnwsiGZALCspXQU327TjkGYpidyZ4xZ": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 86393,
+    "sha256": "39tWp3MHqhN93rH9iqXDxc9gLw007KBgtW3BCBp9lf4=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmNps1WkHR3RtBGHAcpbFkqTF6tpGSA3di6SS8L67g2YS4": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 113479,
+    "sha256": "FI+v+mM7t+6BbQk373QaRiR2rpuk3nzg0meKC1uJuu8=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10"
+    ],
+    "assets": []
+  },
+  "QmP2q4Ym7PdMUT7E5AKqiGUBkGQFKiot9S8cd8ap2scZQN": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2892,
+    "sha256": "drbmwx99kWBAv1WzYX0re9epU7jRLJk+MeDfswZ3Wsg=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-oz-sn-1"
+    ],
+    "assets": [
+      "mainnet:1241952838"
+    ]
+  },
+  "QmP3VtBbHZdhhpzGULSZfNxGVFkhUkFt666RWeyZ1FqQCg": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 432998,
+    "sha256": "FWUghfoTiZDkTA+EUgN12ns+m+deZYBjfX8244sevP0=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 12"
+    ],
+    "assets": []
+  },
+  "QmPC11Hp6gqtudtxYVn8U9RdknsKGdAeSzcnLU9AH1cQ72": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 1839650,
+    "sha256": "x8tg3hYADdgMnSsug3Y0Gj/tmsVGElXPb1lf+p41Oo0=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 14"
+    ],
+    "assets": []
+  },
+  "QmPgxiGsKYuBfDpgMgmJTKi4nou2qgC6hENCJe42C1KXDa": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 1456634,
+    "sha256": "ciSK/mqE0/SgsVjHME5vVehuyVArziJwVxy3p06cs2o=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmPmJP2dh1N2bGHAenTKBL1NP479tvpuFHiK6ZCJJATPi7": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "HQk38dTeeyzda1JtzsJWF3s1kJsu8yGuo7UgZYiVRVE=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-3"
+    ],
+    "assets": [
+      "mainnet:1241952934"
+    ]
+  },
+  "QmPpwTeGS4jZdypDBjFuoMQjbgBfgBs3r7aRK1MAdGYKy7": {
+    "kind": "image",
+    "contentType": "image/jpeg",
+    "size": 331055,
+    "sha256": "OMWh5+/5Wn++yMJk/kW+CwQqFjCwFt8ywyIecZxUPoo=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, sn 1"
+    ],
+    "assets": []
+  },
+  "QmQLA78J6ehoYtQkPgYxRwUJsqVDmqMEhJDygBamSV7pqR": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 509155,
+    "sha256": "FM1uaAdfV5uNEgcTHTzDIDE+ZP6FXF6+5Bhrs4CjaCA=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10"
+    ],
+    "assets": []
+  },
+  "QmQP3ndYXVTFy7obRkwGLejQeUZ6u4h5bou6DF6YsmVKKM": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 86137,
+    "sha256": "lM6KMU/YM7tcQAzUkaYLm2UEjXdllqc3fKEH/IyMFEg=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmQfKVgzq9r8sHhkjUgCBMyMmbcEXYz4CejhbWRVmc52cG": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 88072,
+    "sha256": "pThBAmvMqVslu+GJOG/zFGy0L6RDWla8FCNTjA8tVhQ=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 14"
+    ],
+    "assets": []
+  },
+  "QmQjE4SiqGPX1HBkGAfauW8L2Ky2A9DVMGU67uxbwEFuvk": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 494577,
+    "sha256": "b5r3krfpvRadgG/h6JuClrnoTamZi+mlXF4uROrjD3U=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 8"
+    ],
+    "assets": []
+  },
+  "QmQnfCcdhGwGMQjNrW1p3p9jVetUt26DskJvfwVhdg3Gp3": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 77658,
+    "sha256": "6NtOHhhrnmj6Z6zkmFx2q5WzA2R3jGvD5oMFwIx7w+I=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmQy8Komdta2qReTBEywDiUuSCeCTqLYWnp9bVJLRxntTs": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 96374,
+    "sha256": "3HSA6+aHaOXmO5xtewTxzYwmQfjPdZ//YKdsPPzmiPY=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 15"
+    ],
+    "assets": []
+  },
+  "QmR2BAeKaPRxY17MzKyPDSG6WAjsSGWC8j4v2C9TKTJbPD": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 242359,
+    "sha256": "Q/CqzbfFnC8sGDCL7Cb6Td6B2K2eB2rRDYdUWqJ1Sms=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold"
+    ],
+    "assets": []
+  },
+  "QmRFiJSVFt29xKCpmLnELuHSwivvdjqgthTWakToiyiEzd": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 410527,
+    "sha256": "uyNjm7O4q1ENAjLq3n0p0qvbOJyB9pwAnpp06LUgs/s=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 7"
+    ],
+    "assets": []
+  },
+  "QmRHAho5i6sUUJZGkC6oc9qn5XZspuDkyPaQDmzhLHnKxe": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 388423,
+    "sha256": "ETApqXnxwAZfTOq/tUKVs4Q6dGcITsEmV0MKTj78dT0=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmRKkhqUw15CZW8CkQwZwgKnMgDRv5TuqCFzBhURr69ecA": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 87516,
+    "sha256": "VjtbI00zia6TBnHgx4P1Fbot7pYRbqRbrMwvSQNVgsQ=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 5"
+    ],
+    "assets": []
+  },
+  "QmRmqttzBnCnbBpjE32UdxyyMEisn6167wu6uEZY6DpvGZ": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "KxwwEJEWCZBQQT1wlo6Fn5TofOfibsmsOa+3Rs9zudc=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-4"
+    ],
+    "assets": [
+      "testnet:479310957"
+    ]
+  },
+  "QmS9eRJXonZQouJhRnhd4w91acSUt91BSPE3dg5XGxzP5o": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 119622,
+    "sha256": "7CcIGAhlfNezHogCPcM9VtNqzxj+gZja9tcv9OhP20c=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 5"
+    ],
+    "assets": []
+  },
+  "QmSDTDwU92rasp2bEb5MWiRqnuCFjKNp9v7epQdyduwN3c": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 91913,
+    "sha256": "H/0a0xjxQVl6QA3qEeWCZR/OenNyrre3hrYj8JXZ6cw=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10",
+      "Gold coin 1/10 oz, SN 11",
+      "Gold coin 1/10 oz, SN 12",
+      "Gold coin 1/10 oz, SN 3",
+      "Gold coin 1/10 oz, SN 4",
+      "Gold coin 1/10 oz, SN 5",
+      "Gold coin 1/10 oz, SN 6",
+      "Gold coin 1/10 oz, SN 7",
+      "Gold coin 1/10 oz, SN 8",
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmSHkUmWy6QjePs28UPz12RSLcXAwuZuL86DrfGbRkEqTa": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 82786,
+    "sha256": "uCp5rFFvz689maTSk5kdeXlfKRmRItmffV5MImNV3ng=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmSTaykycgDpKeCo6ndsk8Ao57z6WSZfew3t3MWt8Gu4CQ": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 873455,
+    "sha256": "AuqMeYrmOHzya6l0BGwmel/gwUuQXR4N4AjbFMSYiAo=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 16"
+    ],
+    "assets": []
+  },
+  "QmSjt7AzrCphqmxPxhdpQZbKjrgPTehf8Dth4n3onFYJjp": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "TJr6j0qdGWMOTlJl5gJbteFjtXpDdVv/BOJU8ovGinU=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-3"
+    ],
+    "assets": [
+      "testnet:479310945"
+    ]
+  },
+  "QmSnUMGHsysFWg6pNCiDadwpgbZnZyLbJrzDnyhJPWNQzp": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 89099,
+    "sha256": "UL2qgdu17CVKDqa1pEQVund7aCzQuz8Pbeieb8F2m9A=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 11"
+    ],
+    "assets": []
+  },
+  "QmSrEFXXRXKhouEgCQsBxskh2iHKPjw9E3G4foH7mmKp5S": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2300,
+    "sha256": "nPEm4tm/6OO4DDd0j1w3GpFGHvTR6UVkKA/pIbg6Xa4=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-oz-sn-14"
+    ],
+    "assets": [
+      "mainnet:1890790569"
+    ]
+  },
+  "QmT4Mj6Fp1r2sszWAfFJYqaj6ZRtUcHBZ3Yq1V5wM4gMkq": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 559382,
+    "sha256": "41hCAr+LAsj7qn8lQl7ufMCZTnv5hosDafySaFP6IXQ=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 4"
+    ],
+    "assets": []
+  },
+  "QmT8woCMWViMnRcK56H7vrVTmmPkJHFcthLjnUX3WzFe4f": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 89893,
+    "sha256": "jIQocSsSyG8UGCnCa1MM9tRmOavQZwULP0dfdCN1NUw=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 14"
+    ],
+    "assets": []
+  },
+  "QmTBJw5xbP1sMEW5E6mSCRncbbMw8W1f3p7t9NQe891XT5": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "/w30HBp4ocMOHirJi5uoq2CctDbP2nD+fW89gjs5ls4=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-5"
+    ],
+    "assets": [
+      "mainnet:1241953025"
+    ]
+  },
+  "QmTEoUutnBoXX1E2jsXEVi9HcYykQJwU65sEi7dxkX88jL": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2892,
+    "sha256": "sql+a9pGmH7YyOrnz2veexyABIJnuiRK83Z79SJS00w=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-oz-sn-1"
+    ],
+    "assets": [
+      "testnet:479310931"
+    ]
+  },
+  "QmTMUk2qWho2rNuGhDiTzs6boXhmRSM9t1uE14LP7ZC3YX": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 398756,
+    "sha256": "nOMj21Y/nxrcEWpvdYoa1MMDjfRcceubmtvk2aCVGTg=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmTNPQtF3dPUMibrzUuZng8fV4UsyrahyDs7ZofFm7koU5": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "YqIb92xb5od1IEMyX1X7ugcgBCqG5yxWw5pnrRv8H7w=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-7"
+    ],
+    "assets": [
+      "testnet:479311048"
+    ]
+  },
+  "QmTZRgjNykZk4DcKsVG8TA4ZJproJnX4mfKHVj5jkr4ktp": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 99853,
+    "sha256": "zTvRPvS8/MF935J74BKzfMZY688mWkJwi19idDMnEj0=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 2"
+    ],
+    "assets": []
+  },
+  "QmTjkpLrq5Ydkb1WyPia1yV91DzzWyN7Bfs6wEyZk3pya6": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 85927,
+    "sha256": "tLLGZNxrTJMmS1PfjuS5N0yFzInStrPWRZh1OEqFnxY=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 3"
+    ],
+    "assets": []
+  },
+  "QmU1t2ZUupv4P9kfD1xYuHM553EjeUs9BScMKQS26TEp9s": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2299,
+    "sha256": "RWYY0p7Gzmjb1O2gj0dJiIvTwiv58XBVdfAWWwO3QKU=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-oz-sn-16"
+    ],
+    "assets": [
+      "mainnet:2582042627"
+    ]
+  },
+  "QmUFUERcHzxopLeit9KCmsn1EmnEqwwdDPkvMpGm5Bxa5M": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "B3P58nuywt660B+899mluMxns2fsy+gz6FV1HSk1dhI=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-7"
+    ],
+    "assets": [
+      "mainnet:1241953122"
+    ]
+  },
+  "QmUvP2dfc2qhn7Ym3p2h4B6MQHFLx9F3UFmowyoZ89NkXy": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 236265,
+    "sha256": "sfKc60YXyahW09+YInwEX4Zl7X2X9Kt+3Ohy341h+Ww=",
+    "networks": [],
+    "names": [
+      "ASA.Gold DAO"
+    ],
+    "assets": []
+  },
+  "QmUyUpKmCMYBfJAguQPZzj6pWYEMhDdhXmnFnYSCmnNE2B": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 437944,
+    "sha256": "et9OI+cHWBJJSi+gGri5FBepU6y4ZZQ2+0/P2QUlymc=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 7"
+    ],
+    "assets": []
+  },
+  "QmUzKTPY9bmuAAGAJ2KAArZSUWAX9y25Btz4rJWJ3PdFBD": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 713548,
+    "sha256": "mqloTH5CjYhW032zW4JA+zeLsCb2qXrcCb3LV1NvPFY=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 2"
+    ],
+    "assets": []
+  },
+  "QmV79gSkuGmizqR8iwX8K6JS4QLNKtVLdW6tZNuujKo8Wh": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 94044,
+    "sha256": "vTFPbj+3PpTY0k+VOUhGMnf2tuuvytgF7TmdaLz3Gw4=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 16"
+    ],
+    "assets": []
+  },
+  "QmVEAPWz5BJ75W56ewbVW6vzA8WAwVqThVjDYfgPssaMNE": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "DNLDcdVdmjzwPsnOsii/ILmViSmDz/LMjYq4vS3kkxs=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-8"
+    ],
+    "assets": [
+      "testnet:479311057"
+    ]
+  },
+  "QmVRng6BFA9Wp1fuva28sw3rtW5z6VEYNf7bkVcDUCSBy4": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3392,
+    "sha256": "4mE+DZsLjp6i8rcd5XMwpEQ3ZXcww1DRsjYhwtudJE4=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-10"
+    ],
+    "assets": [
+      "mainnet:1241953250"
+    ]
+  },
+  "QmVZL2huwWFmoPrmuYh2Pyob4wpFzuu3psdgeKQrX3LFjb": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 403894,
+    "sha256": "JbikgGkfTTqjagY1Xx/to0hrXhACJ+zWvPD+9BfIK2M=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 8"
+    ],
+    "assets": []
+  },
+  "QmVfm3AHkvsqWTHoJk9vTd7RVkyV8F94rhqwcstWxSqrK3": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 115323,
+    "sha256": "EmrjCpSbV1s9mWfA7EIB4PVeVto5lt7r/Thj7cvwD78=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 3"
+    ],
+    "assets": []
+  },
+  "QmVk8Qepk4Z7rszCqV1QDXBP6M8MWmjvRFUG7J2KL3gkWP": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 421569,
+    "sha256": "qfHy8TJQAuBBPd/bHUUMQFCeNX2f838cYgqqQoGt7/g=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 6"
+    ],
+    "assets": []
+  },
+  "QmVsP2nGgECX5Zi6bPNQa1CVf218gkdBXnBKtgdq8tHaAf": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2148,
+    "sha256": "szq2JoeqlEu5zEC4FJGEFyXIV64cCypW54CejZ0yutc=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-oz-sn-2"
+    ],
+    "assets": [
+      "testnet:479310938"
+    ]
+  },
+  "QmVzPGqxvFxg3SX6G2LPQG8svbc79RyvBLFq8frVsyQ7z8": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 1235351,
+    "sha256": "35zqmFYF7O7YjOYLPDtKDrFS096QAq5IUs1Z1igBWjo=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmW7483ozbSnGBwncy6tg2JvzGLLfByu2wvjjo5wECs8T3": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 88491,
+    "sha256": "aMD4C1ghB0Hnr3MXiyTBFpeZp6NiOP3cNLOkpgQ5wWg=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10",
+      "Gold coin 1/10 oz, SN 11",
+      "Gold coin 1/10 oz, SN 12",
+      "Gold coin 1/10 oz, SN 3",
+      "Gold coin 1/10 oz, SN 4",
+      "Gold coin 1/10 oz, SN 5",
+      "Gold coin 1/10 oz, SN 6",
+      "Gold coin 1/10 oz, SN 7",
+      "Gold coin 1/10 oz, SN 8",
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmWKp9M85612ZFZtgbBcHVKYSjW54Es3rytgk1VMTWHCzK": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "Z2C3O08R3KPKYqsTIizhF3lI7J+A23/ASZlbH2Jsn+I=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-9"
+    ],
+    "assets": [
+      "testnet:479311073"
+    ]
+  },
+  "QmWXSqMdYFeczLp19QCXDS9QHpXH4GL5dtYTSnxchtfeFN": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 438301,
+    "sha256": "W63CAqRJEjfRkC1ceKC6fMlP62/OdXsNpRQAn5+dkT0=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10"
+    ],
+    "assets": []
+  },
+  "QmWnhQutfEJiTrzi5CyULF96auy5iPT8rmwKtq2iAAoAQd": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3392,
+    "sha256": "IfL89+bZLD6OM7l+xK+ZRSynoq75Ha8niryEXC2tDsc=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-11"
+    ],
+    "assets": [
+      "mainnet:1241953297"
+    ]
+  },
+  "QmWnxZ91C4jQxneStEy2UCK22wrUDfrKg5Gqz9ndMXBdo1": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 899491,
+    "sha256": "LWmDq/0yPj9ZhPigEnVNgq1RJJbgCSmxI+xu9R5b0eI=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 16"
+    ],
+    "assets": []
+  },
+  "QmWzWK4scdBhr2pxHAqrsLYD7JPgegzpy1jQrowKnseaSw": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 101827,
+    "sha256": "wHjxJBE5LkomVN+Fs2eDwDuPOIJuqsg418WpTzdLUz0=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 2"
+    ],
+    "assets": []
+  },
+  "QmX5pRKvAfyzd8xR3XBnn2eRNKwe8EETwzRAGC4JFBqhoL": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 776848,
+    "sha256": "dkSUaCNzNblJKBEyNycZCvHgti6vgrwVufPkbuHErcY=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmX9KWt7h4FeyaC9PwCsZjsTnwAwBtfZphKR7m7tHZibo4": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 505013,
+    "sha256": "MU/KWNqz3M51p8fZqBEVW/FvOk3gnep6cosb6MA1X68=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 12"
+    ],
+    "assets": []
+  },
+  "QmXAf8joForMWWKrYHkdHd5cvpV2jPJdBj6WrEAc4dSe92": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 114857,
+    "sha256": "xntAgWo3gSD+D0uh7u5t896gSbqFFaOVYUOqDcC+Gi8=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 8"
+    ],
+    "assets": []
+  },
+  "QmXFHvaPaQ6wguXqS6aTWNYs7d9aTqQSsF6vP7zebmUpye": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2713,
+    "sha256": "d/cSwHxoGvdmtlbYPJ+iIlblzotRcixQ/iX0jxZ3Vgs=",
+    "networks": [],
+    "names": [
+      "gold-coin-1-10-oz-sn-1"
+    ],
+    "assets": []
+  },
+  "QmXNvfyjBrAPGyqyHCUrePrUYKnnd8ada85bAx6Fy6s7cz": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 89645,
+    "sha256": "1yXQksb93FO/Ga+jdG2W6UMXlOlco1u28aE9bds81G8=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 12"
+    ],
+    "assets": []
+  },
+  "QmXUFynXjhbhed2sZYVhKxPBMrZ5MZWxyHGrnAP3djpKcc": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3392,
+    "sha256": "RvLT4tu+Xtz8IwBqgw2nWyw0kjc+EWWRBkOJwU2Skhs=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-12"
+    ],
+    "assets": [
+      "mainnet:1241953349"
+    ]
+  },
+  "QmXXiXnrtR6KgBA5UXReBAih46DZcfzKFrQRxg4QRB9Gp2": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 424019,
+    "sha256": "hLPrCdz+Aw5rgpdpGsrH97G/8hvLupMjzRSt3Shc2WM=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 5"
+    ],
+    "assets": []
+  },
+  "QmXYJ7N5FmKRb3bJR6gXkwKGEM16bvtpUm1XPhM9swxe8Z": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "DBB4P2CfI7w5eakUVKWswJCAn8GviRnX6Le9LbQj2ko=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-5"
+    ],
+    "assets": [
+      "testnet:479310974"
+    ]
+  },
+  "QmXjrP1ojZNTq1bcTnNH1L39tGP2wnxTaZT7WAHT37aFzm": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 421140,
+    "sha256": "2XD57dA6QmTFCSd29fZsLrjSnXact4lbSSsKEeKqAVw=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 11"
+    ],
+    "assets": []
+  },
+  "QmXtaRgFxiAxEUDfQvH3xyuPMKSWFrAZn9qyQZE465t8Vz": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 555943,
+    "sha256": "8c5YcyW/2L6rQrHapLBj5KZ2thin9pPY7sSR++z53yk=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 5"
+    ],
+    "assets": []
+  },
+  "QmYAq6MukN1d9ar2RxWofVp1h5cSdX8Ti6Qswnu8cWeUUj": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2299,
+    "sha256": "jIAKrAAlQ7XlNklp3zj9GCyIYC9OuPALHy+1RhMTyzE=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-oz-sn-15"
+    ],
+    "assets": [
+      "mainnet:2582042254"
+    ]
+  },
+  "QmYeCHutVRnBmPeFTMEJkAKDzq9kwmQ9HeHKNX9NJtScSA": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 884754,
+    "sha256": "0hGBhhA2nyMw5HVtW3mU2nlB7VPEjUA9LRRdjRj3p/o=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 15"
+    ],
+    "assets": []
+  },
+  "QmYq8rHpJP7XYJ5TD9s9kFPyvsjjURqfqVD4MTw3ZQHLJP": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "x+LTAujnIrgysDXZFYzoW6Bq4212DUm54jJP8moFfmg=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-4"
+    ],
+    "assets": [
+      "mainnet:1241952978"
+    ]
+  },
+  "QmZGucGavZsWwzXSGUCs8gfKoDA5aw4zFbWyLi3rcvUTKq": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 1689364,
+    "sha256": "0AaUOm6bAc+CjaYp/bb/O4Rufe5n5Ny8IwAzujhGk04=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10",
+      "Gold coin 1/10 oz, SN 11",
+      "Gold coin 1/10 oz, SN 12",
+      "Gold coin 1/10 oz, SN 3",
+      "Gold coin 1/10 oz, SN 4",
+      "Gold coin 1/10 oz, SN 5",
+      "Gold coin 1/10 oz, SN 6",
+      "Gold coin 1/10 oz, SN 7",
+      "Gold coin 1/10 oz, SN 8",
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmZhNoYaVicXF4MM67WizNmvn7tFKgWwinFcuS4eA1MPoW": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 1656131,
+    "sha256": "cA5w4g858HD4rFoE3qSuf+BK6/y0jFKhBgR66kMLzUg=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10",
+      "Gold coin 1/10 oz, SN 11",
+      "Gold coin 1/10 oz, SN 12",
+      "Gold coin 1/10 oz, SN 3",
+      "Gold coin 1/10 oz, SN 4",
+      "Gold coin 1/10 oz, SN 5",
+      "Gold coin 1/10 oz, SN 6",
+      "Gold coin 1/10 oz, SN 7",
+      "Gold coin 1/10 oz, SN 8",
+      "Gold coin 1/10 oz, SN 9"
+    ],
+    "assets": []
+  },
+  "QmZhdz6kGPskHp9eNE2i91si2BWmGeP3JfJfrqDursNvgN": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 936154,
+    "sha256": "EbTHYWJcUlQqkqPN+KkxxYFwFO55FyitGLCErq24fe8=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 15"
+    ],
+    "assets": []
+  },
+  "Qma9UydU3XDZ6Pzx8aD6vXxVeUmKGnR3QCWUBhGqKcn2Td": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 94286,
+    "sha256": "pYJS8pkrh+1RessyLU61/+RLY83SC6IikDPlnuOuuKc=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 10"
+    ],
+    "assets": []
+  },
+  "QmaDCXH1sRgyU92z5aKRRvLkT6fYryNvo228QjYG3q7JUQ": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 379104,
+    "sha256": "IE3vTj8yosTdplF5dsUWKZjETdPW7EZ39qjPQN0BqL8=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 3"
+    ],
+    "assets": []
+  },
+  "QmaNEhZgax1YDZchaRprXAkGCALXgLDLvvW2XPKekB4hs1": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 539805,
+    "sha256": "Ol+KMn+kc0kqci6BkEkrOim6yiWhIMuHOeP4D3KXQXI=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 3"
+    ],
+    "assets": []
+  },
+  "QmaRosqPt63aSyA5MZLTZWyURMtRBeQNxiFhpmiSvZ6Qpj": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 531248,
+    "sha256": "3xHrbDAWqCKHDKHmb2WnDZlQ4RTgWynA71Qw0SvSWnc=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 6"
+    ],
+    "assets": []
+  },
+  "QmaST4GhYEhZ4TtTAPFLAchn2RZCXg6YBCQtxhxpWXZZnV": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "nMpKLhvsdOQC1XHPboI0cfy76TR6q+MQ9i60WJYwF+s=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-6"
+    ],
+    "assets": [
+      "mainnet:1241953068"
+    ]
+  },
+  "QmaSYNkK5hggTo9KyR5u8fcEsdWoN81e5c4LcRZZGzhXJM": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "KFg9mBrIDoFibPB0KaPFLN6oNODr0L7jNqTwvzT+vOc=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-8"
+    ],
+    "assets": [
+      "mainnet:1241953174"
+    ]
+  },
+  "Qman5a6jqtDhbUegu1yfdjnUddYkgAsFLcRVcDShPQSzaC": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3392,
+    "sha256": "OcpbI3FsMBV3uMR8iTjRB5xCmDv7a1zS3cYwiiA8U0g=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-12"
+    ],
+    "assets": [
+      "testnet:479311129"
+    ]
+  },
+  "Qmb6LbLnHvHo7fJ3RpUyZUEoSvrH7obHcnxGeoWdtJZmNJ": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 375164,
+    "sha256": "tUgTe4AQWHTe/u75vvGPjNeI3vV9ojdEY2GIbQa6Fd0=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 11"
+    ],
+    "assets": []
+  },
+  "QmbJexwRra5p3M2tWNZPTMdnFSQAYnqBaffWDez1N4kFy1": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 98057,
+    "sha256": "k63TTyu0sCZCJY+zPyVmWt4jkGTQ5jGSpQwYcaWDFus=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 7"
+    ],
+    "assets": []
+  },
+  "QmbLC4dAEhd9seJEsGbFpbawDbu2nP7zLhvHK1oF5FTUbo": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 368197,
+    "sha256": "9G0n5n33sZhhj5JuMS9aGfMLBIFRsP+elY0IS4F6cjA=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 13"
+    ],
+    "assets": []
+  },
+  "QmbaVT36CaoLubZ95nn4z599DzPWUKJ19gviC5NNQiEzZi": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2148,
+    "sha256": "7KzYAVAz8kPufqUV0pR7nVfFzhmGMtOl4qk3Qq4SX44=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-oz-sn-2"
+    ],
+    "assets": [
+      "mainnet:1241952869"
+    ]
+  },
+  "QmbpnQ1FqZCnVnSkueFNij5FvtQDS9nZnVJnS49gWxzp4M": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3392,
+    "sha256": "Q9VCL9a0wHOMS3paDe1PZC01GIXnNr6+4p6eIduOp4k=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-10"
+    ],
+    "assets": [
+      "testnet:479311081"
+    ]
+  },
+  "Qmc3jcVpx8sZBgjdxxtJSdKPxvCTQbYDtWRWqnb9x4BThi": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 82780,
+    "sha256": "Do6bX/wI0gRf2zaExv/XbdtRboMYPJ8upmklPWVOqbM=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 11"
+    ],
+    "assets": []
+  },
+  "QmcA5ZNr4i8aqZHiNcWjFzE4cKJidKKUwuZf4dpDBayPVY": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 95024,
+    "sha256": "/MjBvBagQZjjzp2qz86vdDKakVpir73uemBsn4p7WZE=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 16"
+    ],
+    "assets": []
+  },
+  "QmcG78wNMAd6nkUrA8NqWX9GiKB5cCzsTbu7ZnzbiPYpHA": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 87827,
+    "sha256": "VcnbFVb0HSlrpSY62oqNZjPFzWpFfkRRe/MxsPoXRWk=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 4"
+    ],
+    "assets": []
+  },
+  "QmcKYozcKAPyfYsDvxKocPf7DvEt1iaabDjAnQKFXxc5EL": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 88002,
+    "sha256": "FUYqKPF7wTg8U5Z1B2QzruE97HjBg3aygMnAYq+KjBA=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 7"
+    ],
+    "assets": []
+  },
+  "QmcNGodrDqrpSjWFBvwS5aZC6eVvWrbmFJvFqdXJbMWCvb": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 96037,
+    "sha256": "KW1DLPE2hRI0ZJk4kdVBf8O0aUAnTQ2SI8gKvUDe/cw=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 15"
+    ],
+    "assets": []
+  },
+  "QmcPc7xEKtFzFySDkRMkpKB5gZ7Er4XaSWpYZnvhcWaAwv": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 113078,
+    "sha256": "m6TaxFd3gbLKrGQmFOn4Ec2S9hmaJa9aOZEv5TEUZvA=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 12"
+    ],
+    "assets": []
+  },
+  "QmcPskppbbXkVnzutVYdg4un8Q5mjH3JH19SDRibg5YWXb": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 101038,
+    "sha256": "tWJoRi3jkxrMv+paS5bsbfgdLGPxpcfjuOhTZfh1MYo=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 13"
+    ],
+    "assets": []
+  },
+  "QmcSK9WxbPPFMujnn4e9TfnXLdDkHj3QGaW7tPoDLsY3sE": {
+    "kind": "image",
+    "contentType": "image/jpeg",
+    "size": 316788,
+    "sha256": "eGWt6yXU//xE2mCZ8Zb2/z6EJp5UXsAwy6mU+L/aVcE=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, sn 1"
+    ],
+    "assets": []
+  },
+  "QmcTUExHafVLoUW6FmqoaDhvRmYL7ZNyTmYt7pAYCUA3S3": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 434207,
+    "sha256": "c1nWllZarebg1Cpd2n1V+iXVeaVf9OOZrR2wddWqnYc=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 4"
+    ],
+    "assets": []
+  },
+  "QmcXbVpixSDamLXsBTWPUigeEctqWU3JhnKdbDrMt2SuAb": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 88567,
+    "sha256": "FPVjcFxIZpf6DV/h8tdZ/lNER7HcLbEhluwICNOCtvc=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmcjaUz1ANS5ZcLU2iRTUBXDSyNecYJTNoaseG6espJFH6": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 116045,
+    "sha256": "AguDLu8m0LUxcsK2bhCmzZ7ZmH2Rnbpqkxwt9lpo9/I=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 6"
+    ],
+    "assets": []
+  },
+  "QmcuzGh5Sd2iskcXJRZJW6VwY6P8pmARYFsAM8Vrf9D8oL": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 375268,
+    "sha256": "G7ITS2jpbimXfLtSCccvcsvBULm5fl3TGgFc8u7gysw=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 13"
+    ],
+    "assets": []
+  },
+  "Qmd3hURXC6vN85Ej35xHpQR9XZk4foE3r3eD4mYxYGpUGd": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 684930,
+    "sha256": "86w4sRkmM0nWYJdqQS3MyZ50vfLYQ0PXxuWzjqqMcBw=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 2"
+    ],
+    "assets": []
+  },
+  "QmdLYhGE9W14Ay2gQ34oAKS3r7V9DooefGnxVztASogJLY": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 88276,
+    "sha256": "HpBwcU6Pg9KcdTPU3y14oiA+f0RAT8/mAcJuVSGrg3c=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 8"
+    ],
+    "assets": []
+  },
+  "QmdMoUyAkB2XmLVLK4nLzHXzoJmKFYu9iVaQFyw3XKb5cT": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 1858492,
+    "sha256": "TCj6vUPrF37cvVEgzTHWUo9PS4cPLaFjTaC7Uwr6Ez0=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 14"
+    ],
+    "assets": []
+  },
+  "QmdkW74pDxASzh6NpiGAVX5B4p89FymUguLcAFqiukF5yK": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "JP6uDm/a+Y6vsojq7tP0ZqzL5vkWpP9UiNJcXkMNwFY=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-6"
+    ],
+    "assets": [
+      "testnet:479311041"
+    ]
+  },
+  "Qme2bRhr1roGqzFhGUnWT3cW55PgbArmACPfbVNSP7ThS6": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 637,
+    "sha256": "KSPjvFvlzPFlMtG5ilUqResHq+KpVXDmvF07nYBs0eI=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold",
+      "gold"
+    ],
+    "assets": [
+      "mainnet:1241944285"
+    ]
+  },
+  "Qme7yu6D4KphBLT7zdwx4BsQ2FpH3HkGP2Tca3kuDH2RZ2": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 99864,
+    "sha256": "2752kZ2dKC4FDhYKzcQfiWLcsqOHGr5picT10OMCHFE=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 13"
+    ],
+    "assets": []
+  },
+  "QmehZtjBoeaxU95SWwbrTXhTxXY7G2KL3d1mvizkj9yW7E": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 645,
+    "sha256": "OtENwfq99p6QQ0uMHlm8eY/4lBPHxyRB/k+HL40QqJs=",
+    "networks": [],
+    "names": [
+      "dao"
+    ],
+    "assets": []
+  },
+  "QmejWinZbKRstTNR2huudvUqLNyx9mnPNfiA2BQNHjfiMg": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 119003,
+    "sha256": "9vhsBrw28PiUghZrOTzfUfxRdeLZTp14kjeUM3V+jdc=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1/10 oz, SN 4"
+    ],
+    "assets": []
+  },
+  "QmekXfDzpuwG1uDCHW1jjLrtqMVv2udySzufAmHBTiVibF": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 93971,
+    "sha256": "x3UAC/+JuPo9uzSsEUs0nEUDNxc6RiHEut7e1PLRFGM=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  },
+  "QmeoWUBD79HGLjN5ktdvKChBAM886D9fsZMwcX5et4SmKN": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 2303,
+    "sha256": "4f4rifHvwOLhsfv+DvadboNKM/5Qj9XwAtiPwmSdMuI=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-oz-sn-13"
+    ],
+    "assets": [
+      "mainnet:1334981098"
+    ]
+  },
+  "QmesrsxFppdhGMAanDtr12wG2RhmrVmpFHsrnTuEh72mhk": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3392,
+    "sha256": "o3dBLXFJI3g1jFTxbdSmOzXO9TN01CM7nw6Mfdzq4n0=",
+    "networks": [
+      "testnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "testnet/gold-coin-1-10-oz-sn-11"
+    ],
+    "assets": [
+      "testnet:479311122"
+    ]
+  },
+  "Qmf7geovtAbE7dtfRMCxEeJvLLByUQzdzdXj97mszQz1GF": {
+    "kind": "metadata",
+    "contentType": "application/json",
+    "size": 3386,
+    "sha256": "tQZlQqFMD7X0H3ahAjEWYEPG4ZA4aMKaAgXkH3QW7B8=",
+    "networks": [
+      "mainnet"
+    ],
+    "names": [
+      "GoldCoin",
+      "mainnet/gold-coin-1-10-oz-sn-9"
+    ],
+    "assets": [
+      "mainnet:1241953214"
+    ]
+  },
+  "Qmf8yis5ER6prXdTnkAvt1jNRG7uAB67Vx2BuR8DGp7x8s": {
+    "kind": "image",
+    "contentType": "image/png",
+    "size": 593581,
+    "sha256": "m67T8TaPQxGh2ggpsfeUqfNECdUTl7FO9kF9qcKvW5w=",
+    "networks": [
+      "mainnet",
+      "testnet"
+    ],
+    "names": [
+      "Gold coin 1 oz, SN 1"
+    ],
+    "assets": []
+  }
+}
