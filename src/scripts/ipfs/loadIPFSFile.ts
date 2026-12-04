@@ -10,11 +10,12 @@ interface ICache {
 const isMetadata = (data: unknown) => !!data && typeof data === 'object' && !Array.isArray(data)
 
 // The BFF of the current network is the primary source. The fallback is the git mirror of all
-// project files (the ipfs branch of this repository, every file is stored under its hash).
+// project files (the ipfs branch of this repository). It stores every file as {hash}.{ext};
+// this loader reads only ARC-3 metadata, which is always {hash}.json.
 // The public IPFS gateways are not used: ipfs.io and dweb.link no longer serve plain http clients.
 const mirror = 'https://raw.githubusercontent.com/scholtz/gold-asa-frontend/ipfs/'
 const primarySource = 0
-const getSources = (hash: string) => [getIPFSUrl(hash), `${mirror}${hash}`]
+const getSources = (hash: string) => [getIPFSUrl(hash), `${mirror}${hash}.json`]
 const requestTimeoutMs = 8000
 const cacheDays = 30
 const retryDelayMs = 500

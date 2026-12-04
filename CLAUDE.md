@@ -59,7 +59,7 @@ State is also persisted to `localStorage` key `state`, and stored values are mer
 
 ## IPFS data
 
-Token/coin metadata (ARC-3 JSON) and pictures are loaded from `{bff}/ipfs/{hash}` of the configured BFF (`src/scripts/ipfs/getIPFSUrl.ts`; never hardcode a BFF host). The orphan branch `ipfs` of this repo mirrors every project IPFS file (mainnet and testnet) under its hash, with `index.json` describing them; the BFF reads it in parallel with the IPFS gateways and `loadIPFSFile` falls back to it directly. When a coin or token is minted, add its metadata and pictures to that branch (see its README), otherwise loading depends on the IPFS gateways. Pushing the `ipfs` branch does not deploy (it has no workflow).
+Token/coin metadata (ARC-3 JSON) and pictures are loaded from `{bff}/ipfs/{hash}` of the configured BFF (`src/scripts/ipfs/getIPFSUrl.ts`; never hardcode a BFF host). The orphan branch `ipfs` of this repo mirrors every project IPFS file (mainnet and testnet) as `{hash}.{ext}` with a descriptor `{hash}.meta.json` (file name, mime type, sha256) and `index.json` holding all descriptors; the BFF reads it in parallel with the IPFS gateways and `loadIPFSFile` falls back to it directly. When a coin or token is minted, add its metadata and pictures to that branch (see its README), otherwise loading depends on the IPFS gateways. Pushing the `ipfs` branch does not deploy (it has no workflow).
 
 ## Things to be careful about
 
