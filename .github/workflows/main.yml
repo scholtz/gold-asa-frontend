@@ -4,8 +4,20 @@ on:
     branches:
       - main
 jobs:
+  # Gate: real login and swap on testnet with the build of this commit (see live-test.yml).
+  # It runs, and a failure stops the deployment, only when the repository variable LIVE_TEST_REQUIRED is 'true'.
+  live-test:
+    if: ${{ vars.LIVE_TEST_REQUIRED == 'true' }}
+    uses: ./.github/workflows/live-test.yml
+    secrets:
+      LIVE_TEST_EMAIL: ${{ secrets.LIVE_TEST_EMAIL }}
+      LIVE_TEST_PASSWORD: ${{ secrets.LIVE_TEST_PASSWORD }}
+
   deploy:
     name: "Deploy main branch"
+    needs: live-test
+    # deploy when the gate passed or is switched off (skipped), not when it failed or was cancelled
+    if: ${{ !failure() && !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - name: Configure SSH

@@ -1,0 +1,54 @@
+name: Live test (testnet login and swap)
+
+# Builds this commit, serves it on http://localhost:5173 (an origin the testnet BFF allows) with the testnet
+# config of public/config.json and runs playwright-live/auth-swap.spec.ts against it: a real email + password
+# login at the testnet BFF and a real Algo -> gold -> Algo swap (at most 10 testnet Algo) with Biatec Router.
+#
+# Secrets: LIVE_TEST_EMAIL, LIVE_TEST_PASSWORD (a testnet-only account). Variable: LIVE_TEST_ADDRESS (optional).
+# main.yml calls this workflow before the deployment when the repository variable LIVE_TEST_REQUIRED is 'true'.
+on:
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      LIVE_TEST_EMAIL:
+        required: true
+      LIVE_TEST_PASSWORD:
+        required: true
+
+# the test trades with one account: never run it twice at the same time
+concurrency:
+  group: live-test-account
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  auth-swap:
+    name: Login and swap on testnet
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Type-check and build
+        run: pnpm run build
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Login and swap against the built site
+        # no traces, videos or screenshots are recorded by this spec (it types the password), nothing is uploaded
+        run: >-
+          pnpm exec start-server-and-test
+          'vite preview --port 5173 --strictPort' http://localhost:5173
+          'pnpm run test:live:swap'
+        env:
+          CI: 'true'
+          LIVE_URL: http://localhost:5173
+          LIVE_TEST_EMAIL: ${{ secrets.LIVE_TEST_EMAIL }}
+          LIVE_TEST_PASSWORD: ${{ secrets.LIVE_TEST_PASSWORD }}
+          LIVE_TEST_ADDRESS: ${{ vars.LIVE_TEST_ADDRESS }}
