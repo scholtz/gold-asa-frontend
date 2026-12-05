@@ -15,11 +15,12 @@ const status = reactive({
 
 let loadRun = 0
 /** Loads the account of the logged in user from the BFF. A failure is shown with a retry, never an endless spinner. */
-async function getAccount() {
+async function getAccount(silent = false) {
   const header = store.state.authState?.arc14Header
   if (!header) return
   const run = ++loadRun
-  status.loadingState = true
+  // a silent reload (after the email was verified) keeps the page, and the form on it, as it is
+  if (!silent) status.loadingState = true
   status.error = ''
   try {
     const account = await bffAccount(header)
@@ -29,6 +30,7 @@ async function getAccount() {
   } catch (e: any) {
     if (run !== loadRun) return
     console.error('failed to load the account', e)
+    if (silent) return
     const code = e?.response?.status
     status.error =
       code === 401 || code === 403
@@ -50,7 +52,7 @@ watch(store.state.authState, async () => {
   }
 })
 async function reloadAccount(): Promise<void> {
-  await getAccount()
+  await getAccount(true)
 }
 async function logout() {
   await store.state.authComponent?.logout()
@@ -80,7 +82,7 @@ onMounted(async () => {
           We could not load your account information: {{ status.error }}
         </Message>
         <div class="forced__actions">
-          <Button @click="getAccount">Try again</Button>
+          <Button @click="getAccount()">Try again</Button>
           <Button severity="secondary" @click="logout">Log out</Button>
         </div>
       </div>

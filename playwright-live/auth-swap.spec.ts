@@ -209,6 +209,7 @@ test('email + password login, then Algo -> gold -> Algo swap with Biatec Router'
 
   if (before.gold === null) {
     // first run of a new account: opt in to the gold token
+    await expect(page.locator('.ui-toast')).toHaveCount(0, { timeout: 15_000 })
     await page.getByRole('button', { name: 'Open Gold account' }).click()
     await confirmSignature(page)
     await expect
@@ -239,6 +240,8 @@ test('email + password login, then Algo -> gold -> Algo swap with Biatec Router'
     for (let attempt = 1; ; attempt++) {
       const quote = await quotedAlgo(page, side, grams)
       const done = check(quote.algo)
+      // a toast of the previous transaction (5 s) must not be taken for the result of this one
+      await expect(page.locator('.ui-toast')).toHaveCount(0, { timeout: 15_000 })
       await quote.button.click()
       await confirmSignature(page)
       try {
