@@ -54,3 +54,15 @@ test('going back from a linked page returns to the same place in the FAQ', async
   await expect(page).toHaveURL(/\/faq#faq-fees$/)
   await expect(item).toBeInViewport()
 })
+
+test('going back from a section link returns to the top of the FAQ', async ({ page }) => {
+  await page.goto('/faq')
+  await page
+    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByText('Risks and support')
+    .click()
+  await expect(page.locator('#faq-section-risks-title')).toBeInViewport()
+  await page.goBack()
+  await expect(page).toHaveURL(/\/faq$/)
+  await expect(page.getByRole('heading', { level: 1 })).toBeInViewport()
+})

@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import Layout from '@/layouts/AuthLayout.vue'
 import UiIcon from '@/components/ui/UiIcon.vue'
-import { nextTick, onMounted, watch } from 'vue'
+import { ref } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { faqSections } from './faqItems'
+import { useLinkedQuestion } from './useLinkedQuestion'
 
 const { t } = useI18n()
 const route = useRoute()
@@ -12,16 +13,9 @@ const route = useRoute()
 /** the answer of a question; a line break in the text starts a new paragraph */
 const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
 
-/** a link to a question (/faq#faq-location) opens its answer */
-const openLinkedQuestion = async () => {
-  await nextTick()
-  if (!route.hash) return
-  // vue-router has already decoded the hash
-  const element = document.getElementById(route.hash.slice(1))
-  if (element instanceof HTMLDetailsElement) element.open = true
-}
-onMounted(openLinkedQuestion)
-watch(() => route.hash, openLinkedQuestion)
+/** the questions; the layout may render them later (e.g. while a logged-in account loads) */
+const content = ref<HTMLElement | null>(null)
+useLinkedQuestion(content, () => route.hash)
 </script>
 
 <template>
@@ -35,11 +29,15 @@ watch(() => route.hash, openLinkedQuestion)
     </header>
 
     <section class="section">
-      <div class="container faq">
+      <div ref="content" class="container faq">
         <nav class="faq__toc" :aria-label="t('faq.title')">
-          <a v-for="section in faqSections" :key="section.id" :href="`#faq-section-${section.id}`">
+          <RouterLink
+            v-for="section in faqSections"
+            :key="section.id"
+            :to="{ hash: `#faq-section-${section.id}` }"
+          >
             {{ t(`faq.sections.${section.id}`) }}
-          </a>
+          </RouterLink>
         </nav>
 
         <section
