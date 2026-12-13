@@ -16,6 +16,11 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
 /** the questions; the layout may render them later (e.g. while a logged-in account loads) */
 const content = ref<HTMLElement | null>(null)
 useLinkedQuestion(content, () => route.hash)
+
+/** a section link to the hash already in the URL is not a navigation, so scroll here */
+const onSectionLink = (id: string) => {
+  if (route.hash === `#${id}`) document.getElementById(id)?.scrollIntoView()
+}
 </script>
 
 <template>
@@ -35,6 +40,7 @@ useLinkedQuestion(content, () => route.hash)
             v-for="section in faqSections"
             :key="section.id"
             :to="{ hash: `#faq-section-${section.id}` }"
+            @click="onSectionLink(`faq-section-${section.id}`)"
           >
             {{ t(`faq.sections.${section.id}`) }}
           </RouterLink>

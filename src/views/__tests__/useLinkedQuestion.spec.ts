@@ -80,7 +80,8 @@ describe('useLinkedQuestion', () => {
     wrapper.unmount()
   })
 
-  it('ignores a hash that is not on the page or is outside the questions', async () => {
+  it('scrolls to the top for a hash that is not a part of the questions', async () => {
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {})
     const outside = document.createElement('div')
     outside.id = 'outside'
     document.body.append(outside)
@@ -92,6 +93,42 @@ describe('useLinkedQuestion', () => {
     await nextTick()
 
     expect(scrollIntoView).not.toHaveBeenCalled()
+    expect(scrollTo).toHaveBeenCalledTimes(2)
+    expect(scrollTo).toHaveBeenLastCalledWith({ left: 0, top: 0 })
+    scrollTo.mockRestore()
+    wrapper.unmount()
+  })
+
+  it('does not pull the reader back when only the content re-renders', async () => {
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+    expect(scrollIntoView).toHaveBeenCalledTimes(1)
+
+    // e.g. logging in: the layout shows a spinner, then the content again
+    shown.value = false
+    await nextTick()
+    shown.value = true
+    await nextTick()
+
+    expect(scrollIntoView).toHaveBeenCalledTimes(1)
+    wrapper.unmount()
+  })
+
+  it('handles a hash again after the page left it', async () => {
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+    hash.value = ''
+    await nextTick()
+    details('faq-fees').open = false
+    hash.value = '#faq-fees'
+    await nextTick()
+
+    expect(scrollIntoView).toHaveBeenCalledTimes(2)
+    expect(details('faq-fees').open).toBe(true)
     wrapper.unmount()
   })
 })

@@ -6,14 +6,10 @@ const router = createRouter({
   scrollBehavior(to) {
     return new Promise((resolve) => {
       setTimeout(() => {
-        // a link to an element of the page (e.g. /faq#faq-location) scrolls to it, below the sticky
-        // header; vue-router has already decoded the hash
-        const target = to.hash ? document.getElementById(to.hash.slice(1)) : null
-        if (target) {
-          const header = parseInt(
-            getComputedStyle(document.documentElement).getPropertyValue('--header-height')
-          )
-          resolve({ el: target, top: (header || 72) + 16 })
+        // a page with meta.scrollsToHash scrolls to its #anchors itself (e.g. the FAQ, whose content
+        // may render later), so the router leaves the scroll position to it
+        if (to.hash && to.meta.scrollsToHash) {
+          resolve(false)
           return
         }
         resolve({ left: 0, top: 0 })
@@ -55,7 +51,8 @@ const router = createRouter({
     {
       path: '/faq',
       name: 'faq',
-      component: () => import('../views/FaqView.vue')
+      component: () => import('../views/FaqView.vue'),
+      meta: { scrollsToHash: true }
     },
     {
       path: '/contact-us',

@@ -66,3 +66,24 @@ test('going back from a section link returns to the top of the FAQ', async ({ pa
   await expect(page).toHaveURL(/\/faq$/)
   await expect(page.getByRole('heading', { level: 1 })).toBeInViewport()
 })
+
+test('a section link clicked again scrolls back to its section', async ({ page }) => {
+  await page.goto('/faq')
+  const risks = page
+    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByText('Risks and support')
+  await risks.click()
+  await expect(page.locator('#faq-section-risks-title')).toBeInViewport()
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await expect(page.locator('#faq-section-risks-title')).not.toBeInViewport()
+  await risks.click()
+  await expect(page.locator('#faq-section-risks-title')).toBeInViewport()
+})
+
+test('other pages still open at the top', async ({ page }) => {
+  await page.goto('/faq')
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  await page.locator('footer').getByRole('link', { name: 'Price list' }).click()
+  await expect(page).toHaveURL(/\/price-list$/)
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
+})
