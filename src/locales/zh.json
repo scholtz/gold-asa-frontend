@@ -119,7 +119,8 @@
     "goldToken": "黄金代币",
     "mainNet": "主网",
     "testNet": "测试网",
-    "language": "语言"
+    "language": "语言",
+    "faq": "常见问题"
   },
   "emailVerification": {
     "byVerifying": "通过验证您的邮箱，您接受我们",

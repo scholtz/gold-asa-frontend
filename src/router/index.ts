@@ -3,9 +3,17 @@ import PublicHomeView from '../views/HomeView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta?.env?.BASE_URL),
-  scrollBehavior(to, from, savedPosition) {
-    return new Promise((resolve, reject) => {
+  scrollBehavior(to) {
+    return new Promise((resolve) => {
       setTimeout(() => {
+        // a link to an element of the page (e.g. /faq#faq-location) scrolls to it, below the sticky header
+        if (to.hash && document.getElementById(decodeURIComponent(to.hash.slice(1)))) {
+          const header = parseInt(
+            getComputedStyle(document.documentElement).getPropertyValue('--header-height')
+          )
+          resolve({ el: to.hash, top: (header || 72) + 16 })
+          return
+        }
         resolve({ left: 0, top: 0 })
       }, 1)
     })
@@ -41,6 +49,11 @@ const router = createRouter({
       path: '/about-asa-gold',
       name: 'auth-about-asa-gold',
       component: () => import('../views/AboutUsView.vue')
+    },
+    {
+      path: '/faq',
+      name: 'faq',
+      component: () => import('../views/FaqView.vue')
     },
     {
       path: '/contact-us',

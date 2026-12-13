@@ -119,7 +119,8 @@
     "goldToken": "Arany Token",
     "mainNet": "MainNet",
     "testNet": "TestNet",
-    "language": "Nyelv"
+    "language": "Nyelv",
+    "faq": "GYIK"
   },
   "emailVerification": {
     "byVerifying": "Az email hitelesítésével elfogadja a",

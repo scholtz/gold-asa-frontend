@@ -34,6 +34,7 @@ const year = new Date().getFullYear()
         <nav class="site-footer__col" :aria-label="t('footer.ourLinks')">
           <h2>{{ t('footer.ourLinks') }}</h2>
           <RouterLink to="/about-asa-gold">{{ t('footer.aboutAsaGoldProject') }}</RouterLink>
+          <RouterLink to="/faq">{{ t('footer.faq') }}</RouterLink>
           <RouterLink to="/contact-us">{{ t('footer.contactUs') }}</RouterLink>
           <RouterLink to="/gdpr/latest">{{ t('footer.gdprPolicy') }}</RouterLink>
           <RouterLink to="/terms/latest">{{ t('footer.termsAndAgreement') }}</RouterLink>
