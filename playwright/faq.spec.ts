@@ -107,3 +107,12 @@ test('a deep link to a question that does not exist opens the FAQ at the top', a
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Frequently asked questions')
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
 })
+
+test('a section link keeps the query of the page', async ({ page }) => {
+  await page.goto('/faq?utm_source=newsletter')
+  await page
+    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByText('Risks and support')
+    .click()
+  await expect(page).toHaveURL(/\/faq\?utm_source=newsletter#faq-section-risks$/)
+})

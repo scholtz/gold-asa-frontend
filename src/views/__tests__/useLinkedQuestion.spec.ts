@@ -28,6 +28,7 @@ const details = (id: string) => document.getElementById(id) as HTMLDetailsElemen
 
 describe('useLinkedQuestion', () => {
   const scrollIntoView = vi.fn()
+  const original = Element.prototype.scrollIntoView
 
   beforeEach(() => {
     shown.value = false
@@ -37,6 +38,7 @@ describe('useLinkedQuestion', () => {
   })
   afterEach(() => {
     document.body.innerHTML = ''
+    Element.prototype.scrollIntoView = original
   })
 
   it('opens and scrolls to a linked question that renders after the navigation', async () => {
@@ -99,22 +101,51 @@ describe('useLinkedQuestion', () => {
     wrapper.unmount()
   })
 
-  it('opens the linked question again, without scrolling, when the content re-renders', async () => {
+  it('opens and scrolls to the linked question again when the content re-renders', async () => {
     shown.value = true
     hash.value = '#faq-fees'
     const wrapper = mount(Page, { attachTo: document.body })
     await nextTick()
     expect(scrollIntoView).toHaveBeenCalledTimes(1)
 
-    // e.g. logging in: the layout shows a spinner, then the content again
+    // e.g. a restored login: the layout shows a spinner, then the content again
     shown.value = false
     await nextTick()
     shown.value = true
     await nextTick()
 
-    expect(scrollIntoView).toHaveBeenCalledTimes(1)
     expect(details('faq-fees').open).toBe(true)
+    expect(scrollIntoView).toHaveBeenCalledTimes(2)
+    expect(scrollIntoView.mock.instances[1]).toBe(details('faq-fees'))
     wrapper.unmount()
+  })
+
+  it('does not pull back a reader who moved on when the content re-renders', async () => {
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+    expect(scrollIntoView).toHaveBeenCalledTimes(1)
+
+    window.dispatchEvent(new Event('wheel'))
+    shown.value = false
+    await nextTick()
+    shown.value = true
+    await nextTick()
+
+    expect(details('faq-fees').open).toBe(true)
+    expect(scrollIntoView).toHaveBeenCalledTimes(1)
+    wrapper.unmount()
+  })
+
+  it('stops listening to the reader when the page is gone', async () => {
+    const remove = vi.spyOn(window, 'removeEventListener')
+    const wrapper = mount(Page, { attachTo: document.body })
+    wrapper.unmount()
+    expect(remove.mock.calls.map(([type]) => type).sort()).toEqual(
+      ['keydown', 'pointerdown', 'touchmove', 'wheel'].sort()
+    )
+    remove.mockRestore()
   })
 
   it('handles a hash again after the page left it', async () => {

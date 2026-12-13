@@ -1,4 +1,7 @@
-import { watch, type Ref } from 'vue'
+import { onScopeDispose, watch, type Ref } from 'vue'
+
+/** input that shows the reader moved on from the linked question (scrolling, keys, clicks) */
+const readerInputs = ['wheel', 'touchmove', 'keydown', 'pointerdown'] as const
 
 /**
  * A link to a question of the page (e.g. /faq#faq-location) opens the question (a <details>
@@ -7,14 +10,25 @@ import { watch, type Ref } from 'vue'
  * e.g. while the layout waits for a logged-in account to load. The route of the page has
  * `meta.scrollsToHash`, so the router leaves the scrolling of a #hash to this.
  *
- * Each hash is scrolled to once: when the content only re-renders (e.g. after logging in), the
- * linked question opens again but the reader is not pulled back to it.
+ * When the content re-renders (e.g. the layout shows a spinner while a restored login loads the
+ * account, then the content again), the linked question opens again, and it is scrolled to again
+ * unless the reader has scrolled, typed or clicked since, so a reader who moved on is not pulled
+ * back.
  *
  * @param content the element holding the questions; null while it is not rendered
  * @param hash the current route hash, already decoded by vue-router (e.g. '#faq-location')
  */
 export function useLinkedQuestion(content: Ref<HTMLElement | null>, hash: () => string) {
   let handled = ''
+  let readerMoved = false
+  const onReaderInput = () => {
+    readerMoved = true
+  }
+  for (const type of readerInputs) addEventListener(type, onReaderInput, { passive: true })
+  onScopeDispose(() => {
+    for (const type of readerInputs) removeEventListener(type, onReaderInput)
+  })
+
   watch(
     [content, hash],
     ([element, current]) => {
@@ -23,8 +37,11 @@ export function useLinkedQuestion(content: Ref<HTMLElement | null>, hash: () => 
       const target = document.getElementById(current.slice(1))
       const found = target && element.contains(target) ? target : null
       if (found instanceof HTMLDetailsElement) found.open = true
-      if (current === handled) return
-      handled = current
+      if (current === handled && readerMoved) return
+      if (current !== handled) {
+        handled = current
+        readerMoved = false
+      }
       if (found) found.scrollIntoView()
       // nothing to show: start at the top, as the router does for other pages
       else window.scrollTo({ left: 0, top: 0 })

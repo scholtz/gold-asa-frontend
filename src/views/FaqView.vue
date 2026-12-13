@@ -29,7 +29,7 @@ const onSectionLink = (event: MouseEvent, id: string) => {
   event.preventDefault()
   // the hash already in the URL is not a navigation, so scroll here
   if (route.hash === `#${id}`) document.getElementById(id)?.scrollIntoView()
-  else router.push({ hash: `#${id}` })
+  else router.push({ query: route.query, hash: `#${id}` })
 }
 </script>
 
