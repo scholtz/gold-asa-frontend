@@ -12,6 +12,8 @@ const router = createRouter({
           resolve(false)
           return
         }
+        // also Back / Forward start at the top: most pages render their content asynchronously, so a
+        // restored position (savedPosition) would land in the wrong place
         resolve({ left: 0, top: 0 })
       }, 1)
     })
