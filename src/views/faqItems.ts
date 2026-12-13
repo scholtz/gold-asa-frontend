@@ -1,9 +1,11 @@
-/** A link shown under an answer: an app route (`to`) or a file / mailto address (`href`) */
+/** A link shown under an answer: an app route (`to`), a file (`href`) or an e-mail address (`email`) */
 export interface FaqLink {
-  /** key under `faq.links` with the link text */
+  /** key under `faq.links` with the link text (for an e-mail, the text shown before the address) */
   label: string
   to?: string
   href?: string
+  /** kept out of the locale files because vue-i18n treats `@` specially */
+  email?: string
 }
 
 export interface FaqItem {
@@ -83,8 +85,8 @@ export const faqSections: FaqSection[] = [
       {
         id: 'contact',
         links: [
-          { label: 'complaints', href: 'mailto:complaints@asa.gold' },
-          { label: 'legal', href: 'mailto:legal@asa.gold' },
+          { label: 'complaints', email: 'complaints@asa.gold' },
+          { label: 'legal', email: 'legal@asa.gold' },
           { label: 'contact', to: '/contact-us' }
         ]
       }

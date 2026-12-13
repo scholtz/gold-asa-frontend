@@ -34,3 +34,23 @@ test('a link to a question opens and shows it', async ({ page }) => {
   await expect(item).toHaveAttribute('open', '')
   await expect(item).toBeInViewport()
 })
+
+test('the contact answer shows the e-mail addresses', async ({ page }) => {
+  await page.goto('/faq#faq-contact')
+  const item = page.getByTestId('faq-contact')
+  await expect(item.getByRole('link', { name: 'complaints@asa.gold' })).toHaveAttribute(
+    'href',
+    'mailto:complaints@asa.gold'
+  )
+  await expect(item.getByRole('link', { name: 'legal@asa.gold' })).toBeVisible()
+})
+
+test('going back from a linked page returns to the same place in the FAQ', async ({ page }) => {
+  await page.goto('/faq#faq-fees')
+  const item = page.getByTestId('faq-fees')
+  await item.getByRole('link', { name: 'Price list' }).click()
+  await expect(page).toHaveURL(/\/price-list$/)
+  await page.goBack()
+  await expect(page).toHaveURL(/\/faq#faq-fees$/)
+  await expect(item).toBeInViewport()
+})

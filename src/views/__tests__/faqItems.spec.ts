@@ -53,14 +53,12 @@ describe('FAQ', () => {
     expect(Object.keys(faq.links).sort()).toEqual([...new Set(links.map((l) => l.label))].sort())
   })
 
-  it('links only to existing routes, files or mail addresses', () => {
+  it('links only to existing routes, files or e-mail addresses', () => {
     for (const link of links) {
-      expect(Boolean(link.to) !== Boolean(link.href), link.label).toBe(true)
-      if (link.to) {
-        expect(routerSource, link.to).toContain(`path: '${link.to}'`)
-      } else {
-        expect(link.href).toMatch(/^(\/[\w.-]+\.pdf|mailto:[\w.-]+@[\w.-]+)$/)
-      }
+      expect([link.to, link.href, link.email].filter(Boolean), link.label).toHaveLength(1)
+      if (link.to) expect(routerSource, link.to).toContain(`path: '${link.to}'`)
+      if (link.href) expect(link.href).toMatch(/^\/[\w.-]+\.pdf$/)
+      if (link.email) expect(link.email).toMatch(/^[\w.-]+@[\w-]+(\.[\w-]+)+$/)
     }
   })
 

@@ -16,7 +16,8 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
 const openLinkedQuestion = async () => {
   await nextTick()
   if (!route.hash) return
-  const element = document.getElementById(decodeURIComponent(route.hash.slice(1)))
+  // vue-router has already decoded the hash
+  const element = document.getElementById(route.hash.slice(1))
   if (element instanceof HTMLDetailsElement) element.open = true
 }
 onMounted(openLinkedQuestion)
@@ -70,13 +71,13 @@ watch(() => route.hash, openLinkedQuestion)
                   <RouterLink v-if="link.to" :to="link.to">{{
                     t(`faq.links.${link.label}`)
                   }}</RouterLink>
-                  <a
-                    v-else
-                    :href="link.href"
-                    :target="link.href?.startsWith('mailto:') ? undefined : '_blank'"
-                    :rel="link.href?.startsWith('mailto:') ? undefined : 'noopener'"
-                    >{{ t(`faq.links.${link.label}`) }}</a
-                  >
+                  <span v-else-if="link.email">
+                    {{ t(`faq.links.${link.label}`) }}:
+                    <a :href="`mailto:${link.email}`">{{ link.email }}</a>
+                  </span>
+                  <a v-else :href="link.href" target="_blank" rel="noopener">{{
+                    t(`faq.links.${link.label}`)
+                  }}</a>
                 </template>
               </p>
             </div>
@@ -117,7 +118,7 @@ watch(() => route.hash, openLinkedQuestion)
   color: var(--gold-700);
 }
 .faq__section {
-  scroll-margin-top: 6rem;
+  scroll-margin-top: calc(var(--header-height) + 1rem);
 }
 .faq__section + .faq__section {
   margin-top: 2.5rem;
@@ -130,7 +131,7 @@ watch(() => route.hash, openLinkedQuestion)
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  scroll-margin-top: 6rem;
+  scroll-margin-top: calc(var(--header-height) + 1rem);
 }
 .faq__item + .faq__item {
   margin-top: 0.75rem;

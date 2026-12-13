@@ -327,7 +327,7 @@
       },
       "howProtected": {
         "q": "How is the gold protected?",
-        "a": "The gold is protected in two ways: physically and by public oversight.\nPhysically, the gold coins are stored in a vault in Prague, and the reserves are not invested anywhere.\nPublicly, every coin in the reserves has its own NFT on the Algorand blockchain that records the weight of its gold. The total weight of the reserves and the number of Gold tokens in circulation are public on the blockchain, so anyone can check at any time that the tokens in circulation are covered by gold. On top of that, anyone can buy any coin from the reserves and have it delivered, so a missing or fake coin would soon be discovered."
+        "a": "The gold is protected in two ways: physically and by public oversight.\nPhysically, the gold coins are stored in a vault in Prague, and the reserves are not invested anywhere.\nPublicly, every coin in the reserves has its own NFT on the Algorand blockchain that records the weight of its gold. The total weight of the reserves and the number of Gold tokens in circulation are public on the blockchain, so anyone can check at any time that the tokens in circulation are covered by gold. On top of that, anyone can buy any coin from the reserves and have it delivered (physical delivery is available to selected countries), so a missing or fake coin would soon be discovered."
       },
       "location": {
         "q": "Where is the gold stored?",
@@ -351,11 +351,11 @@
       },
       "independentAudit": {
         "q": "Is the gold audited by an independent auditor?",
-        "a": "Not yet. Our business model does not allow us to pay for big audits periodically. When we grow and become a significant supplier of tokenized gold, we will have the gold audited as well.\nUntil then we rely on two things. First, we buy the physical gold only from official minting services. Second, we are under public pressure not to cheat, because anybody can buy any gold coin from the reserves and have it delivered."
+        "a": "Not yet. Our business model does not allow us to pay for big audits periodically. When we grow and become a significant supplier of tokenized gold, we will have the gold audited as well.\nUntil then we rely on two things. First, we buy the physical gold only from official minting services. Second, we are under public pressure not to cheat, because anybody can buy any gold coin from the reserves."
       },
       "trust": {
         "q": "Why should I trust that the gold really exists?",
-        "a": "Because you can test it. Every coin in the reserves is for sale in the e-shop. Buy any of them with Gold tokens, request physical delivery, and the coin is sent to you. If we held fewer coins than we claim, buyers would find out, so cheating would not pay off. This public oversight is the core idea of ASA.Gold."
+        "a": "Because you can test it. Every coin in the reserves is for sale in the e-shop. Buy any of them with Gold tokens, request physical delivery (available to selected countries), and the coin is sent to you. If we held fewer coins than we claim, buyers would find out, so cheating would not pay off. This public oversight is the core idea of ASA.Gold."
       },
       "contractAudit": {
         "q": "Has the smart contract been audited?",

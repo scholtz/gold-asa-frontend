@@ -3,15 +3,22 @@ import PublicHomeView from '../views/HomeView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta?.env?.BASE_URL),
-  scrollBehavior(to) {
+  scrollBehavior(to, from, savedPosition) {
     return new Promise((resolve) => {
       setTimeout(() => {
-        // a link to an element of the page (e.g. /faq#faq-location) scrolls to it, below the sticky header
-        if (to.hash && document.getElementById(decodeURIComponent(to.hash.slice(1)))) {
+        // back / forward returns to where the user was
+        if (savedPosition) {
+          resolve(savedPosition)
+          return
+        }
+        // a link to an element of the page (e.g. /faq#faq-location) scrolls to it, below the sticky
+        // header; vue-router has already decoded the hash
+        const target = to.hash ? document.getElementById(to.hash.slice(1)) : null
+        if (target) {
           const header = parseInt(
             getComputedStyle(document.documentElement).getPropertyValue('--header-height')
           )
-          resolve({ el: to.hash, top: (header || 72) + 16 })
+          resolve({ el: target, top: (header || 72) + 16 })
           return
         }
         resolve({ left: 0, top: 0 })
