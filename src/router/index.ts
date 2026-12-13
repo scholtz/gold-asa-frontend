@@ -6,9 +6,9 @@ const router = createRouter({
   scrollBehavior(to) {
     return new Promise((resolve) => {
       setTimeout(() => {
-        // a page with meta.scrollsToHash scrolls to its #anchors itself (e.g. the FAQ, whose content
-        // may render later), so the router leaves the scroll position to it
-        if (to.hash && to.meta.scrollsToHash) {
+        // a page with meta.scrollsToHash scrolls to its #anchors itself (e.g. the FAQ); while its
+        // content is not rendered yet (e.g. a logged-in account loads), start at the top
+        if (to.hash && to.meta.scrollsToHash && document.getElementById(to.hash.slice(1))) {
           resolve(false)
           return
         }

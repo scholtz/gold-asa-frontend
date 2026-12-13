@@ -99,7 +99,7 @@ describe('useLinkedQuestion', () => {
     wrapper.unmount()
   })
 
-  it('does not pull the reader back when only the content re-renders', async () => {
+  it('opens the linked question again, without scrolling, when the content re-renders', async () => {
     shown.value = true
     hash.value = '#faq-fees'
     const wrapper = mount(Page, { attachTo: document.body })
@@ -113,6 +113,7 @@ describe('useLinkedQuestion', () => {
     await nextTick()
 
     expect(scrollIntoView).toHaveBeenCalledTimes(1)
+    expect(details('faq-fees').open).toBe(true)
     wrapper.unmount()
   })
 

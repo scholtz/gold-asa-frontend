@@ -87,3 +87,23 @@ test('other pages still open at the top', async ({ page }) => {
   await expect(page).toHaveURL(/\/price-list$/)
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
 })
+
+test('section links are not marked as the current page', async ({ page }) => {
+  await page.goto('/faq')
+  const toc = page.getByRole('navigation', { name: 'Frequently asked questions' })
+  await expect(toc.getByRole('link')).toHaveCount(5)
+  await expect(toc.locator('[aria-current]')).toHaveCount(0)
+})
+
+test('a deep link to a question that does not exist opens the FAQ at the top', async ({ page }) => {
+  await page.goto('/price-list')
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  // an in-app navigation (no page load), through the app's router
+  await page.evaluate(() =>
+    (document.querySelector('#app') as any).__vue_app__.config.globalProperties.$router.push(
+      '/faq#faq-nothing'
+    )
+  )
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Frequently asked questions')
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
+})

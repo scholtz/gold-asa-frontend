@@ -2,13 +2,14 @@
 import Layout from '@/layouts/AuthLayout.vue'
 import UiIcon from '@/components/ui/UiIcon.vue'
 import { ref } from 'vue'
-import { RouterLink, useRoute } from 'vue-router'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { faqSections } from './faqItems'
 import { useLinkedQuestion } from './useLinkedQuestion'
 
 const { t } = useI18n()
 const route = useRoute()
+const router = useRouter()
 
 /** the answer of a question; a line break in the text starts a new paragraph */
 const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
@@ -17,9 +18,18 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
 const content = ref<HTMLElement | null>(null)
 useLinkedQuestion(content, () => route.hash)
 
-/** a section link to the hash already in the URL is not a navigation, so scroll here */
-const onSectionLink = (id: string) => {
+/**
+ * A section link navigates to the section's hash (useLinkedQuestion scrolls to it). It is a plain
+ * link rather than a RouterLink, which would mark every section as the current page. A click
+ * that opens a new tab or window is left to the browser.
+ */
+const onSectionLink = (event: MouseEvent, id: string) => {
+  if (event.defaultPrevented || event.button !== 0) return
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  // the hash already in the URL is not a navigation, so scroll here
   if (route.hash === `#${id}`) document.getElementById(id)?.scrollIntoView()
+  else router.push({ hash: `#${id}` })
 }
 </script>
 
@@ -36,14 +46,14 @@ const onSectionLink = (id: string) => {
     <section class="section">
       <div ref="content" class="container faq">
         <nav class="faq__toc" :aria-label="t('faq.title')">
-          <RouterLink
+          <a
             v-for="section in faqSections"
             :key="section.id"
-            :to="{ hash: `#faq-section-${section.id}` }"
-            @click="onSectionLink(`faq-section-${section.id}`)"
+            :href="`#faq-section-${section.id}`"
+            @click="onSectionLink($event, `faq-section-${section.id}`)"
           >
             {{ t(`faq.sections.${section.id}`) }}
-          </RouterLink>
+          </a>
         </nav>
 
         <section
