@@ -327,7 +327,7 @@
       },
       "howProtected": {
         "q": "How is the gold protected?",
-        "a": "The gold is protected in two ways: physically and by public oversight.\nPhysically, the gold coins are stored in a vault in Prague, and the reserves are not invested anywhere.\nPublicly, every coin in the reserves has its own NFT on the Algorand blockchain that records the weight of its gold. The total weight of the reserves and the number of Gold tokens in circulation are public on the blockchain, so anyone can check at any time that the tokens in circulation are covered by gold. On top of that, anyone can buy any coin from the reserves and have it delivered (physical delivery is available to selected countries), so a missing or fake coin would soon be discovered."
+        "a": "The gold is protected in two ways: physically and by public oversight.\nPhysically, the gold coins are stored in a vault in Prague, and the reserves are not invested anywhere.\nPublicly, every coin in the reserves has its own NFT on the Algorand blockchain, and the e-shop smart contract records the weight of its gold. The total weight of the reserves and the number of Gold tokens in circulation are public on the blockchain, so anyone can check at any time that the tokens in circulation are covered by gold. On top of that, anyone can buy any coin from the reserves and have it delivered (physical delivery is available to selected countries), so a missing or fake coin would soon be discovered."
       },
       "location": {
         "q": "Where is the gold stored?",
@@ -367,7 +367,7 @@
       },
       "redeem": {
         "q": "Can I exchange my tokens for physical gold?",
-        "a": "Yes. In the e-shop, buy a gold coin from the reserves with Gold tokens. You receive the NFT of that coin, which proves you own it. You can then request physical delivery of the coin. Delivery is a paid service and is available only to selected countries; the price list shows the current conditions."
+        "a": "Yes. In the e-shop, buy a gold coin from the reserves with Gold tokens. The e-shop smart contract records you as the owner of the coin and its NFT. You can then request physical delivery of the coin, or withdraw the NFT to your own wallet. Delivery is a paid service and is available only to selected countries; the price list shows the current conditions."
       },
       "tokensOnPurchase": {
         "q": "What happens to the Gold tokens I pay for a coin from the reserves?",
@@ -395,7 +395,7 @@
       },
       "contact": {
         "q": "Who can I contact with a complaint or a legal question?",
-        "a": "Send complaints and warranty claims, or legal questions, to the addresses below. You can also reach us through the Contact page or in our Discord and Telegram communities."
+        "a": "Send complaints and warranty claims, or legal questions, to the addresses below. You can also reach us through the Contact page, or in our Discord and Telegram communities, linked at the bottom of every page."
       }
     }
   }

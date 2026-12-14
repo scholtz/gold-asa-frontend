@@ -49,7 +49,18 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
               <p v-for="(paragraph, index) in paragraphs(item.id)" :key="index">
                 {{ paragraph }}
               </p>
-              <p v-if="item.links?.length" class="faq__links">
+              <p
+                v-for="link in item.links?.filter((l) => l.email)"
+                :key="link.label"
+                class="faq__contact"
+              >
+                <span :lang="lang(`faq.links.${link.label}`)">{{
+                  t(`faq.links.${link.label}`)
+                }}</span>
+                {{ ' ' }}
+                <a :href="`mailto:${link.email}`">{{ link.email }}</a>
+              </p>
+              <p v-if="item.links?.some((l) => !l.email)" class="faq__links">
                 <span class="faq__links-label" :lang="lang('faq.readMore')">{{
                   t('faq.readMore')
                 }}</span>
@@ -57,15 +68,8 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
                   <RouterLink v-if="link.to" :to="link.to" :lang="lang(`faq.links.${link.label}`)">
                     {{ t(`faq.links.${link.label}`) }}
                   </RouterLink>
-                  <span v-else-if="link.email">
-                    <span :lang="lang(`faq.links.${link.label}`)">{{
-                      t(`faq.links.${link.label}`)
-                    }}</span>
-                    {{ ' ' }}
-                    <a :href="`mailto:${link.email}`">{{ link.email }}</a>
-                  </span>
                   <a
-                    v-else
+                    v-else-if="link.href"
                     :href="link.href"
                     target="_blank"
                     rel="noopener"
@@ -155,6 +159,10 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
   gap: 0.4rem 1rem;
   margin-top: 0.9rem;
   font-size: 0.92rem;
+}
+.faq__contact span {
+  font-weight: 600;
+  color: var(--ink);
 }
 .faq__links-label {
   font-weight: 600;
