@@ -5,6 +5,8 @@ test('footer links to the FAQ page', async ({ page }) => {
   await page.locator('footer').getByRole('link', { name: 'FAQ' }).click()
   await expect(page).toHaveURL(/\/faq$/)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Frequently asked questions')
+  // in English nothing falls back, so the texts keep the page language
+  await expect(page.getByRole('heading', { level: 1 })).not.toHaveAttribute('lang', /.+/)
 })
 
 test('a question opens and closes its answer', async ({ page }) => {
@@ -21,7 +23,7 @@ test('a question opens and closes its answer', async ({ page }) => {
 test('the section links scroll to their section', async ({ page }) => {
   await page.goto('/faq')
   await page
-    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByRole('navigation', { name: 'FAQ sections' })
     .getByText('Risks and support')
     .click()
   await expect(page).toHaveURL(/\/faq#faq-section-risks$/)
@@ -58,7 +60,7 @@ test('going back from a linked page returns to the same place in the FAQ', async
 test('going back from a section link returns to the top of the FAQ', async ({ page }) => {
   await page.goto('/faq')
   await page
-    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByRole('navigation', { name: 'FAQ sections' })
     .getByText('Risks and support')
     .click()
   await expect(page.locator('#faq-section-risks-title')).toBeInViewport()
@@ -70,7 +72,7 @@ test('going back from a section link returns to the top of the FAQ', async ({ pa
 test('a section link clicked again scrolls back to its section', async ({ page }) => {
   await page.goto('/faq')
   const risks = page
-    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByRole('navigation', { name: 'FAQ sections' })
     .getByText('Risks and support')
   await risks.click()
   await expect(page.locator('#faq-section-risks-title')).toBeInViewport()
@@ -90,7 +92,7 @@ test('other pages still open at the top', async ({ page }) => {
 
 test('section links are not marked as the current page', async ({ page }) => {
   await page.goto('/faq')
-  const toc = page.getByRole('navigation', { name: 'Frequently asked questions' })
+  const toc = page.getByRole('navigation', { name: 'FAQ sections' })
   await expect(toc.getByRole('link')).toHaveCount(5)
   await expect(toc.locator('[aria-current]')).toHaveCount(0)
 })
@@ -111,7 +113,7 @@ test('a deep link to a question that does not exist opens the FAQ at the top', a
 test('a section link keeps the query of the page', async ({ page }) => {
   await page.goto('/faq?utm_source=newsletter')
   await page
-    .getByRole('navigation', { name: 'Frequently asked questions' })
+    .getByRole('navigation', { name: 'FAQ sections' })
     .getByText('Risks and support')
     .click()
   await expect(page).toHaveURL(/\/faq\?utm_source=newsletter#faq-section-risks$/)
@@ -121,5 +123,9 @@ test('the English texts are marked as English in another language', async ({ pag
   await page.addInitScript(() => localStorage.setItem('locale', 'sk'))
   await page.goto('/faq')
   await expect(page.locator('footer').getByRole('link', { name: 'Časté otázky' })).toBeVisible()
-  await expect(page.locator('.page-hero')).toHaveAttribute('lang', 'en')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveAttribute('lang', 'en')
+  await expect(page.getByTestId('faq-location').locator('summary span')).toHaveAttribute(
+    'lang',
+    'en'
+  )
 })

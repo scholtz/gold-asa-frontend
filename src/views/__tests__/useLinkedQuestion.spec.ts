@@ -39,6 +39,7 @@ describe('useLinkedQuestion', () => {
   afterEach(() => {
     document.body.innerHTML = ''
     Element.prototype.scrollIntoView = original
+    Object.defineProperty(window, 'scrollY', { value: 0, configurable: true })
   })
 
   it('opens and scrolls to a linked question that renders after the navigation', async () => {
@@ -138,12 +139,55 @@ describe('useLinkedQuestion', () => {
     wrapper.unmount()
   })
 
+  /** jsdom does not scroll: let the page "scroll" to a position */
+  const scrollWindowTo = (y: number) => {
+    Object.defineProperty(window, 'scrollY', { value: y, configurable: true })
+    window.dispatchEvent(new Event('scroll'))
+  }
+
+  it('does not pull back a reader who scrolled away with the scrollbar', async () => {
+    scrollIntoView.mockImplementation(() => scrollWindowTo(800))
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+    expect(scrollIntoView).toHaveBeenCalledTimes(1)
+
+    scrollWindowTo(1500) // a scrollbar drag: no wheel, key or pointer event on the page
+    shown.value = false
+    await nextTick()
+    shown.value = true
+    await nextTick()
+
+    expect(scrollIntoView).toHaveBeenCalledTimes(1)
+    wrapper.unmount()
+    scrollIntoView.mockReset()
+  })
+
+  it('still scrolls back after the page shrank while the content was hidden', async () => {
+    scrollIntoView.mockImplementation(() => scrollWindowTo(800))
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+
+    shown.value = false
+    await nextTick()
+    scrollWindowTo(0) // the spinner makes the page short, the browser clamps the scroll
+    shown.value = true
+    await nextTick()
+
+    expect(scrollIntoView).toHaveBeenCalledTimes(2)
+    wrapper.unmount()
+    scrollIntoView.mockReset()
+  })
+
   it('stops listening to the reader when the page is gone', async () => {
     const remove = vi.spyOn(window, 'removeEventListener')
     const wrapper = mount(Page, { attachTo: document.body })
     wrapper.unmount()
     expect(remove.mock.calls.map(([type]) => type).sort()).toEqual(
-      ['keydown', 'pointerdown', 'touchmove', 'wheel'].sort()
+      ['keydown', 'pointerdown', 'scroll', 'touchmove', 'wheel'].sort()
     )
     remove.mockRestore()
   })

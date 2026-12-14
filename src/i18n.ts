@@ -50,6 +50,10 @@ const initialLocale = getStoredOrBrowserLocale()
 export const i18n = createI18n({
   locale: initialLocale,
   fallbackLocale: DEFAULT_LOCALE,
+  // the FAQ texts are English only until they are final (see views/faqItems.ts): no warning for
+  // each of them in the other languages
+  missingWarn: /^(?!faq\.)/,
+  fallbackWarn: /^(?!faq\.)/,
   legacy: false, // Use Composition API mode
   globalInjection: true,
   messages: {

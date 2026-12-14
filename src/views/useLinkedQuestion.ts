@@ -12,7 +12,8 @@ const readerInputs = ['wheel', 'touchmove', 'keydown', 'pointerdown'] as const
  *
  * When the content re-renders (e.g. the layout shows a spinner while a restored login loads the
  * account, then the content again), the linked question is opened and scrolled to again unless the
- * reader has scrolled, typed or clicked since, so a reader who moved on is not pulled back.
+ * reader has moved on since (scrolled - also with the scrollbar -, typed or clicked), so a reader
+ * who moved on is not pulled back.
  *
  * @param content the element holding the questions; null while it is not rendered
  * @param hash the current route hash, already decoded by vue-router (e.g. '#faq-location')
@@ -20,12 +21,22 @@ const readerInputs = ['wheel', 'touchmove', 'keydown', 'pointerdown'] as const
 export function useLinkedQuestion(content: Ref<HTMLElement | null>, hash: () => string) {
   let handled = ''
   let readerMoved = false
+  /** where this scrolled the page to; a scroll away from it while the content is shown is the reader's */
+  let scrolledTo: number | null = null
   const onReaderInput = () => {
     readerMoved = true
   }
+  const onScroll = () => {
+    // while the content is not rendered, the page only shrinks and grows with the layout
+    if (content.value && scrolledTo !== null && Math.abs(window.scrollY - scrolledTo) > 1) {
+      readerMoved = true
+    }
+  }
   for (const type of readerInputs) addEventListener(type, onReaderInput, { passive: true })
+  addEventListener('scroll', onScroll, { passive: true })
   onScopeDispose(() => {
     for (const type of readerInputs) removeEventListener(type, onReaderInput)
+    removeEventListener('scroll', onScroll)
   })
 
   watch(
@@ -45,6 +56,7 @@ export function useLinkedQuestion(content: Ref<HTMLElement | null>, hash: () => 
       if (found) found.scrollIntoView()
       // nothing to show: start at the top, as the router does for other pages
       else window.scrollTo({ left: 0, top: 0 })
+      scrolledTo = window.scrollY
     },
     { immediate: true, flush: 'post' }
   )

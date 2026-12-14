@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import Layout from '@/layouts/AuthLayout.vue'
 import UiIcon from '@/components/ui/UiIcon.vue'
-import { computed, ref } from 'vue'
+import { ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { faqSections } from './faqItems'
@@ -9,8 +9,8 @@ import { useLinkedQuestion } from './useLinkedQuestion'
 
 const { t, te, locale } = useI18n()
 
-/** the texts fall back to English in a language without them; tell assistive technology so */
-const textLang = computed(() => (te('faq.title', locale.value) ? undefined : 'en'))
+/** a text missing in the current language falls back to English; tell assistive technology so */
+const lang = (key: string) => (te(key, locale.value) ? undefined : 'en')
 const route = useRoute()
 const router = useRouter()
 
@@ -38,21 +38,22 @@ const onSectionLink = (event: MouseEvent, id: string) => {
 
 <template>
   <Layout :hideTopMenu="false">
-    <header class="page-hero" :lang="textLang">
+    <header class="page-hero">
       <div class="container">
-        <p class="eyebrow">{{ t('faq.eyebrow') }}</p>
-        <h1>{{ t('faq.title') }}</h1>
-        <p>{{ t('faq.intro') }}</p>
+        <p class="eyebrow" :lang="lang('faq.eyebrow')">{{ t('faq.eyebrow') }}</p>
+        <h1 :lang="lang('faq.title')">{{ t('faq.title') }}</h1>
+        <p :lang="lang('faq.intro')">{{ t('faq.intro') }}</p>
       </div>
     </header>
 
-    <section class="section" :lang="textLang">
+    <section class="section">
       <div ref="content" class="container faq">
-        <nav class="faq__toc" :aria-label="t('faq.title')">
+        <nav class="faq__toc" :aria-label="t('faq.sectionsLabel')">
           <a
             v-for="section in faqSections"
             :key="section.id"
             :href="`#faq-section-${section.id}`"
+            :lang="lang(`faq.sections.${section.id}`)"
             @click="onSectionLink($event, `faq-section-${section.id}`)"
           >
             {{ t(`faq.sections.${section.id}`) }}
@@ -66,7 +67,9 @@ const onSectionLink = (event: MouseEvent, id: string) => {
           class="faq__section"
           :aria-labelledby="`faq-section-${section.id}-title`"
         >
-          <h2 :id="`faq-section-${section.id}-title`">{{ t(`faq.sections.${section.id}`) }}</h2>
+          <h2 :id="`faq-section-${section.id}-title`" :lang="lang(`faq.sections.${section.id}`)">
+            {{ t(`faq.sections.${section.id}`) }}
+          </h2>
           <details
             v-for="item in section.items"
             :id="`faq-${item.id}`"
@@ -75,14 +78,14 @@ const onSectionLink = (event: MouseEvent, id: string) => {
             :data-testid="`faq-${item.id}`"
           >
             <summary>
-              <span>{{ t(`faq.items.${item.id}.q`) }}</span>
+              <span :lang="lang(`faq.items.${item.id}.q`)">{{ t(`faq.items.${item.id}.q`) }}</span>
               <UiIcon name="chevron-down" class="faq__chevron" />
             </summary>
-            <div class="faq__answer">
+            <div class="faq__answer" :lang="lang(`faq.items.${item.id}.a`)">
               <p v-for="(paragraph, index) in paragraphs(item.id)" :key="index">
                 {{ paragraph }}
               </p>
-              <p v-if="item.links?.length" class="faq__links">
+              <p v-if="item.links?.length" class="faq__links" :lang="lang('faq.readMore')">
                 <span class="faq__links-label">{{ t('faq.readMore') }}</span>
                 <template v-for="link in item.links" :key="link.label">
                   <RouterLink v-if="link.to" :to="link.to">{{
@@ -101,7 +104,7 @@ const onSectionLink = (event: MouseEvent, id: string) => {
           </details>
         </section>
 
-        <p class="faq__more">
+        <p class="faq__more" :lang="lang('faq.notFound')">
           {{ t('faq.notFound') }}
           <RouterLink to="/contact-us">{{ t('faq.askUs') }}</RouterLink>
         </p>
