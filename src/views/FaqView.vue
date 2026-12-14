@@ -1,13 +1,16 @@
 <script setup lang="ts">
 import Layout from '@/layouts/AuthLayout.vue'
 import UiIcon from '@/components/ui/UiIcon.vue'
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { faqSections } from './faqItems'
 import { useLinkedQuestion } from './useLinkedQuestion'
 
-const { t } = useI18n()
+const { t, te, locale } = useI18n()
+
+/** the texts fall back to English in a language without them; tell assistive technology so */
+const textLang = computed(() => (te('faq.title', locale.value) ? undefined : 'en'))
 const route = useRoute()
 const router = useRouter()
 
@@ -35,7 +38,7 @@ const onSectionLink = (event: MouseEvent, id: string) => {
 
 <template>
   <Layout :hideTopMenu="false">
-    <header class="page-hero">
+    <header class="page-hero" :lang="textLang">
       <div class="container">
         <p class="eyebrow">{{ t('faq.eyebrow') }}</p>
         <h1>{{ t('faq.title') }}</h1>
@@ -43,7 +46,7 @@ const onSectionLink = (event: MouseEvent, id: string) => {
       </div>
     </header>
 
-    <section class="section">
+    <section class="section" :lang="textLang">
       <div ref="content" class="container faq">
         <nav class="faq__toc" :aria-label="t('faq.title')">
           <a
@@ -80,13 +83,13 @@ const onSectionLink = (event: MouseEvent, id: string) => {
                 {{ paragraph }}
               </p>
               <p v-if="item.links?.length" class="faq__links">
-                <span class="faq__links-label">{{ t('faq.readMore') }}:</span>
+                <span class="faq__links-label">{{ t('faq.readMore') }}</span>
                 <template v-for="link in item.links" :key="link.label">
                   <RouterLink v-if="link.to" :to="link.to">{{
                     t(`faq.links.${link.label}`)
                   }}</RouterLink>
                   <span v-else-if="link.email">
-                    {{ t(`faq.links.${link.label}`) }}:
+                    {{ t(`faq.links.${link.label}`) }}
                     <a :href="`mailto:${link.email}`">{{ link.email }}</a>
                   </span>
                   <a v-else :href="link.href" target="_blank" rel="noopener">{{

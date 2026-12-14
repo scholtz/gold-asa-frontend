@@ -27,8 +27,8 @@ const eshop: FaqLink = { label: 'eshop', to: '/buy-gold-coins' }
 
 /**
  * Order of the FAQ sections and questions; the texts live in the locale files under `faq`.
- * The texts are in English only until the owner approves them; the other languages fall back to
- * English (only the footer link `footer.faq` is translated).
+ * The texts are in English only for now: they are translated once they are final, until then the
+ * other languages fall back to English (only the footer link `footer.faq` is translated).
  */
 export const faqSections: FaqSection[] = [
   {

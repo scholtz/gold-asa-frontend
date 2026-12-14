@@ -288,7 +288,7 @@
     "eyebrow": "FAQ",
     "title": "Frequently asked questions",
     "intro": "Answers to the questions people ask us most often: what the Gold token is, how the gold behind it is protected, how you can check the reserves yourself, and how to buy, sell and redeem gold.",
-    "readMore": "Read more",
+    "readMore": "Read more:",
     "notFound": "Did not find your answer?",
     "askUs": "Ask us",
     "sections": {
@@ -308,8 +308,8 @@
       "about": "Open-source repositories",
       "trade": "Trade Gold",
       "buyWithEur": "Buy Gold with EUR",
-      "complaints": "Complaints and warranty claims",
-      "legal": "Legal questions",
+      "complaints": "Complaints and warranty claims:",
+      "legal": "Legal questions:",
       "contact": "Contact us"
     },
     "items": {

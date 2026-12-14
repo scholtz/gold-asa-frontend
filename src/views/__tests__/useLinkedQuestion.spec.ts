@@ -133,7 +133,7 @@ describe('useLinkedQuestion', () => {
     shown.value = true
     await nextTick()
 
-    expect(details('faq-fees').open).toBe(true)
+    expect(details('faq-fees').open).toBe(false)
     expect(scrollIntoView).toHaveBeenCalledTimes(1)
     wrapper.unmount()
   })

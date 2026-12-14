@@ -11,9 +11,8 @@ const readerInputs = ['wheel', 'touchmove', 'keydown', 'pointerdown'] as const
  * `meta.scrollsToHash`, so the router leaves the scrolling of a #hash to this.
  *
  * When the content re-renders (e.g. the layout shows a spinner while a restored login loads the
- * account, then the content again), the linked question opens again, and it is scrolled to again
- * unless the reader has scrolled, typed or clicked since, so a reader who moved on is not pulled
- * back.
+ * account, then the content again), the linked question is opened and scrolled to again unless the
+ * reader has scrolled, typed or clicked since, so a reader who moved on is not pulled back.
  *
  * @param content the element holding the questions; null while it is not rendered
  * @param hash the current route hash, already decoded by vue-router (e.g. '#faq-location')
@@ -36,8 +35,9 @@ export function useLinkedQuestion(content: Ref<HTMLElement | null>, hash: () => 
       if (!element || !current) return
       const target = document.getElementById(current.slice(1))
       const found = target && element.contains(target) ? target : null
-      if (found instanceof HTMLDetailsElement) found.open = true
+      // a reader who moved on (and may have closed the question) is left alone
       if (current === handled && readerMoved) return
+      if (found instanceof HTMLDetailsElement) found.open = true
       if (current !== handled) {
         handled = current
         readerMoved = false

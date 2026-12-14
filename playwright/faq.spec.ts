@@ -116,3 +116,10 @@ test('a section link keeps the query of the page', async ({ page }) => {
     .click()
   await expect(page).toHaveURL(/\/faq\?utm_source=newsletter#faq-section-risks$/)
 })
+
+test('the English texts are marked as English in another language', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('locale', 'sk'))
+  await page.goto('/faq')
+  await expect(page.locator('footer').getByRole('link', { name: 'Časté otázky' })).toBeVisible()
+  await expect(page.locator('.page-hero')).toHaveAttribute('lang', 'en')
+})
