@@ -20,12 +20,12 @@ const DEFAULT_LOCALE = 'en'
 function getBrowserLocale(): string {
   const browserLocale = navigator.language || (navigator as any).userLanguage
   const shortLocale = browserLocale.split('-')[0]
-
+  
   // Check if the detected locale is supported
   if (SUPPORTED_LOCALES.includes(shortLocale)) {
     return shortLocale
   }
-
+  
   return DEFAULT_LOCALE
 }
 
@@ -39,7 +39,7 @@ function getStoredOrBrowserLocale(): string {
   } catch (error) {
     console.warn('Failed to access localStorage:', error)
   }
-
+  
   return getBrowserLocale()
 }
 
@@ -50,10 +50,6 @@ const initialLocale = getStoredOrBrowserLocale()
 export const i18n = createI18n({
   locale: initialLocale,
   fallbackLocale: DEFAULT_LOCALE,
-  // the FAQ texts are English only until they are final (see views/faqItems.ts): no warning for
-  // each of them in the other languages
-  missingWarn: /^(?!faq\.)/,
-  fallbackWarn: /^(?!faq\.)/,
   legacy: false, // Use Composition API mode
   globalInjection: true,
   messages: {
@@ -74,15 +70,15 @@ export function setLocale(locale: string): void {
     console.warn(`Unsupported locale: ${locale}`)
     return
   }
-
+  
   i18n.global.locale.value = locale as any
-
+  
   try {
     localStorage.setItem('locale', locale)
   } catch (error) {
     console.warn('Failed to save locale to localStorage:', error)
   }
-
+  
   // Update document language attribute
   if (typeof document !== 'undefined') {
     document.documentElement.lang = locale

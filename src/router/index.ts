@@ -3,17 +3,9 @@ import PublicHomeView from '../views/HomeView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta?.env?.BASE_URL),
-  scrollBehavior(to) {
-    return new Promise((resolve) => {
+  scrollBehavior(to, from, savedPosition) {
+    return new Promise((resolve, reject) => {
       setTimeout(() => {
-        // a page with meta.scrollsToHash scrolls to its #anchors itself (e.g. the FAQ); while its
-        // content is not rendered yet (e.g. a logged-in account loads), start at the top
-        if (to.hash && to.meta.scrollsToHash && document.getElementById(to.hash.slice(1))) {
-          resolve(false)
-          return
-        }
-        // also Back / Forward start at the top: most pages render their content asynchronously, so a
-        // restored position (savedPosition) would land in the wrong place
         resolve({ left: 0, top: 0 })
       }, 1)
     })
@@ -53,8 +45,7 @@ const router = createRouter({
     {
       path: '/faq',
       name: 'faq',
-      component: () => import('../views/FaqView.vue'),
-      meta: { scrollsToHash: true }
+      component: () => import('../views/FaqView.vue')
     },
     {
       path: '/contact-us',

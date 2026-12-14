@@ -288,7 +288,6 @@
     "eyebrow": "FAQ",
     "title": "Frequently asked questions",
     "intro": "Answers to the questions people ask us most often: what the Gold token is, how the gold behind it is protected, how you can check the reserves yourself, and how to buy, sell and redeem gold.",
-    "sectionsLabel": "FAQ sections",
     "readMore": "Read more:",
     "notFound": "Did not find your answer?",
     "askUs": "Ask us",
@@ -320,7 +319,7 @@
       },
       "goldVsDao": {
         "q": "What is the difference between the Gold token and the GoldDAO token?",
-        "a": "The Gold token is backed by physical gold: 1 Gold token represents 1 gram of gold in the reserves. GoldDAO is the governance token of the ASA.Gold project; it is not backed by gold. Each token has its own white paper."
+        "a": "The Gold token is backed by physical gold: 1 Gold token represents 1 gram of gold in the reserves. GoldDAO is the governance token of the ASA.Gold project: 1 GoldDAO gives 1 vote in the governance of the project. GoldDAO does not represent gold in the reserves. Each token has its own white paper."
       },
       "whyAlgorand": {
         "q": "Why tokenize gold on Algorand?",

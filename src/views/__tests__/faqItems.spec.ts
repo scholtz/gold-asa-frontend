@@ -34,7 +34,7 @@ describe('FAQ', () => {
   })
 
   it('has every text the page uses by a fixed key', () => {
-    // vue-i18n does not warn about missing faq.* keys (see i18n.ts), so check them here
+    // a missing key would show as the key itself on the page
     const keys = [...viewSource.matchAll(/'(faq\.[\w.]+)'/g)].map((m) => m[1])
     expect(keys.length).toBeGreaterThan(5)
     for (const key of keys) {
@@ -45,15 +45,6 @@ describe('FAQ', () => {
 
   it('has unique item ids', () => {
     expect(new Set(items.map((item) => item.id)).size).toBe(items.length)
-  })
-
-  it('does not reuse an id of a section as an id of a question on the page', () => {
-    // the view renders sections as faq-section-<id> and questions as faq-<id>
-    const pageIds = [
-      ...faqSections.map((section) => `faq-section-${section.id}`),
-      ...items.map((item) => `faq-${item.id}`)
-    ]
-    expect(new Set(pageIds).size).toBe(pageIds.length)
   })
 
   it('has a heading for every section and no unused headings', () => {

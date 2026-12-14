@@ -19,28 +19,13 @@ const year = new Date().getFullYear()
           </RouterLink>
           <p>ASA - Real gold</p>
           <div class="site-footer__social">
-            <a
-              href="https://discord.gg/8m4KTcVSH9"
-              aria-label="Discord"
-              rel="noopener"
-              target="_blank"
-            >
+            <a href="https://discord.gg/8m4KTcVSH9" aria-label="Discord" rel="noopener" target="_blank">
               <UiIcon name="discord" size="1.3em" />
             </a>
-            <a
-              href="https://t.me/+mWQObAvGe_5lNDNk"
-              aria-label="Telegram"
-              rel="noopener"
-              target="_blank"
-            >
+            <a href="https://t.me/+mWQObAvGe_5lNDNk" aria-label="Telegram" rel="noopener" target="_blank">
               <UiIcon name="telegram" size="1.3em" />
             </a>
-            <a
-              href="https://twitter.com/eAlgonaut/"
-              aria-label="X (Twitter)"
-              rel="noopener"
-              target="_blank"
-            >
+            <a href="https://twitter.com/eAlgonaut/" aria-label="X (Twitter)" rel="noopener" target="_blank">
               <UiIcon name="x" size="1.3em" />
             </a>
           </div>
