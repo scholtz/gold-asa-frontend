@@ -9,6 +9,7 @@ import sk from '../../locales/sk.json'
 import zh from '../../locales/zh.json'
 // the router source as text: importing the router would load the app store, which fetches /config.json
 import routerSource from '../../router/index.ts?raw'
+import viewSource from '../FaqView.vue?raw'
 import { faqSections } from '../faqItems'
 
 const faq = en.faq as any
@@ -30,6 +31,16 @@ describe('FAQ', () => {
       expect(faq.items[item.id]?.a?.trim(), `faq.items.${item.id}.a`).toBeTruthy()
     }
     expect(Object.keys(faq.items).sort()).toEqual(items.map((item) => item.id).sort())
+  })
+
+  it('has every text the page uses by a fixed key', () => {
+    // vue-i18n does not warn about missing faq.* keys (see i18n.ts), so check them here
+    const keys = [...viewSource.matchAll(/'(faq\.[\w.]+)'/g)].map((m) => m[1])
+    expect(keys.length).toBeGreaterThan(5)
+    for (const key of keys) {
+      const value = key.split('.').reduce((o: any, k) => o?.[k], en)
+      expect(value, key).toBeTypeOf('string')
+    }
   })
 
   it('has unique item ids', () => {

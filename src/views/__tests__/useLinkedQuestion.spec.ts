@@ -9,10 +9,12 @@ import { useLinkedQuestion } from '../useLinkedQuestion'
  */
 const shown = ref(false)
 const hash = ref('')
+const page: { showCurrent?: () => void } = {}
 const Page = defineComponent({
   setup() {
     const content = ref<HTMLElement | null>(null)
-    useLinkedQuestion(content, () => hash.value)
+    const { showCurrent } = useLinkedQuestion(content, () => hash.value)
+    page.showCurrent = showCurrent
     return () =>
       shown.value
         ? h('div', { ref: content }, [
@@ -97,7 +99,7 @@ describe('useLinkedQuestion', () => {
 
     expect(scrollIntoView).not.toHaveBeenCalled()
     expect(scrollTo).toHaveBeenCalledTimes(2)
-    expect(scrollTo).toHaveBeenLastCalledWith({ left: 0, top: 0 })
+    expect(scrollTo).toHaveBeenLastCalledWith({ left: 0, top: 0, behavior: 'instant' })
     scrollTo.mockRestore()
     wrapper.unmount()
   })
@@ -180,6 +182,36 @@ describe('useLinkedQuestion', () => {
     expect(scrollIntoView).toHaveBeenCalledTimes(2)
     wrapper.unmount()
     scrollIntoView.mockReset()
+  })
+
+  it('scrolls without animation, as the page scrolls smoothly', async () => {
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+    expect(scrollIntoView).toHaveBeenCalledWith({ behavior: 'instant' })
+    wrapper.unmount()
+  })
+
+  it('shows the current question again on request, also after the reader moved on', async () => {
+    shown.value = true
+    hash.value = '#faq-fees'
+    const wrapper = mount(Page, { attachTo: document.body })
+    await nextTick()
+    window.dispatchEvent(new Event('pointerdown'))
+    details('faq-fees').open = false
+
+    page.showCurrent?.()
+    expect(details('faq-fees').open).toBe(true)
+    expect(scrollIntoView).toHaveBeenCalledTimes(2)
+
+    // and it counts as a fresh visit: a re-render brings the reader back to it
+    shown.value = false
+    await nextTick()
+    shown.value = true
+    await nextTick()
+    expect(scrollIntoView).toHaveBeenCalledTimes(3)
+    wrapper.unmount()
   })
 
   it('stops listening to the reader when the page is gone', async () => {

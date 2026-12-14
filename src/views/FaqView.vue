@@ -19,7 +19,7 @@ const paragraphs = (id: string) => t(`faq.items.${id}.a`).split('\n')
 
 /** the questions; the layout may render them later (e.g. while a logged-in account loads) */
 const content = ref<HTMLElement | null>(null)
-useLinkedQuestion(content, () => route.hash)
+const { showCurrent } = useLinkedQuestion(content, () => route.hash)
 
 /**
  * A section link navigates to the section's hash (useLinkedQuestion scrolls to it). It is a plain
@@ -31,7 +31,7 @@ const onSectionLink = (event: MouseEvent, id: string) => {
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
   event.preventDefault()
   // the hash already in the URL is not a navigation, so scroll here
-  if (route.hash === `#${id}`) document.getElementById(id)?.scrollIntoView()
+  if (route.hash === `#${id}`) showCurrent()
   else router.push({ query: route.query, hash: `#${id}` })
 }
 </script>
@@ -48,7 +48,11 @@ const onSectionLink = (event: MouseEvent, id: string) => {
 
     <section class="section">
       <div ref="content" class="container faq">
-        <nav class="faq__toc" :aria-label="t('faq.sectionsLabel')">
+        <nav
+          class="faq__toc"
+          :aria-label="t('faq.sectionsLabel')"
+          :lang="lang('faq.sectionsLabel')"
+        >
           <a
             v-for="section in faqSections"
             :key="section.id"

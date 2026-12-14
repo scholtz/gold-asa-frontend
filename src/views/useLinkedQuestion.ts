@@ -39,25 +39,35 @@ export function useLinkedQuestion(content: Ref<HTMLElement | null>, hash: () => 
     removeEventListener('scroll', onScroll)
   })
 
+  /** opens and scrolls to the element of the hash, without animation (base.css scrolls smoothly) */
+  const show = (element: HTMLElement, current: string) => {
+    const target = document.getElementById(current.slice(1))
+    const found = target && element.contains(target) ? target : null
+    if (found instanceof HTMLDetailsElement) found.open = true
+    if (found) found.scrollIntoView({ behavior: 'instant' })
+    // nothing to show: start at the top, as the router does for other pages
+    else window.scrollTo({ left: 0, top: 0, behavior: 'instant' })
+    handled = current
+    scrolledTo = window.scrollY
+    readerMoved = false
+  }
+
   watch(
     [content, hash],
     ([element, current]) => {
       if (!current) handled = ''
       if (!element || !current) return
-      const target = document.getElementById(current.slice(1))
-      const found = target && element.contains(target) ? target : null
       // a reader who moved on (and may have closed the question) is left alone
       if (current === handled && readerMoved) return
-      if (found instanceof HTMLDetailsElement) found.open = true
-      if (current !== handled) {
-        handled = current
-        readerMoved = false
-      }
-      if (found) found.scrollIntoView()
-      // nothing to show: start at the top, as the router does for other pages
-      else window.scrollTo({ left: 0, top: 0 })
-      scrolledTo = window.scrollY
+      show(element, current)
     },
     { immediate: true, flush: 'post' }
   )
+
+  return {
+    /** show the element of the current hash again, e.g. when its link is clicked once more */
+    showCurrent: () => {
+      if (content.value && hash()) show(content.value, hash())
+    }
+  }
 }
