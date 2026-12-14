@@ -379,7 +379,7 @@
       },
       "sellCoin": {
         "q": "Can I sell a gold coin NFT that I own?",
-        "a": "Yes. You can offer it on the secondary marketplace at a price you choose. When someone buys it, the smart contract pays you directly and keeps a small commission. Instead of selling, you can also withdraw the NFT to your own wallet or request physical delivery of the coin."
+        "a": "Yes. You can offer it on the secondary marketplace at a price you choose. When someone buys it, the smart contract pays you directly, minus a small marketplace commission. Instead of selling, you can also withdraw the NFT to your own wallet or request physical delivery of the coin."
       },
       "peg": {
         "q": "How does the Gold token price follow the price of gold?",
