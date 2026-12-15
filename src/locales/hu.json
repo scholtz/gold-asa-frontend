@@ -230,5 +230,120 @@
       "wallet": "Új tárcás hitelesítés, áttérés a pnpm-re és saját dizájnrendszer a PrimeVue helyett",
       "router": "A Biatec Router lett az alapértelmezett csererouter, professzionális kereskedési felülettel a DEX-kereskedéshez és áttekinthetőbb tartalékigazolással"
     }
+  },
+  "faq": {
+    "eyebrow": "GYIK",
+    "title": "Gyakran ismételt kérdések",
+    "intro": "Válaszok azokra a kérdésekre, amelyeket a leggyakrabban tesznek fel nekünk: mi a Gold token, hogyan védjük a mögötte álló aranyat, hogyan ellenőrizheti a tartalékokat saját maga, és hogyan vásárolhat, adhat el és válthat be aranyat.",
+    "readMore": "Bővebben:",
+    "notFound": "Nem találta meg a választ?",
+    "askUs": "Kérdezzen minket",
+    "sections": {
+      "general": "A Gold tokenről",
+      "protection": "Hogyan védjük az aranyat",
+      "audit": "Auditok és ellenőrzés",
+      "buying": "Vásárlás, eladás és beváltás",
+      "risks": "Kockázatok és ügyfélszolgálat"
+    },
+    "links": {
+      "whitePaper": "A Gold token fehér könyve (PDF)",
+      "proofOfReserve": "Tartalék bizonyíték",
+      "priceList": "Árjegyzék",
+      "eshop": "Aranyérme-webshop",
+      "goldToken": "Gold token",
+      "daoToken": "GoldDAO token",
+      "about": "Nyílt forráskódú tárolók",
+      "trade": "Gold kereskedés",
+      "buyWithEur": "Gold vásárlása EUR-ért",
+      "complaints": "Panaszok és garanciális igények:",
+      "legal": "Jogi kérdések:",
+      "contact": "Lépjen kapcsolatba velünk"
+    },
+    "items": {
+      "whatIs": {
+        "q": "Mi az ASA.Gold?",
+        "a": "Az ASA.Gold egy arannyal fedezett token az Algorand blokkláncon. Egy Gold token egy gramm színaranyat képvisel, amelyet fizikai tartalékainkban tartunk. A tartalékok aranyérmékből állnak, és minden érmének saját NFT-je van a blokkláncon, amelyet Gold tokenekkel megvásárolhat a webshopunkban.\nA projektet a pozsonyi (Szlovákia) székhelyű Scholtz & Company, jsa üzemelteti."
+      },
+      "goldVsDao": {
+        "q": "Mi a különbség a Gold token és a GoldDAO token között?",
+        "a": "A Gold tokent fizikai arany fedezi: 1 Gold token 1 gramm aranyat képvisel a tartalékokban. A GoldDAO az ASA.Gold projekt irányítási tokenje: 1 GoldDAO 1 szavazatot ad a projekt irányításában. A GoldDAO nem váltható be aranyra, sem más termékre vagy szolgáltatásra. Mindkét tokennek saját fehér könyve van."
+      },
+      "whyAlgorand": {
+        "q": "Miért az Algorandon tokenizáljuk az aranyat?",
+        "a": "A fizikai arany nehezen osztható, mozgatása lassú és költséges, és nem termel jövedelmet. Az Algorandon egy átutalás körülbelül 3 másodperc alatt véglegessé válik, és az összegtől függetlenül egy cent töredékébe kerül. A Gold tokenek egy gramm milliomod részéig oszthatók, saját tárcájában tartja őket, és felhasználhatja őket az Algorand DeFi-ben, például likviditásként AMM poolokban."
+      },
+      "howProtected": {
+        "q": "Hogyan védik az aranyat?",
+        "a": "Az aranyat kétféleképpen védjük: fizikailag és nyilvános felügyelettel.\nFizikailag az aranyérméket egy prágai trezorban tároljuk, és a tartalékokat sehová sem fektetjük be.\nNyilvánosan: a tartalékokban lévő minden érmének saját NFT-je van az Algorand blokkláncon, és a webshop okosszerződése rögzíti az érme aranytartalmának súlyát. A tartalékok teljes súlya és a forgalomban lévő Gold tokenek száma nyilvános a blokkláncon, így bárki bármikor ellenőrizheti, hogy a forgalomban lévő tokeneket fedezi-e arany. Ezen felül bárki megvásárolhat bármelyik érmét a tartalékokból, és kérheti annak kiszállítását (a fizikai szállítás kiválasztott országokba érhető el), így egy hiányzó vagy hamis érme hamar kiderülne."
+      },
+      "location": {
+        "q": "Hol tárolják az aranyat?",
+        "a": "Az aranyat egy trezorban tároljuk Prágában, Csehországban."
+      },
+      "origin": {
+        "q": "Honnan származik az arany?",
+        "a": "A fizikai aranyérméket hivatalos pénzverdéktől és hivatalos aranyforgalmazóktól vásároljuk. Egy érme csak akkor kerül a tartalékokba, ha a valódisága biztosított, ezért tanúsított aranyszolgáltatóktól vásárolunk. A tartalékokban lévő minden érme az aranytartalmának súlyával együtt szerepel a Tartalék bizonyíték oldalon."
+      },
+      "invested": {
+        "q": "Be van fektetve valahová a tartalékokban lévő arany?",
+        "a": "Nem. A tartalékeszközöket nem fektetjük be. Az arany a trezorban marad, ahol a Gold tokenek fedezetéül szolgál, amíg valaki meg nem vásárol egy érmét a tartalékokból a webshopban."
+      },
+      "bankruptcy": {
+        "q": "Mi történik a tokenjeimmel, ha a cég csődbe megy?",
+        "a": "A fehér könyv szerint, ha a kibocsátó cég vagy a projekt csődbe megy, és egyetlen másik cég sem veszi át a projektet, az aranytartalékokat értékesítik, és a bevételt tisztességesen és egyenlő módon felosztják a Gold token tulajdonosai között."
+      },
+      "verify": {
+        "q": "Hogyan ellenőrizhetem a tartalékokat saját magam?",
+        "a": "Nyissa meg a Tartalék bizonyíték oldalt. Ez megmutatja a tartalékokban lévő arany teljes súlyát a forgalomban lévő Gold tokenek száma mellett, és felsorolja a tartalékokban lévő összes érmét. Mindkét számot közvetlenül az Algorand blokkláncról olvassuk ki: a tartalék súlyát a webshop okosszerződéséből, a forgalomban lévő tokeneket pedig a teljes kínálat és a tartalékszámlán tartott tokenek különbségeként. Nem kell megbíznia a weboldalunkban: ugyanezeket az adatokat bármelyik Algorand blokkböngészővel kiolvashatja."
+      },
+      "independentAudit": {
+        "q": "Auditálja az aranyat független auditor?",
+        "a": "Még nem. Üzleti modellünk nem teszi lehetővé, hogy rendszeresen nagy auditokat fizessünk. Amikor növekszünk, és a tokenizált arany jelentős szolgáltatójává válunk, az aranyat is auditáltatni fogjuk.\nAddig két dologra támaszkodunk. Először is a fizikai aranyat hivatalos pénzverdéktől vásároljuk. Másodszor nyilvános nyomás alatt állunk, hogy ne csaljunk, mert bárki megvásárolhat bármelyik aranyérmét a tartalékokból."
+      },
+      "trust": {
+        "q": "Miért bízhatnék abban, hogy az arany valóban létezik?",
+        "a": "Mert ki tudja próbálni. A tartalékokban lévő minden érme megvásárolható a webshopban. Vásárolja meg bármelyiket Gold tokenekkel, kérjen fizikai szállítást (kiválasztott országokba érhető el), és az érmét elküldjük Önnek. Ha kevesebb érménk lenne, mint amennyit állítunk, a vásárlók rájönnének, így a csalás nem érné meg. Ez a nyilvános felügyelet az ASA.Gold alapgondolata."
+      },
+      "contractAudit": {
+        "q": "Auditálták az okosszerződést?",
+        "a": "Még nem, és a fehér könyv ezt nyíltan ki is mondja. A webshop okosszerződése nyílt forráskódú, és automatizált tesztek fedik le, így bárki átnézheti. Magát az Algorand blokkláncot az Algorand auditálja."
+      },
+      "howBuy": {
+        "q": "Hogyan vásárolhatok Gold tokeneket?",
+        "a": "A Kereskedés oldalon ALGO-t, USDC-t és más Algorand-eszközöket cserélhet Goldra; egy DEX-aggregátor megkeresi a legjobb elérhető árat. Goldot EUR-ban, banki átutalással is vásárolhat. Mivel a Gold szabványos Algorand-eszköz, közvetlenül az Algorand decentralizált tőzsdéin is kereskedhet vele.\nMielőtt Goldot fogadhatna, tárcájának aktiválnia kell (opt-in) a Gold eszközt, ami egy kis tranzakciót igényel."
+      },
+      "redeem": {
+        "q": "Átválthatom a tokenjeimet fizikai aranyra?",
+        "a": "Igen. A webshopban vásároljon Gold tokenekkel egy aranyérmét a tartalékokból. A webshop okosszerződése Önt rögzíti az érme és az NFT-je tulajdonosaként. Ezután kérheti az érme fizikai szállítását, vagy kiveheti az NFT-t a saját tárcájába. A szállítás fizetős szolgáltatás, és csak kiválasztott országokba érhető el; az aktuális feltételeket az árjegyzék tartalmazza."
+      },
+      "tokensOnPurchase": {
+        "q": "Mi történik azokkal a Gold tokenekkel, amelyekkel egy tartalékból származó érméért fizetek?",
+        "a": "Az okosszerződés a befizetését egy kis piactéri jutalék levonásával visszaküldi a tartalékszámlára, és a rögzített tartaléksúlyt csökkenti a megvásárolt érmében lévő arannyal. A tartalékszámlán lévő tokenek nincsenek forgalomban, így amikor arany hagyja el a tartalékokat, a fizetésére használt tokenek is kikerülnek a forgalomból."
+      },
+      "coinPrice": {
+        "q": "Miért kerül egy érme több Gold tokenbe, mint ahány gramm aranyat tartalmaz?",
+        "a": "Egy érme ára az, amennyit fizettünk érte, ami a színarany értékén felül az érme numizmatikai értékét is tartalmazza, plusz általában körülbelül 3 százalék. Az árat Gold tokenben határozzuk meg és a blokkláncon tároljuk, így mindenki ugyanazt az árat látja."
+      },
+      "sellCoin": {
+        "q": "Eladhatok egy saját tulajdonú aranyérme NFT-t?",
+        "a": "Igen. Felkínálhatja a másodlagos piacon egy Ön által választott áron. Amikor valaki megvásárolja, az okosszerződés közvetlenül Önnek fizet, egy kis piactéri jutalék levonásával. Eladás helyett kiveheti az NFT-t a saját tárcájába is, vagy kérheti az érme fizikai szállítását."
+      },
+      "peg": {
+        "q": "Hogyan követi a Gold token ára az arany árát?",
+        "a": "A kereskedők arbitrázst folytatnak a világpiaci aranyár és a Gold token Algorand-tőzsdéken kialakuló ára között. Ezen felül a fehér könyv szerint a rendelkezésre álló források keretein belül piaci beavatkozásokat hajtunk végre, hogy a token ára a világpiaci aranyár körülbelül 10 százalékán belül maradjon."
+      },
+      "fees": {
+        "q": "Milyen díjakat számítanak fel?",
+        "a": "Összes díjunk és jutalékunk, a cserékre, a banki átutalásokra, a másodlagos piacra és a fizikai szállításra vonatkozóan, megtalálható az árjegyzékben."
+      },
+      "risks": {
+        "q": "Milyen kockázatok vannak?",
+        "a": "Mint minden kriptoeszköz esetében, a Gold tokenek értéke csökkenhet, és előfordulhat, hogy nem mindig likvidek vagy átruházhatók. A fehér könyv további kockázatokat is felsorol, többek között: az aranytartalékokat ellophatják, elveszhetnek vagy megsemmisülhetnek; hibát találhatnak az okosszerződésben vagy az Algorandban; a projekt vagy a kibocsátó cég kudarcot vallhat; és elveszítheti a hozzáférést az Algorand-számlájához. Kérjük, vásárlás előtt olvassa el a fehér könyvet."
+      },
+      "contact": {
+        "q": "Kihez fordulhatok panasszal vagy jogi kérdéssel?",
+        "a": "Panaszait és garanciális igényeit, illetve jogi kérdéseit küldje az alábbi címekre. Elérhet minket a Kapcsolat oldalon, valamint Discord és Telegram közösségeinkben is, amelyekre minden oldal alján talál linket."
+      }
+    }
   }
 }

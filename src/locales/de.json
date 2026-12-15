@@ -283,5 +283,120 @@
       "wallet": "Neue Wallet-Anmeldung, Umstieg auf pnpm und ein eigenes Designsystem als Ersatz für PrimeVue",
       "router": "Biatec Router wurde zum Standard-Router für Swaps, mit einem professionellen Handelsbildschirm für den DEX-Handel und einem übersichtlicheren Reservenachweis"
     }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Häufig gestellte Fragen",
+    "intro": "Antworten auf die Fragen, die uns am häufigsten gestellt werden: was der Gold-Token ist, wie das Gold dahinter geschützt ist, wie Sie die Reserven selbst überprüfen können und wie Sie Gold kaufen, verkaufen und einlösen.",
+    "readMore": "Mehr erfahren:",
+    "notFound": "Keine Antwort gefunden?",
+    "askUs": "Fragen Sie uns",
+    "sections": {
+      "general": "Über den Gold-Token",
+      "protection": "Wie das Gold geschützt ist",
+      "audit": "Audits und Überprüfung",
+      "buying": "Kaufen, Verkaufen und Einlösen",
+      "risks": "Risiken und Support"
+    },
+    "links": {
+      "whitePaper": "Gold-Token-Whitepaper (PDF)",
+      "proofOfReserve": "Nachweis der Reserven",
+      "priceList": "Preisliste",
+      "eshop": "E-Shop für Goldmünzen",
+      "goldToken": "Gold-Token",
+      "daoToken": "GoldDAO-Token",
+      "about": "Open-Source-Repositories",
+      "trade": "Gold handeln",
+      "buyWithEur": "Gold mit EUR kaufen",
+      "complaints": "Reklamationen und Gewährleistungsansprüche:",
+      "legal": "Rechtliche Fragen:",
+      "contact": "Kontaktieren Sie uns"
+    },
+    "items": {
+      "whatIs": {
+        "q": "Was ist ASA.Gold?",
+        "a": "ASA.Gold ist ein goldgedeckter Token auf der Algorand-Blockchain. Ein Gold-Token steht für ein Gramm reines Gold in unseren physischen Reserven. Die Reserven bestehen aus Goldmünzen, und jede Münze hat ihr eigenes NFT auf der Blockchain, das Sie in unserem E-Shop mit Gold-Token kaufen können.\nDas Projekt wird von Scholtz & Company, jsa betrieben, einem in Bratislava, Slowakei, eingetragenen Unternehmen."
+      },
+      "goldVsDao": {
+        "q": "Was ist der Unterschied zwischen dem Gold-Token und dem GoldDAO-Token?",
+        "a": "Der Gold-Token ist durch physisches Gold gedeckt: 1 Gold-Token steht für 1 Gramm Gold in den Reserven. GoldDAO ist der Governance-Token des Projekts ASA.Gold: 1 GoldDAO gibt 1 Stimme bei der Steuerung des Projekts. GoldDAO kann weder gegen Gold noch gegen ein anderes Produkt oder eine andere Dienstleistung eingelöst werden. Jeder Token hat sein eigenes Whitepaper."
+      },
+      "whyAlgorand": {
+        "q": "Warum wird Gold auf Algorand tokenisiert?",
+        "a": "Physisches Gold ist schwer teilbar, langsam und teuer zu bewegen und bringt keine Erträge. Auf Algorand ist eine Überweisung in etwa 3 Sekunden endgültig und kostet einen Bruchteil eines Cents, unabhängig vom Betrag. Gold-Token lassen sich bis auf ein Millionstel Gramm teilen, Sie halten sie in Ihrer eigenen Wallet und können sie in Algorand-DeFi nutzen, zum Beispiel als Liquidität in AMM-Pools."
+      },
+      "howProtected": {
+        "q": "Wie ist das Gold geschützt?",
+        "a": "Das Gold ist auf zwei Arten geschützt: physisch und durch öffentliche Kontrolle.\nPhysisch werden die Goldmünzen in einem Tresor in Prag gelagert, und die Reserven werden nirgendwo investiert.\nÖffentlich hat jede Münze in den Reserven ihr eigenes NFT auf der Algorand-Blockchain, und der Smart Contract des E-Shops erfasst das Gewicht ihres Goldes. Das Gesamtgewicht der Reserven und die Anzahl der Gold-Token im Umlauf sind auf der Blockchain öffentlich, sodass jeder jederzeit überprüfen kann, dass die Token im Umlauf durch Gold gedeckt sind. Darüber hinaus kann jeder jede Münze aus den Reserven kaufen und sich liefern lassen (die physische Lieferung ist in ausgewählte Länder möglich), sodass eine fehlende oder gefälschte Münze schnell entdeckt würde."
+      },
+      "location": {
+        "q": "Wo wird das Gold gelagert?",
+        "a": "Das Gold wird in einem Tresor in Prag, Tschechien, gelagert."
+      },
+      "origin": {
+        "q": "Woher stammt das Gold?",
+        "a": "Wir kaufen physische Goldmünzen bei offiziellen Prägestätten und offiziellen Goldhändlern. Eine Münze wird erst dann in die Reserven aufgenommen, wenn ihre Echtheit sichergestellt ist, deshalb kaufen wir bei zertifizierten Goldanbietern. Jede Münze in den Reserven ist mit ihrem Goldgewicht auf der Seite Nachweis der Reserven aufgeführt."
+      },
+      "invested": {
+        "q": "Wird das Gold in den Reserven irgendwo investiert?",
+        "a": "Nein. Die Vermögenswerte der Reserven werden nicht investiert. Das Gold bleibt im Tresor, wo es die Gold-Token deckt, bis jemand im E-Shop eine Münze aus den Reserven kauft."
+      },
+      "bankruptcy": {
+        "q": "Was passiert mit meinen Token, wenn das Unternehmen in Konkurs geht?",
+        "a": "Laut Whitepaper werden, falls das emittierende Unternehmen oder das Projekt in Konkurs geht und kein anderes Unternehmen das Projekt übernimmt, die Goldreserven verkauft und der Erlös fair und gleichmäßig unter den Inhabern der Gold-Token aufgeteilt."
+      },
+      "verify": {
+        "q": "Wie kann ich die Reserven selbst überprüfen?",
+        "a": "Öffnen Sie die Seite Nachweis der Reserven. Sie zeigt das Gesamtgewicht des Goldes in den Reserven neben der Anzahl der Gold-Token im Umlauf und listet jede Münze in den Reserven auf. Beide Zahlen werden direkt von der Algorand-Blockchain gelesen: das Gewicht der Reserven aus dem Smart Contract des E-Shops und die Token im Umlauf als Gesamtmenge abzüglich der Token, die das Reservenkonto hält. Sie müssen unserer Website nicht vertrauen: Sie können dieselben Daten mit jedem Algorand-Block-Explorer abrufen."
+      },
+      "independentAudit": {
+        "q": "Wird das Gold von einem unabhängigen Prüfer geprüft?",
+        "a": "Noch nicht. Unser Geschäftsmodell erlaubt es uns nicht, regelmäßig große Audits zu bezahlen. Wenn wir wachsen und ein bedeutender Anbieter von tokenisiertem Gold werden, werden wir das Gold ebenfalls prüfen lassen.\nBis dahin stützen wir uns auf zwei Dinge. Erstens kaufen wir das physische Gold bei offiziellen Prägestätten. Zweitens stehen wir unter öffentlichem Druck, nicht zu betrügen, denn jeder kann jede Goldmünze aus den Reserven kaufen."
+      },
+      "trust": {
+        "q": "Warum sollte ich darauf vertrauen, dass das Gold wirklich existiert?",
+        "a": "Weil Sie es testen können. Jede Münze in den Reserven wird im E-Shop zum Verkauf angeboten. Kaufen Sie eine beliebige davon mit Gold-Token, fordern Sie die physische Lieferung an (in ausgewählte Länder möglich), und die Münze wird Ihnen zugeschickt. Hätten wir weniger Münzen, als wir angeben, würden die Käufer es herausfinden, daher würde sich Betrug nicht lohnen. Diese öffentliche Kontrolle ist der Kerngedanke von ASA.Gold."
+      },
+      "contractAudit": {
+        "q": "Wurde der Smart Contract geprüft?",
+        "a": "Noch nicht, und das Whitepaper sagt das offen. Der Smart Contract des E-Shops ist Open Source und durch automatisierte Tests abgedeckt, sodass ihn jeder überprüfen kann. Die Algorand-Blockchain selbst wird von Algorand geprüft."
+      },
+      "howBuy": {
+        "q": "Wie kann ich Gold-Token kaufen?",
+        "a": "Auf der Handelsseite können Sie ALGO, USDC und andere Algorand-Assets gegen Gold tauschen; ein DEX-Aggregator findet den besten verfügbaren Preis. Sie können Gold auch per Banküberweisung in EUR kaufen. Da Gold ein Standard-Algorand-Asset ist, können Sie es auch direkt an dezentralen Algorand-Börsen handeln.\nBevor Sie Gold empfangen können, muss Ihre Wallet dem Gold-Asset zustimmen (Opt-in), was eine kleine Transaktion erfordert."
+      },
+      "redeem": {
+        "q": "Kann ich meine Token gegen physisches Gold eintauschen?",
+        "a": "Ja. Kaufen Sie im E-Shop mit Gold-Token eine Goldmünze aus den Reserven. Der Smart Contract des E-Shops erfasst Sie als Eigentümer der Münze und ihres NFT. Anschließend können Sie die physische Lieferung der Münze anfordern oder das NFT in Ihre eigene Wallet abheben. Die Lieferung ist eine kostenpflichtige Dienstleistung und nur in ausgewählte Länder möglich; die Preisliste zeigt die aktuellen Bedingungen."
+      },
+      "tokensOnPurchase": {
+        "q": "Was passiert mit den Gold-Token, mit denen ich eine Münze aus den Reserven bezahle?",
+        "a": "Der Smart Contract sendet Ihre Zahlung abzüglich einer kleinen Marktplatzprovision an das Reservenkonto zurück und verringert das erfasste Gewicht der Reserven um das Gold der gekauften Münze. Token auf dem Reservenkonto sind nicht im Umlauf, wenn also Gold die Reserven verlässt, verlassen auch die Token, mit denen es bezahlt wurde, den Umlauf."
+      },
+      "coinPrice": {
+        "q": "Warum kostet eine Münze mehr Gold-Token, als sie Gramm Gold enthält?",
+        "a": "Eine Münze wird zu dem Preis angeboten, den wir dafür bezahlt haben, der zusätzlich zum reinen Goldwert den numismatischen Wert der Münze enthält, zuzüglich in der Regel etwa 3 Prozent. Der Preis wird in Gold-Token festgelegt und auf der Blockchain gespeichert, sodass alle denselben Preis sehen."
+      },
+      "sellCoin": {
+        "q": "Kann ich ein Goldmünzen-NFT verkaufen, das mir gehört?",
+        "a": "Ja. Sie können es auf dem Sekundärmarktplatz zu einem Preis Ihrer Wahl anbieten. Wenn jemand es kauft, bezahlt Sie der Smart Contract direkt, abzüglich einer kleinen Marktplatzprovision. Statt zu verkaufen, können Sie das NFT auch in Ihre eigene Wallet abheben oder die physische Lieferung der Münze anfordern."
+      },
+      "peg": {
+        "q": "Wie folgt der Preis des Gold-Tokens dem Goldpreis?",
+        "a": "Händler betreiben Arbitrage zwischen dem Weltmarktpreis für Gold und dem Preis des Gold-Tokens an Algorand-Börsen. Zusätzlich führen wir laut Whitepaper im Rahmen der verfügbaren Mittel Marktinterventionen durch, um den Token-Preis innerhalb von etwa 10 Prozent des Weltmarktpreises für Gold zu halten."
+      },
+      "fees": {
+        "q": "Welche Gebühren berechnen Sie?",
+        "a": "Alle unsere Gebühren und Provisionen für Swaps, Banküberweisungen, den Sekundärmarktplatz und die physische Lieferung sind in der Preisliste aufgeführt."
+      },
+      "risks": {
+        "q": "Welche Risiken gibt es?",
+        "a": "Wie bei jedem Krypto-Asset kann der Wert von Gold-Token fallen, und sie sind möglicherweise nicht immer liquide oder übertragbar. Das Whitepaper nennt weitere Risiken, darunter: Die Goldreserven könnten gestohlen werden, verloren gehen oder zerstört werden; im Smart Contract oder in Algorand könnte ein Fehler gefunden werden; das Projekt oder das emittierende Unternehmen könnte scheitern; und Sie könnten den Zugang zu Ihrem Algorand-Konto verlieren. Bitte lesen Sie das Whitepaper, bevor Sie kaufen."
+      },
+      "contact": {
+        "q": "An wen kann ich mich mit einer Reklamation oder einer rechtlichen Frage wenden?",
+        "a": "Senden Sie Reklamationen und Gewährleistungsansprüche oder rechtliche Fragen an die unten stehenden Adressen. Sie erreichen uns auch über die Kontaktseite oder in unseren Discord- und Telegram-Communities, die unten auf jeder Seite verlinkt sind."
+      }
+    }
   }
 }

@@ -77,4 +77,20 @@ describe('FAQ', () => {
       expect(value.trim(), `${name}.footer.faq`).not.toBe('')
     }
   })
+
+  it('is translated into every language with the same texts and paragraphs', () => {
+    const english = new Map(leaves(faq, 'faq'))
+    for (const [name, messages] of Object.entries({ cs, de, es, hu, pl, sk, zh })) {
+      const translated = leaves((messages as any).faq ?? {}, 'faq')
+      expect(translated.map(([path]) => path).sort(), name).toEqual([...english.keys()].sort())
+      for (const [path, value] of translated) {
+        expect(value.trim(), `${name}.${path}`).not.toBe('')
+        expect(value, `${name}.${path}`).not.toMatch(special)
+        // the same paragraphs as in English
+        const paragraphs = (text: string) => text.split('\n').length
+        expect(paragraphs(value), `${name}.${path}`).toBe(paragraphs(english.get(path)!))
+        if (path.endsWith('.q')) expect(value, `${name}.${path}`).toMatch(/[?？]$/)
+      }
+    }
+  })
 })

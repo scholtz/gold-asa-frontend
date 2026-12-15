@@ -283,5 +283,120 @@
       "wallet": "Nové přihlašování peněženkou, přechod na pnpm a vlastní designový systém nahrazující PrimeVue",
       "router": "Biatec Router se stal výchozím routerem pro výměny, spolu s profesionální obchodní obrazovkou pro obchodování na DEX a přehlednějším důkazem rezerv"
     }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Často kladené otázky",
+    "intro": "Odpovědi na otázky, které dostáváme nejčastěji: co je token Gold, jak je chráněno zlato, které jej kryje, jak si můžete rezervy sami ověřit a jak zlato koupit, prodat a vyměnit za fyzické zlato.",
+    "readMore": "Více informací:",
+    "notFound": "Nenašli jste odpověď?",
+    "askUs": "Zeptejte se nás",
+    "sections": {
+      "general": "O tokenu Gold",
+      "protection": "Jak je zlato chráněno",
+      "audit": "Audity a ověřování",
+      "buying": "Nákup, prodej a výměna za fyzické zlato",
+      "risks": "Rizika a podpora"
+    },
+    "links": {
+      "whitePaper": "Bílý dokument tokenu Gold (PDF)",
+      "proofOfReserve": "Důkaz rezerv",
+      "priceList": "Ceník",
+      "eshop": "E-shop se zlatými mincemi",
+      "goldToken": "Token Gold",
+      "daoToken": "Token GoldDAO",
+      "about": "Open source repozitáře",
+      "trade": "Obchodovat s Gold",
+      "buyWithEur": "Koupit Gold za EUR",
+      "complaints": "Reklamace a záruční nároky:",
+      "legal": "Právní dotazy:",
+      "contact": "Kontaktujte nás"
+    },
+    "items": {
+      "whatIs": {
+        "q": "Co je ASA.Gold?",
+        "a": "ASA.Gold je token krytý zlatem na blockchainu Algorand. Jeden token Gold představuje jeden gram ryzího zlata uloženého v našich fyzických rezervách. Rezervy tvoří zlaté mince a každá mince má na blockchainu své vlastní NFT, které si můžete koupit za tokeny Gold v našem e-shopu.\nProjekt provozuje společnost Scholtz & Company, jsa, registrovaná v Bratislavě na Slovensku."
+      },
+      "goldVsDao": {
+        "q": "Jaký je rozdíl mezi tokenem Gold a tokenem GoldDAO?",
+        "a": "Token Gold je krytý fyzickým zlatem: 1 token Gold představuje 1 gram zlata v rezervách. GoldDAO je správcovský token projektu ASA.Gold: 1 GoldDAO dává 1 hlas při správě projektu. GoldDAO nelze vyměnit za zlato ani za jiný produkt či službu. Každý z tokenů má svůj vlastní bílý dokument."
+      },
+      "whyAlgorand": {
+        "q": "Proč tokenizovat zlato právě na Algorandu?",
+        "a": "Fyzické zlato se špatně dělí, jeho přesun je pomalý a nákladný a nepřináší žádný výnos. Na Algorandu je převod konečný přibližně za 3 sekundy a stojí zlomek centu bez ohledu na částku. Tokeny Gold lze dělit až na miliontiny gramu, držíte je ve vlastní peněžence a můžete je využít v DeFi na Algorandu, například jako likviditu v AMM poolech."
+      },
+      "howProtected": {
+        "q": "Jak je zlato chráněno?",
+        "a": "Zlato je chráněno dvěma způsoby: fyzicky a veřejným dohledem.\nFyzicky jsou zlaté mince uloženy v trezoru v Praze a rezervy nejsou nikam investovány.\nVeřejně má každá mince v rezervách své vlastní NFT na blockchainu Algorand a smart kontrakt e-shopu zaznamenává hmotnost jejího zlata. Celková hmotnost rezerv i počet tokenů Gold v oběhu jsou veřejně dostupné na blockchainu, takže si kdokoli může kdykoli ověřit, že tokeny v oběhu jsou kryty zlatem. Navíc si kdokoli může koupit libovolnou minci z rezerv a nechat si ji doručit (fyzické doručení je dostupné do vybraných zemí), takže chybějící nebo falešná mince by byla brzy odhalena."
+      },
+      "location": {
+        "q": "Kde je zlato uloženo?",
+        "a": "Zlato je uloženo v trezoru v Praze, Česká republika."
+      },
+      "origin": {
+        "q": "Odkud zlato pochází?",
+        "a": "Fyzické zlaté mince nakupujeme od oficiálních mincoven a oficiálních distributorů zlata. Mince je do rezerv přidána pouze tehdy, je-li zajištěna její pravost, a proto nakupujeme od certifikovaných dodavatelů zlata. Každá mince v rezervách je i s hmotností svého zlata uvedena na stránce Důkaz rezerv."
+      },
+      "invested": {
+        "q": "Je zlato v rezervách někam investováno?",
+        "a": "Ne. Aktiva rezerv nejsou investována. Zlato zůstává v trezoru, kde kryje tokeny Gold, dokud si někdo nekoupí minci z rezerv v e-shopu."
+      },
+      "bankruptcy": {
+        "q": "Co se stane s mými tokeny, pokud společnost zbankrotuje?",
+        "a": "Podle bílého dokumentu platí, že pokud emitující společnost nebo projekt zbankrotuje a projekt nepřevezme žádná jiná společnost, zlaté rezervy budou prodány a výtěžek bude rozdělen mezi držitele tokenů Gold spravedlivým a rovným způsobem."
+      },
+      "verify": {
+        "q": "Jak si mohu rezervy sám ověřit?",
+        "a": "Otevřete stránku Důkaz rezerv. Zobrazuje celkovou hmotnost zlata v rezervách vedle počtu tokenů Gold v oběhu a uvádí každou minci v rezervách. Obě čísla se načítají přímo z blockchainu Algorand: hmotnost rezerv ze smart kontraktu e-shopu a tokeny v oběhu jako celková zásoba minus tokeny držené na účtu rezerv. Nemusíte důvěřovat našemu webu: stejná data si můžete přečíst v libovolném prohlížeči bloků Algorandu."
+      },
+      "independentAudit": {
+        "q": "Je zlato auditováno nezávislým auditorem?",
+        "a": "Zatím ne. Náš obchodní model nám neumožňuje pravidelně platit rozsáhlé audity. Až vyrosteme a staneme se významným dodavatelem tokenizovaného zlata, necháme zlato auditovat také.\nDo té doby se spoléháme na dvě věci. Zaprvé, fyzické zlato nakupujeme od oficiálních mincoven. Zadruhé, jsme pod veřejným tlakem nepodvádět, protože kdokoli si může koupit libovolnou zlatou minci z rezerv."
+      },
+      "trust": {
+        "q": "Proč mám věřit, že zlato skutečně existuje?",
+        "a": "Protože si to můžete vyzkoušet. Každá mince v rezervách je na prodej v e-shopu. Kupte si kteroukoli z nich za tokeny Gold, požádejte o fyzické doručení (dostupné do vybraných zemí) a mince vám bude zaslána. Kdybychom drželi méně mincí, než tvrdíme, kupující by to zjistili, takže by se podvádění nevyplatilo. Tento veřejný dohled je základní myšlenkou ASA.Gold."
+      },
+      "contractAudit": {
+        "q": "Prošel smart kontrakt auditem?",
+        "a": "Zatím ne, a bílý dokument to otevřeně uvádí. Smart kontrakt e-shopu je open source a je pokryt automatizovanými testy, takže si jej může kdokoli prověřit. Samotný blockchain Algorand je auditován společností Algorand."
+      },
+      "howBuy": {
+        "q": "Jak mohu koupit tokeny Gold?",
+        "a": "Na stránce Obchodování můžete vyměnit ALGO, USDC a další aktiva na Algorandu za Gold; DEX agregátor najde nejlepší dostupnou cenu. Gold můžete koupit také bankovním převodem v EUR. Protože je Gold standardní aktivum na Algorandu, můžete s ním obchodovat i přímo na decentralizovaných burzách na Algorandu.\nAbyste mohli Gold přijmout, musí vaše peněženka nejprve aktivovat (opt-in) aktivum Gold, což vyžaduje jednu malou transakci."
+      },
+      "redeem": {
+        "q": "Mohu své tokeny vyměnit za fyzické zlato?",
+        "a": "Ano. V e-shopu si za tokeny Gold kupte zlatou minci z rezerv. Smart kontrakt e-shopu vás zaznamená jako vlastníka mince a jejího NFT. Poté můžete požádat o fyzické doručení mince, nebo si NFT vybrat do vlastní peněženky. Doručení je placená služba a je dostupné pouze do vybraných zemí; aktuální podmínky uvádí ceník."
+      },
+      "tokensOnPurchase": {
+        "q": "Co se stane s tokeny Gold, kterými zaplatím za minci z rezerv?",
+        "a": "Smart kontrakt pošle vaši platbu zpět na účet rezerv, snížené o malou provizi tržiště, a sníží zaznamenanou hmotnost rezerv o zlato obsažené v minci, kterou jste koupili. Tokeny na účtu rezerv nejsou v oběhu, takže když zlato opustí rezervy, opustí oběh i tokeny, kterými bylo zaplaceno."
+      },
+      "coinPrice": {
+        "q": "Proč mince stojí více tokenů Gold, než kolik gramů zlata obsahuje?",
+        "a": "Cena mince odpovídá tomu, co jsme za ni zaplatili, což zahrnuje kromě hodnoty ryzího zlata i numismatickou hodnotu mince, plus obvykle přibližně 3 procenta. Cena je stanovena v tokenech Gold a uložena na blockchainu, takže všichni vidí stejnou cenu."
+      },
+      "sellCoin": {
+        "q": "Mohu prodat NFT zlaté mince, které vlastním?",
+        "a": "Ano. Můžete jej nabídnout na sekundárním tržišti za cenu, kterou si sami zvolíte. Když jej někdo koupí, smart kontrakt vám zaplatí přímo, po odečtení malé provize tržiště. Místo prodeje si také můžete NFT vybrat do vlastní peněženky nebo požádat o fyzické doručení mince."
+      },
+      "peg": {
+        "q": "Jak cena tokenu Gold sleduje cenu zlata?",
+        "a": "Obchodníci provádějí arbitráž mezi světovou cenou zlata a cenou tokenu Gold na burzách na Algorandu. Kromě toho podle bílého dokumentu provádíme v rámci dostupných prostředků tržní intervence, abychom udrželi cenu tokenu v rozmezí přibližně 10 procent od světové ceny zlata."
+      },
+      "fees": {
+        "q": "Jaké poplatky účtujete?",
+        "a": "Všechny naše poplatky a provize, za swapy, bankovní převody, sekundární tržiště a fyzické doručení, jsou uvedeny v ceníku."
+      },
+      "risks": {
+        "q": "Jaká jsou rizika?",
+        "a": "Stejně jako u jakéhokoli kryptoaktiva může hodnota tokenů Gold klesnout a tokeny nemusí být vždy likvidní nebo převoditelné. Bílý dokument uvádí další rizika, mimo jiné: zlaté rezervy mohou být odcizeny, ztraceny nebo zničeny; ve smart kontraktu nebo v Algorandu může být nalezena chyba; projekt nebo emitující společnost může selhat; a můžete ztratit přístup ke svému účtu na Algorandu. Před nákupem si prosím přečtěte bílý dokument."
+      },
+      "contact": {
+        "q": "Na koho se mohu obrátit s reklamací nebo právním dotazem?",
+        "a": "Reklamace a záruční nároky nebo právní dotazy zasílejte na níže uvedené adresy. Kontaktovat nás můžete také prostřednictvím stránky Kontakt nebo v našich komunitách na Discordu a Telegramu, na které odkazujeme v zápatí každé stránky."
+      }
+    }
   }
 }

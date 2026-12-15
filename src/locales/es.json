@@ -283,5 +283,120 @@
       "wallet": "Nueva autenticación con monedero, migración a pnpm y un sistema de diseño propio que sustituye a PrimeVue",
       "router": "Biatec Router pasó a ser el router de intercambio predeterminado, con una pantalla de trading profesional para el DEX y una prueba de reservas más clara"
     }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Preguntas frecuentes",
+    "intro": "Respuestas a las preguntas que más nos hacen: qué es el token Gold, cómo se protege el oro que lo respalda, cómo puede comprobar las reservas usted mismo y cómo comprar, vender y canjear oro.",
+    "readMore": "Más información:",
+    "notFound": "¿No ha encontrado su respuesta?",
+    "askUs": "Pregúntenos",
+    "sections": {
+      "general": "Sobre el token Gold",
+      "protection": "Cómo se protege el oro",
+      "audit": "Auditorías y verificación",
+      "buying": "Compra, venta y canje",
+      "risks": "Riesgos y soporte"
+    },
+    "links": {
+      "whitePaper": "Libro blanco del token Gold (PDF)",
+      "proofOfReserve": "Prueba de reservas",
+      "priceList": "Lista de precios",
+      "eshop": "Tienda online de monedas de oro",
+      "goldToken": "Token Gold",
+      "daoToken": "Token GoldDAO",
+      "about": "Repositorios de código abierto",
+      "trade": "Negociar Gold",
+      "buyWithEur": "Comprar Gold con EUR",
+      "complaints": "Reclamaciones y garantías:",
+      "legal": "Cuestiones legales:",
+      "contact": "Contacto"
+    },
+    "items": {
+      "whatIs": {
+        "q": "¿Qué es ASA.Gold?",
+        "a": "ASA.Gold es un token respaldado por oro en la blockchain de Algorand. Un token Gold representa un gramo de oro puro mantenido en nuestras reservas físicas. Las reservas están formadas por monedas de oro, y cada moneda tiene su propio NFT en la blockchain, que puede comprar con tokens Gold en nuestra tienda online.\nEl proyecto lo gestiona Scholtz & Company, jsa, una empresa registrada en Bratislava, Eslovaquia."
+      },
+      "goldVsDao": {
+        "q": "¿Cuál es la diferencia entre el token Gold y el token GoldDAO?",
+        "a": "El token Gold está respaldado por oro físico: 1 token Gold representa 1 gramo de oro en las reservas. GoldDAO es el token de gobernanza del proyecto ASA.Gold: 1 GoldDAO otorga 1 voto en la gobernanza del proyecto. GoldDAO no se puede canjear por oro ni por ningún otro producto o servicio. Cada token tiene su propio libro blanco."
+      },
+      "whyAlgorand": {
+        "q": "¿Por qué tokenizar oro en Algorand?",
+        "a": "El oro físico es difícil de dividir, su traslado es lento y costoso, y no genera ingresos. En Algorand una transferencia es definitiva en unos 3 segundos y cuesta una fracción de céntimo, sea cual sea el importe. Los tokens Gold se pueden dividir hasta una millonésima de gramo, usted los guarda en su propia billetera y puede utilizarlos en el DeFi de Algorand, por ejemplo como liquidez en pools AMM."
+      },
+      "howProtected": {
+        "q": "¿Cómo se protege el oro?",
+        "a": "El oro está protegido de dos maneras: físicamente y mediante la supervisión pública.\nFísicamente, las monedas de oro se guardan en una cámara acorazada en Praga y las reservas no se invierten en ningún sitio.\nPúblicamente, cada moneda de las reservas tiene su propio NFT en la blockchain de Algorand, y el contrato inteligente de la tienda online registra el peso de su oro. El peso total de las reservas y el número de tokens Gold en circulación son públicos en la blockchain, de modo que cualquiera puede comprobar en cualquier momento que los tokens en circulación están cubiertos por oro. Además, cualquiera puede comprar cualquier moneda de las reservas y recibirla (la entrega física está disponible para países seleccionados), por lo que una moneda que faltara o fuera falsa se descubriría pronto."
+      },
+      "location": {
+        "q": "¿Dónde se guarda el oro?",
+        "a": "El oro se guarda en una cámara acorazada en Praga, República Checa."
+      },
+      "origin": {
+        "q": "¿De dónde procede el oro?",
+        "a": "Compramos monedas de oro físicas a casas de moneda oficiales y a distribuidores oficiales de oro. Una moneda solo se añade a las reservas cuando su autenticidad está garantizada, por eso compramos a proveedores de oro certificados. Cada moneda de las reservas, con su peso en oro, figura en la página Prueba de reservas."
+      },
+      "invested": {
+        "q": "¿Se invierte el oro de las reservas en algún sitio?",
+        "a": "No. Los activos de reserva no se invierten. El oro permanece en la cámara acorazada, donde respalda los tokens Gold, hasta que alguien compra una moneda de las reservas en la tienda online."
+      },
+      "bankruptcy": {
+        "q": "¿Qué ocurre con mis tokens si la empresa quiebra?",
+        "a": "Según el libro blanco, si la empresa emisora o el proyecto quiebra y ninguna otra empresa se hace cargo del proyecto, las reservas de oro se venderán y lo obtenido se repartirá entre los titulares de tokens Gold de forma justa y equitativa."
+      },
+      "verify": {
+        "q": "¿Cómo puedo comprobar las reservas yo mismo?",
+        "a": "Abra la página Prueba de reservas. Muestra el peso total de oro en las reservas junto al número de tokens Gold en circulación, y enumera cada moneda de las reservas. Ambas cifras se leen directamente de la blockchain de Algorand: el peso de las reservas, del contrato inteligente de la tienda online, y los tokens en circulación, como el suministro total menos los tokens que posee la cuenta de reservas. No tiene que confiar en nuestro sitio web: puede leer los mismos datos con cualquier explorador de bloques de Algorand."
+      },
+      "independentAudit": {
+        "q": "¿Audita el oro un auditor independiente?",
+        "a": "Todavía no. Nuestro modelo de negocio no nos permite pagar grandes auditorías periódicamente. Cuando crezcamos y nos convirtamos en un proveedor importante de oro tokenizado, también haremos auditar el oro.\nHasta entonces nos basamos en dos cosas. Primero, compramos el oro físico a casas de moneda oficiales. Segundo, estamos sometidos a la presión pública para no hacer trampa, porque cualquiera puede comprar cualquier moneda de oro de las reservas."
+      },
+      "trust": {
+        "q": "¿Por qué debería confiar en que el oro existe realmente?",
+        "a": "Porque puede comprobarlo. Cada moneda de las reservas está a la venta en la tienda online. Compre cualquiera de ellas con tokens Gold, solicite la entrega física (disponible para países seleccionados) y la moneda se le enviará. Si tuviéramos menos monedas de las que declaramos, los compradores lo descubrirían, así que hacer trampa no compensaría. Esta supervisión pública es la idea central de ASA.Gold."
+      },
+      "contractAudit": {
+        "q": "¿Se ha auditado el contrato inteligente?",
+        "a": "Todavía no, y el libro blanco lo dice abiertamente. El contrato inteligente de la tienda online es de código abierto y está cubierto por pruebas automatizadas, por lo que cualquiera puede revisarlo. La propia blockchain de Algorand está auditada por Algorand."
+      },
+      "howBuy": {
+        "q": "¿Cómo puedo comprar tokens Gold?",
+        "a": "En la página de trading puede intercambiar ALGO, USDC y otros activos de Algorand por Gold; un agregador DEX encuentra el mejor precio disponible. También puede comprar Gold mediante transferencia bancaria en EUR. Como Gold es un activo estándar de Algorand, también puede negociarlo directamente en los exchanges descentralizados de Algorand.\nAntes de poder recibir Gold, su billetera debe activar (opt-in) el activo Gold, lo que requiere una pequeña transacción."
+      },
+      "redeem": {
+        "q": "¿Puedo cambiar mis tokens por oro físico?",
+        "a": "Sí. En la tienda online, compre una moneda de oro de las reservas con tokens Gold. El contrato inteligente de la tienda online le registra como propietario de la moneda y de su NFT. Después puede solicitar la entrega física de la moneda o retirar el NFT a su propia billetera. La entrega es un servicio de pago y solo está disponible para países seleccionados; la lista de precios muestra las condiciones actuales."
+      },
+      "tokensOnPurchase": {
+        "q": "¿Qué ocurre con los tokens Gold que pago por una moneda de las reservas?",
+        "a": "El contrato inteligente devuelve su pago a la cuenta de reservas, menos una pequeña comisión del mercado, y reduce el peso registrado de las reservas en el oro de la moneda que ha comprado. Los tokens de la cuenta de reservas no están en circulación, de modo que cuando el oro sale de las reservas, los tokens con los que se pagó también salen de la circulación."
+      },
+      "coinPrice": {
+        "q": "¿Por qué una moneda cuesta más tokens Gold que los gramos de oro que contiene?",
+        "a": "El precio de una moneda es lo que pagamos por ella, lo que incluye el valor numismático de la moneda además del valor de su oro puro, más normalmente un 3 por ciento aproximadamente. El precio se fija en tokens Gold y se almacena en la blockchain, de modo que todo el mundo ve el mismo precio."
+      },
+      "sellCoin": {
+        "q": "¿Puedo vender un NFT de moneda de oro que sea mío?",
+        "a": "Sí. Puede ofrecerlo en el mercado secundario al precio que usted elija. Cuando alguien lo compra, el contrato inteligente le paga directamente, menos una pequeña comisión del mercado. En lugar de venderlo, también puede retirar el NFT a su propia billetera o solicitar la entrega física de la moneda."
+      },
+      "peg": {
+        "q": "¿Cómo sigue el precio del token Gold al precio del oro?",
+        "a": "Los traders hacen arbitraje entre el precio mundial del oro y el precio del token Gold en los exchanges de Algorand. Además, según el libro blanco, realizamos intervenciones de mercado, dentro de los fondos disponibles, para mantener el precio del token dentro de aproximadamente un 10 por ciento del precio mundial del oro."
+      },
+      "fees": {
+        "q": "¿Qué comisiones cobran?",
+        "a": "Todas nuestras tarifas y comisiones, por intercambios, transferencias bancarias, el mercado secundario y la entrega física, figuran en la lista de precios."
+      },
+      "risks": {
+        "q": "¿Cuáles son los riesgos?",
+        "a": "Como con cualquier criptoactivo, el valor de los tokens Gold puede bajar, y es posible que no siempre sean líquidos o transferibles. El libro blanco enumera otros riesgos, entre ellos: las reservas de oro podrían ser robadas, perderse o destruirse; podría encontrarse un error en el contrato inteligente o en Algorand; el proyecto o la empresa emisora podrían fracasar; y usted podría perder el acceso a su cuenta de Algorand. Lea el libro blanco antes de comprar."
+      },
+      "contact": {
+        "q": "¿A quién puedo dirigirme con una reclamación o una cuestión legal?",
+        "a": "Envíe sus reclamaciones y solicitudes de garantía, o sus cuestiones legales, a las direcciones que figuran a continuación. También puede contactarnos a través de la página de contacto o en nuestras comunidades de Discord y Telegram, enlazadas al pie de cada página."
+      }
+    }
   }
 }

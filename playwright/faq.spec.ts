@@ -32,13 +32,15 @@ test('the contact answer shows the e-mail addresses', async ({ page }) => {
   await expect(item.getByRole('link', { name: 'legal@asa.gold' })).toBeVisible()
 })
 
-test('the English texts are marked as English in another language', async ({ page }) => {
+test('the FAQ is shown in the chosen language', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('locale', 'sk'))
   await page.goto('/faq')
   await expect(page.locator('footer').getByRole('link', { name: 'Časté otázky' })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveAttribute('lang', 'en')
-  await expect(page.getByTestId('faq-location').locator('summary span')).toHaveAttribute(
-    'lang',
-    'en'
-  )
+  const title = page.getByRole('heading', { level: 1 })
+  await expect(title).toHaveText('Často kladené otázky')
+  // translated texts are not marked as English
+  await expect(title).not.toHaveAttribute('lang', /.+/)
+  const item = page.getByTestId('faq-location')
+  await item.locator('summary').click()
+  await expect(item.getByText('Zlato je uložené v trezore v Prahe')).toBeVisible()
 })

@@ -25,11 +25,7 @@ const proofOfReserve: FaqLink = { label: 'proofOfReserve', to: '/proof-of-reserv
 const priceList: FaqLink = { label: 'priceList', to: '/price-list' }
 const eshop: FaqLink = { label: 'eshop', to: '/buy-gold-coins' }
 
-/**
- * Order of the FAQ sections and questions; the texts live in the locale files under `faq`.
- * The texts are in English only for now: they are translated once they are final, until then the
- * other languages fall back to English (only the footer link `footer.faq` is translated).
- */
+/** Order of the FAQ sections and questions; the texts live in the locale files under `faq` */
 export const faqSections: FaqSection[] = [
   {
     id: 'general',
