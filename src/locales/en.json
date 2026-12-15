@@ -221,7 +221,8 @@
     "contactUsSection": "CONTACT US",
     "mainNet": "MainNet",
     "testNet": "TestNet",
-    "language": "Language"
+    "language": "Language",
+    "faq": "FAQ"
   },
   "terms": {
     "title": "Terms & Conditions, MiCA documents, Warranty and complaints",
@@ -281,6 +282,121 @@
       "liquidity": "Liquidity added to the Biatec DEX, so Gold can be traded on-chain",
       "wallet": "New wallet authentication, migration to pnpm and a custom design system replacing PrimeVue",
       "router": "Biatec Router became the default swap router, with a professional trading screen for DEX trading and a clearer proof of reserves"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "intro": "Answers to the questions people ask us most often: what the Gold token is, how the gold behind it is protected, how you can check the reserves yourself, and how to buy, sell and redeem gold.",
+    "readMore": "Read more:",
+    "notFound": "Did not find your answer?",
+    "askUs": "Ask us",
+    "sections": {
+      "general": "About the Gold token",
+      "protection": "How the gold is protected",
+      "audit": "Audits and verification",
+      "buying": "Buying, selling and redeeming",
+      "risks": "Risks and support"
+    },
+    "links": {
+      "whitePaper": "Gold token white paper (PDF)",
+      "proofOfReserve": "Proof of reserves",
+      "priceList": "Price list",
+      "eshop": "Gold coin e-shop",
+      "goldToken": "Gold token",
+      "daoToken": "GoldDAO token",
+      "about": "Open-source repositories",
+      "trade": "Trade Gold",
+      "buyWithEur": "Buy Gold with EUR",
+      "complaints": "Complaints and warranty claims:",
+      "legal": "Legal questions:",
+      "contact": "Contact us"
+    },
+    "items": {
+      "whatIs": {
+        "q": "What is ASA.Gold?",
+        "a": "ASA.Gold is a gold-backed token on the Algorand blockchain. One Gold token represents one gram of pure gold held in our physical reserves. The reserves are made up of gold coins, and every coin has its own NFT on the blockchain, which you can buy with Gold tokens in our e-shop.\nThe project is run by Scholtz & Company, jsa, a company registered in Bratislava, Slovakia."
+      },
+      "goldVsDao": {
+        "q": "What is the difference between the Gold token and the GoldDAO token?",
+        "a": "The Gold token is backed by physical gold: 1 Gold token represents 1 gram of gold in the reserves. GoldDAO is the governance token of the ASA.Gold project: 1 GoldDAO gives 1 vote in the governance of the project. GoldDAO cannot be redeemed for gold or for any other product or service. Each token has its own white paper."
+      },
+      "whyAlgorand": {
+        "q": "Why tokenize gold on Algorand?",
+        "a": "Physical gold is hard to divide, slow and costly to move, and it earns no income. On Algorand a transfer is final in about 3 seconds and costs a fraction of a cent, whatever the amount. Gold tokens can be divided down to a millionth of a gram, you hold them in your own wallet, and you can use them in Algorand DeFi, for example as liquidity in AMM pools."
+      },
+      "howProtected": {
+        "q": "How is the gold protected?",
+        "a": "The gold is protected in two ways: physically and by public oversight.\nPhysically, the gold coins are stored in a vault in Prague, and the reserves are not invested anywhere.\nPublicly, every coin in the reserves has its own NFT on the Algorand blockchain, and the e-shop smart contract records the weight of its gold. The total weight of the reserves and the number of Gold tokens in circulation are public on the blockchain, so anyone can check at any time that the tokens in circulation are covered by gold. On top of that, anyone can buy any coin from the reserves and have it delivered (physical delivery is available to selected countries), so a missing or fake coin would soon be discovered."
+      },
+      "location": {
+        "q": "Where is the gold stored?",
+        "a": "The gold is stored in a vault in Prague, Czech Republic."
+      },
+      "origin": {
+        "q": "Where does the gold come from?",
+        "a": "We buy physical gold coins from official minting services and official gold distributors. A coin is added to the reserves only when its authenticity is ensured, which is why we buy from certified gold providers. Every coin in the reserves, with its weight of gold, is listed on the Proof of reserves page."
+      },
+      "invested": {
+        "q": "Is the gold in the reserves invested anywhere?",
+        "a": "No. The reserve assets are not invested. The gold stays in the vault, where it backs the Gold tokens, until someone buys a coin from the reserves in the e-shop."
+      },
+      "bankruptcy": {
+        "q": "What happens to my tokens if the company goes bankrupt?",
+        "a": "According to the white paper, if the issuing company or the project goes bankrupt and no other company takes the project over, the gold reserves will be sold and the proceeds will be divided among the Gold token holders in a fair and equal manner."
+      },
+      "verify": {
+        "q": "How can I check the reserves myself?",
+        "a": "Open the Proof of reserves page. It shows the total weight of gold in the reserves next to the number of Gold tokens in circulation, and it lists every coin in the reserves. Both numbers are read directly from the Algorand blockchain: the reserve weight from the e-shop smart contract, and the tokens in circulation as the total supply minus the tokens held by the reserves account. You do not have to trust our website: you can read the same data with any Algorand block explorer."
+      },
+      "independentAudit": {
+        "q": "Is the gold audited by an independent auditor?",
+        "a": "Not yet. Our business model does not allow us to pay for big audits periodically. When we grow and become a significant supplier of tokenized gold, we will have the gold audited as well.\nUntil then we rely on two things. First, we buy the physical gold from official minting services. Second, we are under public pressure not to cheat, because anybody can buy any gold coin from the reserves."
+      },
+      "trust": {
+        "q": "Why should I trust that the gold really exists?",
+        "a": "Because you can test it. Every coin in the reserves is for sale in the e-shop. Buy any of them with Gold tokens, request physical delivery (available to selected countries), and the coin is sent to you. If we held fewer coins than we claim, buyers would find out, so cheating would not pay off. This public oversight is the core idea of ASA.Gold."
+      },
+      "contractAudit": {
+        "q": "Has the smart contract been audited?",
+        "a": "Not yet, and the white paper says so openly. The e-shop smart contract is open source and covered by automated tests, so anyone can review it. The Algorand blockchain itself is audited by Algorand."
+      },
+      "howBuy": {
+        "q": "How can I buy Gold tokens?",
+        "a": "On the Trade page you can swap ALGO, USDC and other Algorand assets for Gold; a DEX aggregator finds the best available price. You can also buy Gold with a bank transfer in EUR. Because Gold is a standard Algorand asset, you can also trade it on Algorand decentralized exchanges directly.\nBefore you can receive Gold, your wallet has to opt in to the Gold asset, which takes one small transaction."
+      },
+      "redeem": {
+        "q": "Can I exchange my tokens for physical gold?",
+        "a": "Yes. In the e-shop, buy a gold coin from the reserves with Gold tokens. The e-shop smart contract records you as the owner of the coin and its NFT. You can then request physical delivery of the coin, or withdraw the NFT to your own wallet. Delivery is a paid service and is available only to selected countries; the price list shows the current conditions."
+      },
+      "tokensOnPurchase": {
+        "q": "What happens to the Gold tokens I pay for a coin from the reserves?",
+        "a": "The smart contract sends your payment back to the reserves account, minus a small marketplace commission, and lowers the recorded reserve weight by the gold in the coin you bought. Tokens in the reserves account are not in circulation, so when gold leaves the reserves, the tokens that paid for it leave circulation too."
+      },
+      "coinPrice": {
+        "q": "Why does a coin cost more Gold tokens than the grams of gold it contains?",
+        "a": "A coin is priced at what we paid for it, which includes the numismatic value of the coin on top of its pure gold value, plus usually about 3 percent. The price is set in Gold tokens and stored on the blockchain, so everybody sees the same price."
+      },
+      "sellCoin": {
+        "q": "Can I sell a gold coin NFT that I own?",
+        "a": "Yes. You can offer it on the secondary marketplace at a price you choose. When someone buys it, the smart contract pays you directly, minus a small marketplace commission. Instead of selling, you can also withdraw the NFT to your own wallet or request physical delivery of the coin."
+      },
+      "peg": {
+        "q": "How does the Gold token price follow the price of gold?",
+        "a": "Traders arbitrage between the world gold price and the price of the Gold token on Algorand exchanges. In addition, according to the white paper, we make market interventions, within the funds available, to keep the token price within about 10 percent of the world gold price."
+      },
+      "fees": {
+        "q": "What fees do you charge?",
+        "a": "All our fees and commissions, for swaps, bank transfers, the secondary marketplace and physical delivery, are listed on the price list."
+      },
+      "risks": {
+        "q": "What are the risks?",
+        "a": "As with any crypto-asset, the value of Gold tokens can fall, and they may not always be liquid or transferable. The white paper lists further risks, among them: the gold reserves could be stolen, lost or destroyed; a bug could be found in the smart contract or in Algorand; the project or the issuing company could fail; and you could lose access to your Algorand account. Please read the white paper before you buy."
+      },
+      "contact": {
+        "q": "Who can I contact with a complaint or a legal question?",
+        "a": "Send complaints and warranty claims, or legal questions, to the addresses below. You can also reach us through the Contact page, or in our Discord and Telegram communities, linked at the bottom of every page."
+      }
     }
   }
 }

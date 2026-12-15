@@ -221,7 +221,8 @@
     "contactUsSection": "KONTAKT",
     "mainNet": "Sieć główna",
     "testNet": "Sieć testowa",
-    "language": "Język"
+    "language": "Język",
+    "faq": "FAQ"
   },
   "terms": {
     "title": "Regulamin, dokumenty MiCA, Gwarancja i reklamacje",
@@ -281,6 +282,121 @@
       "liquidity": "Dodano płynność na Biatec DEX, dzięki czemu Gold można handlować on-chain",
       "wallet": "Nowe logowanie portfelem, migracja do pnpm i własny system projektowy zastępujący PrimeVue",
       "router": "Biatec Router stał się domyślnym routerem wymiany, wraz z profesjonalnym ekranem handlowym dla DEX i czytelniejszym dowodem rezerw"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Najczęściej zadawane pytania",
+    "intro": "Odpowiedzi na pytania, które zadaje nam się najczęściej: czym jest token Gold, jak chronione jest złoto, które go zabezpiecza, jak możesz samodzielnie sprawdzić rezerwy oraz jak kupować, sprzedawać i wymieniać złoto.",
+    "readMore": "Więcej informacji:",
+    "notFound": "Nie ma tu Twojej odpowiedzi?",
+    "askUs": "Zapytaj nas",
+    "sections": {
+      "general": "O tokenie Gold",
+      "protection": "Jak chronione jest złoto",
+      "audit": "Audyty i weryfikacja",
+      "buying": "Kupno, sprzedaż i wymiana na złoto",
+      "risks": "Ryzyka i wsparcie"
+    },
+    "links": {
+      "whitePaper": "Biały dokument tokenu Gold (PDF)",
+      "proofOfReserve": "Dowód rezerw",
+      "priceList": "Cennik",
+      "eshop": "E-sklep ze złotymi monetami",
+      "goldToken": "Token Gold",
+      "daoToken": "Token GoldDAO",
+      "about": "Repozytoria open source",
+      "trade": "Handluj Gold",
+      "buyWithEur": "Kup Gold za EUR",
+      "complaints": "Reklamacje i roszczenia gwarancyjne:",
+      "legal": "Kwestie prawne:",
+      "contact": "Skontaktuj się z nami"
+    },
+    "items": {
+      "whatIs": {
+        "q": "Czym jest ASA.Gold?",
+        "a": "ASA.Gold to token zabezpieczony złotem na blockchainie Algorand. Jeden token Gold odpowiada jednemu gramowi czystego złota przechowywanego w naszych fizycznych rezerwach. Rezerwy składają się ze złotych monet, a każda moneta ma na blockchainie własne NFT, które możesz kupić za tokeny Gold w naszym e-sklepie.\nProjekt prowadzi spółka Scholtz & Company, jsa, zarejestrowana w Bratysławie na Słowacji."
+      },
+      "goldVsDao": {
+        "q": "Czym różni się token Gold od tokenu GoldDAO?",
+        "a": "Token Gold jest zabezpieczony fizycznym złotem: 1 token Gold odpowiada 1 gramowi złota w rezerwach. GoldDAO to token zarządzania projektu ASA.Gold: 1 GoldDAO daje 1 głos w zarządzaniu projektem. GoldDAO nie można wymienić na złoto ani na żaden inny produkt lub usługę. Każdy z tokenów ma własny biały dokument."
+      },
+      "whyAlgorand": {
+        "q": "Dlaczego tokenizować złoto na Algorand?",
+        "a": "Fizyczne złoto trudno podzielić, jego przemieszczanie jest powolne i kosztowne, a do tego nie przynosi ono żadnego dochodu. Na Algorand przelew jest ostateczny po około 3 sekundach i kosztuje ułamek centa, niezależnie od kwoty. Tokeny Gold można dzielić aż do milionowej części grama, przechowujesz je we własnym portfelu i możesz używać ich w DeFi na Algorand, na przykład jako płynność w pulach AMM."
+      },
+      "howProtected": {
+        "q": "Jak chronione jest złoto?",
+        "a": "Złoto jest chronione na dwa sposoby: fizycznie oraz przez publiczny nadzór.\nFizycznie: złote monety są przechowywane w skarbcu w Pradze, a rezerwy nie są nigdzie inwestowane.\nPublicznie: każda moneta w rezerwach ma własne NFT na blockchainie Algorand, a smart kontrakt e-sklepu zapisuje wagę jej złota. Łączna waga rezerw i liczba tokenów Gold w obiegu są publicznie dostępne na blockchainie, więc każdy może w dowolnym momencie sprawdzić, czy tokeny w obiegu są pokryte złotem. Ponadto każdy może kupić dowolną monetę z rezerw i zlecić jej dostawę (dostawa fizyczna jest dostępna do wybranych krajów), więc brakująca lub fałszywa moneta zostałaby szybko wykryta."
+      },
+      "location": {
+        "q": "Gdzie przechowywane jest złoto?",
+        "a": "Złoto jest przechowywane w skarbcu w Pradze, w Czechach."
+      },
+      "origin": {
+        "q": "Skąd pochodzi złoto?",
+        "a": "Kupujemy fizyczne złote monety od oficjalnych mennic i oficjalnych dystrybutorów złota. Moneta trafia do rezerw dopiero wtedy, gdy jej autentyczność jest zapewniona, dlatego kupujemy od certyfikowanych dostawców złota. Każda moneta w rezerwach wraz z wagą jej złota jest wymieniona na stronie Dowód rezerw."
+      },
+      "invested": {
+        "q": "Czy złoto w rezerwach jest gdzieś inwestowane?",
+        "a": "Nie. Aktywa rezerwowe nie są inwestowane. Złoto pozostaje w skarbcu, gdzie zabezpiecza tokeny Gold, dopóki ktoś nie kupi monety z rezerw w e-sklepie."
+      },
+      "bankruptcy": {
+        "q": "Co stanie się z moimi tokenami, jeśli firma zbankrutuje?",
+        "a": "Zgodnie z białym dokumentem, jeśli spółka emitująca lub projekt zbankrutuje i żadna inna firma nie przejmie projektu, rezerwy złota zostaną sprzedane, a uzyskane środki zostaną podzielone między posiadaczy tokenów Gold w sposób sprawiedliwy i równy."
+      },
+      "verify": {
+        "q": "Jak mogę samodzielnie sprawdzić rezerwy?",
+        "a": "Otwórz stronę Dowód rezerw. Pokazuje ona łączną wagę złota w rezerwach obok liczby tokenów Gold w obiegu oraz wymienia każdą monetę w rezerwach. Obie liczby są odczytywane bezpośrednio z blockchainu Algorand: waga rezerw ze smart kontraktu e-sklepu, a tokeny w obiegu jako całkowita podaż pomniejszona o tokeny znajdujące się na koncie rezerw. Nie musisz ufać naszej stronie: te same dane możesz odczytać w dowolnym eksploratorze bloków Algorand."
+      },
+      "independentAudit": {
+        "q": "Czy złoto jest audytowane przez niezależnego audytora?",
+        "a": "Jeszcze nie. Nasz model biznesowy nie pozwala nam okresowo płacić za duże audyty. Gdy się rozwiniemy i staniemy się znaczącym dostawcą tokenizowanego złota, zlecimy również audyt złota.\nDo tego czasu opieramy się na dwóch rzeczach. Po pierwsze, kupujemy fizyczne złoto od oficjalnych mennic. Po drugie, jesteśmy pod publiczną presją, aby nie oszukiwać, ponieważ każdy może kupić dowolną złotą monetę z rezerw."
+      },
+      "trust": {
+        "q": "Dlaczego mam ufać, że złoto naprawdę istnieje?",
+        "a": "Ponieważ możesz to sprawdzić. Każda moneta w rezerwach jest dostępna w sprzedaży w e-sklepie. Kup dowolną z nich za tokeny Gold, poproś o dostawę fizyczną (dostępną do wybranych krajów), a moneta zostanie do Ciebie wysłana. Gdybyśmy mieli mniej monet, niż deklarujemy, kupujący by to odkryli, więc oszukiwanie by się nie opłacało. Ten publiczny nadzór jest główną ideą ASA.Gold."
+      },
+      "contractAudit": {
+        "q": "Czy smart kontrakt przeszedł audyt?",
+        "a": "Jeszcze nie i biały dokument mówi o tym otwarcie. Smart kontrakt e-sklepu jest open source i objęty testami automatycznymi, więc każdy może go przejrzeć. Sam blockchain Algorand jest audytowany przez Algorand."
+      },
+      "howBuy": {
+        "q": "Jak mogę kupić tokeny Gold?",
+        "a": "Na stronie Handel możesz wymienić ALGO, USDC i inne aktywa Algorand na Gold; agregator DEX znajduje najlepszą dostępną cenę. Gold możesz też kupić przelewem bankowym w EUR. Ponieważ Gold jest standardowym aktywem Algorand, możesz nim również handlować bezpośrednio na zdecentralizowanych giełdach Algorand.\nZanim będziesz mógł otrzymać Gold, Twój portfel musi aktywować aktywo Gold (opt-in), co wymaga jednej niewielkiej transakcji."
+      },
+      "redeem": {
+        "q": "Czy mogę wymienić swoje tokeny na fizyczne złoto?",
+        "a": "Tak. W e-sklepie kup złotą monetę z rezerw za tokeny Gold. Smart kontrakt e-sklepu zapisze Cię jako właściciela monety i jej NFT. Następnie możesz poprosić o fizyczną dostawę monety albo wypłacić NFT do własnego portfela. Dostawa jest usługą płatną i jest dostępna tylko do wybranych krajów; aktualne warunki podaje cennik."
+      },
+      "tokensOnPurchase": {
+        "q": "Co dzieje się z tokenami Gold, którymi płacę za monetę z rezerw?",
+        "a": "Smart kontrakt odsyła Twoją płatność z powrotem na konto rezerw, pomniejszoną o niewielką prowizję rynku, i obniża zapisaną wagę rezerw o złoto zawarte w kupionej monecie. Tokeny na koncie rezerw nie są w obiegu, więc gdy złoto opuszcza rezerwy, tokeny, którymi za nie zapłacono, również wychodzą z obiegu."
+      },
+      "coinPrice": {
+        "q": "Dlaczego moneta kosztuje więcej tokenów Gold, niż zawiera gramów złota?",
+        "a": "Cena monety odpowiada temu, ile za nią zapłaciliśmy, co obejmuje oprócz wartości czystego złota także wartość numizmatyczną monety, plus zwykle około 3 procent. Cena jest ustalana w tokenach Gold i przechowywana na blockchainie, więc wszyscy widzą tę samą cenę."
+      },
+      "sellCoin": {
+        "q": "Czy mogę sprzedać posiadane NFT złotej monety?",
+        "a": "Tak. Możesz wystawić je na rynku wtórnym po wybranej przez siebie cenie. Gdy ktoś je kupi, smart kontrakt zapłaci Ci bezpośrednio, pomniejszając kwotę o niewielką prowizję rynku. Zamiast sprzedawać, możesz też wypłacić NFT do własnego portfela lub poprosić o fizyczną dostawę monety."
+      },
+      "peg": {
+        "q": "W jaki sposób cena tokenu Gold podąża za ceną złota?",
+        "a": "Traderzy prowadzą arbitraż między światową ceną złota a ceną tokenu Gold na giełdach Algorand. Ponadto, zgodnie z białym dokumentem, w ramach dostępnych środków przeprowadzamy interwencje rynkowe, aby utrzymać cenę tokenu w granicach około 10 procent od światowej ceny złota."
+      },
+      "fees": {
+        "q": "Jakie opłaty pobieracie?",
+        "a": "Wszystkie nasze opłaty i prowizje, za wymiany, przelewy bankowe, rynek wtórny i dostawę fizyczną, są wymienione w cenniku."
+      },
+      "risks": {
+        "q": "Jakie są ryzyka?",
+        "a": "Jak w przypadku każdego kryptoaktywa, wartość tokenów Gold może spaść, a tokeny nie zawsze muszą być płynne lub zbywalne. Biały dokument wymienia dalsze ryzyka, między innymi: rezerwy złota mogą zostać skradzione, utracone lub zniszczone; w smart kontrakcie lub w Algorand może zostać wykryty błąd; projekt lub spółka emitująca mogą upaść; możesz też utracić dostęp do swojego konta Algorand. Przed zakupem przeczytaj biały dokument."
+      },
+      "contact": {
+        "q": "Z kim mogę się skontaktować w sprawie reklamacji lub kwestii prawnej?",
+        "a": "Reklamacje i roszczenia gwarancyjne, a także pytania prawne, wysyłaj na poniższe adresy. Możesz też skontaktować się z nami przez stronę Kontakt lub w naszych społecznościach na Discordzie i Telegramie, do których linki znajdziesz na dole każdej strony."
+      }
     }
   }
 }
